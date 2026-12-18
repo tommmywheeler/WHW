@@ -4,7 +4,7 @@ An interactive 3D map of the whole West Highland Way, Milngavie to Fort William 
 
 ## What it does
 
-- **Map:** quiet monochrome terrain that only frames the route. Everything outside a corridor around the Way fades out, and the camera stays on the route, so you can't wander off. On wide screens the map is turned so the Way runs left to right, lining up with the profile. On phones it runs bottom to top.
+- **Map:** quiet monochrome terrain. A corridor around the Way is shown in full; the surroundings are a faded, lower-detail backdrop that fades out completely about 22 km from the route, and the camera stays on the route, so you can't wander off. On wide screens the map is turned so the Way runs left to right, lining up with the profile. On phones it runs bottom to top.
 - **Places:** official listings shown as coloured dots (blue water, orange food and shops, purple places to stay, grey transport). Zoom in and they become circles with icons. Select one for a small card with links to its source.
 - **Text:** only the towns the Way passes through, with stage towns taking priority where names would collide.
 - **Elevation profile:** linked both ways with the map, with stage towns along the axis and water, food and places to stay in thin lanes above it.

@@ -35,10 +35,10 @@ L = cum[-1]
 stage_end_m = [cum[b] for b in breaks]
 
 # ---------------- Terrain 50 mosaic ----------------
-pad = 12000
+pad = 26000  # wide, low-detail surroundings
 E0 = int((xy[:, 0].min() - pad) // 10000 * 10000); E1 = int(math.ceil((xy[:, 0].max() + pad) / 10000) * 10000)
 N0 = int((xy[:, 1].min() - pad) // 10000 * 10000); N1 = int(math.ceil((xy[:, 1].max() + pad) / 10000) * 10000)
-LET = {(1, 6): "nr", (2, 6): "ns", (1, 7): "nm", (2, 7): "nn"}
+LET = {(1, 6): "nr", (2, 6): "ns", (1, 7): "nm", (2, 7): "nn", (1, 8): "ng", (2, 8): "nh"}
 res = 50
 t50 = np.zeros(((N1 - N0) // res, (E1 - E0) // res), np.float32)
 zf = zipfile.ZipFile(f"{DATA}/t50/terr50_gagg_gb.zip")
@@ -122,9 +122,14 @@ line_bng = LineString(xy)
 proj = lambda g: stransform(lambda x, y, z=None: to_ll.transform(x, y), g)  # noqa
 world = box(-25.0, 45.0, 15.0, 70.0)
 rings = []
-for r_m, op in [(5000, 0.35), (6500, 0.7), (8000, 1.0)]:
-    buf = proj(line_bng.buffer(r_m, resolution=16).simplify(150))
-    rings.append({"type": "Feature", "properties": {"opacity": op}, "geometry": mapping(world.difference(buf))})
+# Non-overlapping bands: the corridor stays clear, the surroundings are a faded,
+# low-detail backdrop, and the far edge of the terrain fades out completely.
+BANDS = [(4000, 5500, 0.2), (5500, 7000, 0.42), (7000, 16000, 0.6), (16000, 19000, 0.75), (19000, 22000, 0.9), (22000, None, 1.0)]
+for r0, r1, op in BANDS:
+    inner = line_bng.buffer(r0, resolution=16).simplify(150)
+    outer = line_bng.buffer(r1, resolution=16).simplify(150) if r1 else None
+    g = proj(outer.difference(inner)) if outer is not None else world.difference(proj(inner))
+    rings.append({"type": "Feature", "properties": {"opacity": op}, "geometry": mapping(g)})
 json.dump({"type": "FeatureCollection", "features": rings}, open(f"{PUB}/data/mask.geojson", "w"))
 core = line_bng.buffer(9500)
 
