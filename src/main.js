@@ -235,7 +235,7 @@ map.on('zoom', syncZoomClass);
 /* Same-category places that sit close together on screen become one counted circle,
    and split apart again as you zoom in. */
 const clusterMarkers = [];
-const CLUSTER_PX = 30, NO_CLUSTER_Z = 15;
+const CLUSTER_PX = 38, NO_CLUSTER_Z = 15;
 function updateClusters() {
   for (const c of clusterMarkers) c.remove();
   clusterMarkers.length = 0;
@@ -276,7 +276,7 @@ function updateClusters() {
       kinds.slice(1).forEach((k, n) => {
         const sat = document.createElement('span');
         sat.className = `sat g-${k}${counts[k] > 1 ? ' n' : ''}`;
-        sat.style.setProperty('--a', `${-50 + n * 42}deg`);
+        sat.style.setProperty('--a', `${-55 + n * 55}deg`);
         if (counts[k] > 1) sat.textContent = counts[k];
         el.append(sat);
       });
