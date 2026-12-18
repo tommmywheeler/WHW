@@ -262,20 +262,24 @@ function updateClusters() {
       const counts = {};
       for (const x of c.items) counts[x.g] = (counts[x.g] || 0) + 1;
       const kinds = Object.keys(counts);
-      const g = kinds.length === 1 ? kinds[0] : 'mix';
+      const ORDER = ['stay', 'food', 'water', 'transport'];
+      kinds.sort((x, y) => counts[y] - counts[x] || ORDER.indexOf(x) - ORDER.indexOf(y));
+      const g = kinds[0]; // the biggest category is the main circle
       const lon = c.items.reduce((a, x) => a + x.p.lon, 0) / c.items.length;
       const lat = c.items.reduce((a, x) => a + x.p.lat, 0) / c.items.length;
       const el = document.createElement('button');
       el.type = 'button';
       el.className = `mk cl g-${g}`;
-      el.textContent = c.items.length;
-      if (g === 'mix') {
-        // a ring split by category, so you can see what's in the group
-        let at = 0;
-        const order = ['water', 'food', 'stay', 'transport'].filter((k) => counts[k]);
-        const stops = order.map((k) => { const a = at; at += (counts[k] / c.items.length) * 360; return `var(--${k}) ${a}deg ${at}deg`; });
-        el.style.setProperty('--ring', `conic-gradient(${stops.join(',')})`);
-      }
+      if (counts[g] > 1) el.textContent = counts[g];
+      else { el.innerHTML = ICON[g]; el.classList.add('one'); }
+      // every other category sits on the edge as a small dot, with its count if more than one
+      kinds.slice(1).forEach((k, n) => {
+        const sat = document.createElement('span');
+        sat.className = `sat g-${k}${counts[k] > 1 ? ' n' : ''}`;
+        sat.style.setProperty('--a', `${-50 + n * 42}deg`);
+        if (counts[k] > 1) sat.textContent = counts[k];
+        el.append(sat);
+      });
       const what = kinds.map((k) => `${counts[k]} ${(counts[k] === 1 ? GROUPS[k].one : GROUPS[k].label).toLowerCase()}`).join(', ');
       el.setAttribute('aria-label', `${what} here. Select to zoom in.`);
       el.addEventListener('click', (ev) => {

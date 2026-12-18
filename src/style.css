@@ -124,7 +124,10 @@ h1, h2, h3, p { margin: 0; }
 .mk .st { display: none; position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%; }
 .near .mk[data-state='open'] .st { display: block; background: #1E7B3C; }
 .near .mk[data-state='shut'] .st { display: block; background: #C62828; }
-.mk.g-mix { background: var(--ring); color: #fff; text-shadow: 0 0 2px rgba(0,0,0,.35); }
+.mk .sat { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; color: #fff; font-size: 8.5px; font-weight: 700; display: grid; place-items: center; transform: rotate(var(--a)) translateY(calc(var(--r) * -1)) rotate(calc(var(--a) * -1)); }
+.mk .sat.n { width: 14px; height: 14px; margin: -7px 0 0 -7px; }
+.mk.cl { --r: 13px; }
+.near .mk.cl { --r: 17px; }
 .g-water { background: var(--water); }
 .g-food { background: var(--food); }
 .g-stay { background: var(--stay); }
@@ -163,3 +166,6 @@ dialog ul { padding-left: 18px; margin: 4px 0; }
   .profile-read { font-size: 12px; gap: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.mk.cl.one { width: 8px; height: 8px; --r: 7px; }
+.near .mk.cl.one { width: 26px; height: 26px; --r: 16px; }
