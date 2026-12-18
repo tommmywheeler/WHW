@@ -135,6 +135,7 @@ export class Profile {
     if (!fromMap) this.onScrub(i);
   }
   pin(i) { this.pinned = true; this.setIndex(i); }
+  unpin() { this.pinned = false; this.setIndex(null); }
 
   bind() {
     const h = this.host;

@@ -121,6 +121,10 @@ h1, h2, h3, p { margin: 0; }
 .near .mk.cl { width: 28px; height: 28px; font-size: 12px; }
 .near .mk[aria-pressed='true'] { width: 32px; height: 32px; }
 .mk::after { content: ''; position: absolute; inset: -9px; }
+.mk .st { display: none; position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%; }
+.near .mk[data-state='open'] .st { display: block; background: #1E7B3C; }
+.near .mk[data-state='shut'] .st { display: block; background: #C62828; }
+.mk.g-mix { background: var(--ring); color: #fff; text-shadow: 0 0 2px rgba(0,0,0,.35); }
 .g-water { background: var(--water); }
 .g-food { background: var(--food); }
 .g-stay { background: var(--stay); }

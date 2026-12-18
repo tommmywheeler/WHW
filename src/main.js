@@ -101,7 +101,7 @@ map.on('load', () => {
   HOME = homeView();
   map.jumpTo(HOME);
   // furthest you can zoom out: the whole route with a little space around it
-  map.setMinZoom(HOME.zoom - 0.15);
+  map.setMinZoom(HOME.zoom);
 
   map.addSource('contours', {
     type: 'vector',
@@ -125,7 +125,7 @@ map.on('load', () => {
 
   bindRouteHover();
   addTowns();
-  addPlaces();
+  addPlaces(); syncStates();
   syncZoomClass();
   map.once('idle', updateClusters);
 });
@@ -198,20 +198,44 @@ function addPlaces() {
     const el = document.createElement('button');
     el.type = 'button';
     el.className = `mk g-${g}`;
-    el.innerHTML = ICON[g];
+    el.innerHTML = ICON[g] + '<span class="st"></span>';
     el.setAttribute('aria-label', `${p.name}, ${GROUPS[g].one.toLowerCase()}`);
     el.setAttribute('aria-pressed', 'false');
     el.addEventListener('click', (ev) => { ev.stopPropagation(); openPlace(p.id, false); });
     markers.set(p.id, new maplibregl.Marker({ element: el, opacityWhenCovered: '0.25' }).setLngLat([p.lon, p.lat]).addTo(map));
   }
 }
+// open or closed right now, from the season first and then the opening hours; null when unknown
+function placeState(p, now = new Date()) {
+  const s = p.season, k = s?.simple || {};
+  let season = null;
+  if (s?.status === 'permanently_closed') return 'shut';
+  if (k.kind === 'all_year') season = 'open';
+  else if (k.open && k.close) season = inSeason(k.open, k.close, now) ? 'open' : 'shut';
+  else if (k.open || k.close) season = seasonLine(p).includes('Closed') ? 'shut' : 'open';
+  if (season === 'shut') return 'shut';
+  if (p.hours) {
+    try { return new OpeningHours(p.hours, { address: { country_code: 'gb', state: 'Scotland' } }).getState(now) ? 'open' : 'shut'; } catch { /* unparsed hours */ }
+  }
+  return season;
+}
+function syncStates() {
+  for (const p of places) {
+    const el = markers.get(p.id)?.getElement();
+    if (!el) continue;
+    const st = placeState(p);
+    el.dataset.state = st || '';
+    el.setAttribute('aria-label', `${p.name}, ${GROUPS[primaryGroup(p)].one.toLowerCase()}${st ? (st === 'open' ? ', open now' : ', closed now') : ''}`);
+  }
+}
+setInterval(syncStates, 60000);
 const syncZoomClass = () => map.getContainer().classList.toggle('near', map.getZoom() >= 12.5);
 map.on('zoom', syncZoomClass);
 
 /* Same-category places that sit close together on screen become one counted circle,
    and split apart again as you zoom in. */
 const clusterMarkers = [];
-const CLUSTER_PX = 26, NO_CLUSTER_Z = 15;
+const CLUSTER_PX = 30, NO_CLUSTER_Z = 15;
 function updateClusters() {
   for (const c of clusterMarkers) c.remove();
   clusterMarkers.length = 0;
@@ -219,13 +243,13 @@ function updateClusters() {
   const all = places.map((p) => ({ p, g: primaryGroup(p), el: markers.get(p.id)?.getElement() })).filter((x) => x.el);
   for (const x of all) x.el.hidden = false;
   if (z >= NO_CLUSTER_Z) return;
-  const byGroup = {};
+  const list = [];
   for (const x of all) {
     if (x.p.id === selected) continue; // keep the selected place visible on its own
     x.pt = map.project([x.p.lon, x.p.lat]);
-    (byGroup[x.g] ||= []).push(x);
+    list.push(x);
   }
-  for (const [g, list] of Object.entries(byGroup)) {
+  {
     const groups = [];
     for (const x of list) {
       const hit = groups.find((c) => Math.hypot(c.pt.x - x.pt.x, c.pt.y - x.pt.y) < CLUSTER_PX);
@@ -235,13 +259,25 @@ function updateClusters() {
     for (const c of groups) {
       if (c.items.length < 2) continue;
       for (const x of c.items) x.el.hidden = true;
+      const counts = {};
+      for (const x of c.items) counts[x.g] = (counts[x.g] || 0) + 1;
+      const kinds = Object.keys(counts);
+      const g = kinds.length === 1 ? kinds[0] : 'mix';
       const lon = c.items.reduce((a, x) => a + x.p.lon, 0) / c.items.length;
       const lat = c.items.reduce((a, x) => a + x.p.lat, 0) / c.items.length;
       const el = document.createElement('button');
       el.type = 'button';
       el.className = `mk cl g-${g}`;
       el.textContent = c.items.length;
-      el.setAttribute('aria-label', `${c.items.length} ${GROUPS[g].label.toLowerCase()} here. Select to zoom in.`);
+      if (g === 'mix') {
+        // a ring split by category, so you can see what's in the group
+        let at = 0;
+        const order = ['water', 'food', 'stay', 'transport'].filter((k) => counts[k]);
+        const stops = order.map((k) => { const a = at; at += (counts[k] / c.items.length) * 360; return `var(--${k}) ${a}deg ${at}deg`; });
+        el.style.setProperty('--ring', `conic-gradient(${stops.join(',')})`);
+      }
+      const what = kinds.map((k) => `${counts[k]} ${(counts[k] === 1 ? GROUPS[k].one : GROUPS[k].label).toLowerCase()}`).join(', ');
+      el.setAttribute('aria-label', `${what} here. Select to zoom in.`);
       el.addEventListener('click', (ev) => {
         ev.stopPropagation();
         const b = c.items.reduce((bb, x) => bb.extend([x.p.lon, x.p.lat]), new maplibregl.LngLatBounds([lon, lat], [lon, lat]));
@@ -285,13 +321,18 @@ function nearestIndex(ll) {
 function bindRouteHover() {
   map.on('mousemove', 'route-hit', (e) => {
     map.getCanvas().style.cursor = 'pointer';
+    if (profile.pinned) return;
     const i = nearestIndex(e.lngLat); profile.setIndex(i, { fromMap: true }); showPosition(i);
   });
   map.on('mouseleave', 'route-hit', () => {
     map.getCanvas().style.cursor = '';
     if (!profile.pinned) { profile.setIndex(null, { fromMap: true }); showPosition(null); }
   });
-  map.on('click', 'route-hit', (e) => { const i = nearestIndex(e.lngLat); profile.pin(i); showPosition(i); });
+  map.on('click', (e) => {
+    const onPath = map.queryRenderedFeatures(e.point, { layers: ['route-hit'] }).length > 0;
+    if (onPath) { const i = nearestIndex(e.lngLat); profile.pin(i); showPosition(i); return; }
+    if (profile.pinned) { profile.unpin(); showPosition(null); }
+  });
 }
 
 /* ---------------- Place card ---------------- */
