@@ -424,13 +424,14 @@ $('#sheet-handle').onclick = () => setSheet($('#panel').dataset.state === 'open'
     <p>${esc(gd.camping.summary)} <a href="${gd.camping.url}" target="_blank" rel="noopener">Official guidance</a></p>
     <h3>Map data</h3>
     <ul>
-      <li>Terrain: LiDAR for Scotland Phase 1 DTM (1 m, flown 2011–12), Crown copyright Scottish Government, SEPA and Scottish Water (2012), OGL v3. Full 1 m detail along the route, 2 m elsewhere.</li>
-      <li>Gaps and surroundings: OS Terrain 50 (50 m), including ${100 - route.lidar_pct}% of this section. On the profile these heights are hatched. Contains OS data © Crown copyright and database right 2026, OGL v3.</li>
+      <li>Hills and moor: OS Terrain 50 (50 m grid) throughout, so the mountains read as one consistent surface. Contains OS data © Crown copyright and database right 2026, OGL v3.</li>
+      <li>Towns: LiDAR for Scotland Phase 1 DTM (1 m, flown 2011–12) in Kinlochleven and Kingshouse, where it covers everything. Crown copyright Scottish Government, SEPA and Scottish Water (2012), OGL v3.</li>
+      <li>Profile heights use the LiDAR wherever it exists along the Way (${route.lidar_pct}% of this section). The hatched stretch uses OS Terrain 50.</li>
       <li>Route: <a href="https://www.openstreetmap.org/relation/${route.osm_relation}" target="_blank" rel="noopener">OpenStreetMap</a>, ODbL. ${km(route.length_m)} km against the official 14.5 km.</li>
       <li>Places and notices: <a href="https://www.westhighlandway.org/location/" target="_blank" rel="noopener">westhighlandway.org</a>, checked ${fmtDate(data.checked)}. Markers with a dashed outline come from OpenStreetMap instead.</li>
       <li>Basemap: OpenFreeMap © OpenMapTiles © OpenStreetMap contributors.</li>
     </ul>
-    <label class="toggle"><input type="checkbox" id="lidar-toggle"> Show where the LiDAR covers</label>
+    <label class="toggle"><input type="checkbox" id="lidar-toggle"> Show where LiDAR is used on the map</label>
     <p style="margin-top:14px;color:#8A8A8A">Prototype. Not for navigation.</p>`;
 }
 $('#about-btn').onclick = () => $('#about').showModal();

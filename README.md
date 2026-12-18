@@ -16,15 +16,15 @@ This first build covers one section end to end: **Kingshouse to Kinlochleven** (
 
 | What | Source | Licence | Resolution |
 | --- | --- | --- | --- |
-| Terrain (main) | LiDAR for Scotland Phase 1 DTM, tiles NN15/16/25/26 (flown 2011–12), [Scottish Remote Sensing Portal](https://remotesensingdata.gov.scot/) | OGL v3. Crown copyright Scottish Government, SEPA and Scottish Water (2012) | 1 m source. Full 1 m detail within 1.5 km of the route (z15, 1.3 m/px), 2.6 m/px elsewhere (z14) |
-| Terrain (gaps and context) | OS Terrain 50 (2026 release) | OGL v3. Contains OS data © Crown copyright and database right 2026 | 50 m |
+| Terrain (towns, route profile) | LiDAR for Scotland Phase 1 DTM, tiles NN15/16/25/26 (flown 2011–12), [Scottish Remote Sensing Portal](https://remotesensingdata.gov.scot/) | OGL v3. Crown copyright Scottish Government, SEPA and Scottish Water (2012) | 1 m source. Shown in Kinlochleven and Kingshouse (to 1.3 m/px); used for all route heights where it exists |
+| Terrain (hills, moor and context) | OS Terrain 50 (2026 release) | OGL v3. Contains OS data © Crown copyright and database right 2026 | 50 m |
 | Route line | OpenStreetMap relation [19772655](https://www.openstreetmap.org/relation/19772655) | ODbL | — |
 | Places, notices, guidance | westhighlandway.org listings API, notices, route pages (checked 18 Dec 2026) | Official site content, linked back | — |
 | A few extra places (bus stops, taps, a supermarket) | OpenStreetMap, shown with a dashed outline and marked as not on the official listings | ODbL | — |
 | Basemap | OpenFreeMap / OpenMapTiles | © OpenMapTiles, © OpenStreetMap contributors | — |
 
 Notes:
-- Phase 1 LiDAR covers 86% of this section. The roughly 2 km gap north of the Devil's Staircase is filled from Terrain 50, blended over 80 m. Where the two overlap, they agree to a median of 0.4 m.
+- Phase 1 LiDAR only covers the high ground in patches (29–46% above 300 m), which made the mountains look inconsistent. The map therefore shows Terrain 50 for all hills and moor, and LiDAR only in the towns, where coverage is complete; they're feathered together over 300 m. The elevation profile still uses LiDAR for the 86% of the route it covers. Where the two overlap, they agree to a median of 0.4 m.
 - Stage figures against the official page: start 245 m (official 244), highest 550 m (official 551), finish 11 m (official 5), length 14.4 km (official 14.5).
 - Nothing is invented. There are no official Top-up Taps on this section, and the map says so. Taps are shown only where a listing says it has one or OpenStreetMap maps one, and those are labelled as unverified. Opening hours, prices and timetables aren't copied: each place links to its own source.
 
@@ -46,7 +46,7 @@ The `pipeline/` scripts regenerate everything from the raw downloads. Set `WHW_D
 cd pipeline
 python3 build_dem.py      # blend LiDAR + Terrain 50
 python3 build_tiles.py    # terrain-RGB tiles z8–14 -> ../public/terrain
-python3 build_corridor.py # full-detail z15 tiles along the route
+python3 build_corridor.py # full-detail z15 tiles for the towns
 python3 build_route.py    # profile + sections -> ../public/data/route.json
 python3 build_places.py   # places, notices, guidance -> ../public/data/places.json
 ```

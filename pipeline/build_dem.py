@@ -92,6 +92,28 @@ edge = np.minimum(ex[None, :], ey[:, None])
 w = np.minimum(w, np.clip(edge / 80.0, 0, 1))
 w = w * w * (3 - 2 * w)  # smoothstep
 blend = np.where(valid, lid, t50up)
+# Full LiDAR blend: used for route heights (most accurate profile)
+full = (w * np.nan_to_num(blend) + (1 - w) * t50up).astype(np.float32)
+np.save(f"{OUT}/blendfull2m.npy", full)
+np.save(f"{OUT}/weightfull2m.npy", w)
+del full
+
+# Display blend: LiDAR only inside the towns, OS Terrain 50 everywhere else, so the
+# mountains read as one consistent surface (LiDAR covers the hills only in patches).
+from pyproj import Transformer as _T
+_tr = _T.from_crs(4326, 27700, always_xy=True)
+TOWNS = [("Kinlochleven", -4.9645, 56.7140, 1400), ("Kingshouse", -4.8407, 56.6511, 700)]
+FEATHER = 300.0
+tw = np.zeros((H, W), np.float32)
+for name, lon, lat, r in TOWNS:
+    tx, ty = _tr.transform(lon, lat)
+    d = np.hypot(xs[None, :] - tx, ys[:, None] - ty).astype(np.float32)
+    t = np.clip((r - d) / FEATHER, 0, 1)
+    tw = np.maximum(tw, t * t * (3 - 2 * t))
+    del d, t
+json.dump([{"name": n, "lon": lo, "lat": la, "r": r} for n, lo, la, r in TOWNS], open(f"{OUT}/towns.json", "w"))
+w = (w * tw).astype(np.float32)
+del tw
 blend = (w * np.nan_to_num(blend) + (1 - w) * t50up).astype(np.float32)
 np.save(f"{OUT}/blend2m.npy", blend)
 np.save(f"{OUT}/weight2m.npy", w)
@@ -101,7 +123,7 @@ print("LiDAR - T50: median %.2f m, p5 %.1f, p95 %.1f" % (np.median(diff), *np.pe
 # ---------- LiDAR coverage outline (WGS84) ----------
 from pyproj import Transformer
 tr = Transformer.from_crs(27700, 4326, always_xy=True)
-small_mask = cv2.resize(valid.astype(np.uint8), (W // 10, H // 10), interpolation=cv2.INTER_NEAREST)
+small_mask = cv2.resize((w > 0.5).astype(np.uint8), (W // 10, H // 10), interpolation=cv2.INTER_NEAREST)
 small_mask = cv2.morphologyEx(small_mask, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
 cnts, hier = cv2.findContours(small_mask, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_SIMPLE)
 polys = []
@@ -120,7 +142,7 @@ for i, c in enumerate(cnts):
             hr.append(hr[0]); holes.append(hr)
         j = hier[0][j][0]
     polys.append([ring] + holes)
-gj = {"type": "Feature", "properties": {"source": "LiDAR for Scotland Phase 1 DTM (1 m)"},
+gj = {"type": "Feature", "properties": {"source": "LiDAR for Scotland Phase 1 DTM (1 m), shown in towns"},
       "geometry": {"type": "MultiPolygon", "coordinates": [[[[round(v, 5) for v in pt] for pt in r] for r in p] for p in polys]}}
 json.dump(gj, open(f"{OUT}/lidar_mask.geojson", "w"))
 print("mask polygons", len(polys))

@@ -25,8 +25,8 @@ L = cum[-1]
 d = np.arange(0, L, 10.0); d = np.append(d, L)
 X = np.interp(d, cum, xy[:, 0]); Y = np.interp(d, cum, xy[:, 1])
 
-blend = np.load(f"{DEM}/blend2m.npy"); bm = json.load(open(f"{DEM}/blend2m.json"))
-w = np.load(f"{DEM}/weight2m.npy")
+blend = np.load(f"{DEM}/blendfull2m.npy"); bm = json.load(open(f"{DEM}/blend2m.json"))
+w = np.load(f"{DEM}/weightfull2m.npy")
 mx = ((X - bm["x0"]) / bm["res"] - 0.5).astype(np.float32)[None, :]
 my = ((bm["y1"] - Y) / bm["res"] - 0.5).astype(np.float32)[None, :]
 # small window mean (5x5 = 10 m) to suppress 1 m LiDAR noise / bridge dips

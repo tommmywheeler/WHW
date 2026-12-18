@@ -1,4 +1,4 @@
-"""Full-detail (z15, ~1.3 m/px) terrain tiles along the route corridor.
+"""Full-detail (z15, ~1.3 m/px) terrain tiles for the towns (LiDAR is only shown there).
 
 Uses the LiDAR at its native 1 m grid, feathered into OS Terrain 50 exactly as build_dem.py
 does, and only writes z15 tiles within CORRIDOR_M of the route. Elsewhere the map falls back
@@ -18,6 +18,7 @@ CORRIDOR_M = 1500
 Z, TS = 15, 512
 
 route = json.load(open(ROUTE))
+TOWNS = json.load(open(f"{DATA}/dem/towns.json"))
 to_bng = Transformer.from_crs(4326, 27700, always_xy=True)
 rx, ry = to_bng.transform(*np.array(route["line"]).T)
 
@@ -58,16 +59,24 @@ for by in range(0, H, B):
         dist = cv2.distanceTransform(valid.astype(np.uint8), cv2.DIST_L2, 5)
         # fade at block edges that are also the window edge is not needed; inner edges overlap
         wt = np.clip(dist / 80.0, 0, 1); wt = wt * wt * (3 - 2 * wt)
+        bx_ = (e0 + np.arange(w_) + 0.5); by_ = (n1 - np.arange(h) - 0.5)
+        tw = np.zeros((h, w_), np.float32)
+        for t_ in TOWNS:
+            tx_, ty_ = to_bng.transform(t_["lon"], t_["lat"])
+            d_ = np.hypot(bx_[None, :] - tx_, by_[:, None] - ty_)
+            q = np.clip((t_["r"] - d_) / 300.0, 0, 1); tw = np.maximum(tw, q * q * (3 - 2 * q))
+        wt = wt * tw
         blk = (wt * np.nan_to_num(lid) + (1 - wt) * t50up).astype(np.float32)
         ir0, ic0 = by - r0, bx - c0
         dem[by:min(H, by + B), bx:min(W, bx + B)] = blk[ir0:ir0 + min(B, H - by), ic0:ic0 + min(B, W - bx)]
 print("blend done")
 
-# ---- corridor mask on a 10 m grid ----
-mask = np.zeros((H // 10 + 1, W // 10 + 1), np.uint8)
-pts = np.stack([(rx - E0) / 10, (N1 - ry) / 10], 1).astype(np.int32)
-cv2.polylines(mask, [pts], False, 255, 1)
-corr10 = (cv2.distanceTransform(255 - mask, cv2.DIST_L2, 5) * 10 <= CORRIDOR_M).astype(np.uint8)
+# ---- town mask on a 10 m grid (only write z15 where LiDAR is shown) ----
+gx = E0 + (np.arange(W // 10 + 1) + 0.5) * 10; gy = N1 - (np.arange(H // 10 + 1) + 0.5) * 10
+corr10 = np.zeros((len(gy), len(gx)), np.uint8)
+for t_ in TOWNS:
+    tx_, ty_ = to_bng.transform(t_["lon"], t_["lat"])
+    corr10 |= (np.hypot(gx[None, :] - tx_, gy[:, None] - ty_) <= t_["r"]).astype(np.uint8)
 
 # ---- tiles ----
 tr = Transformer.from_crs(3857, 27700, always_xy=True)
