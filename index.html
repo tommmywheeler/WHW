@@ -2,10 +2,10 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kingshouse to Kinlochleven – West Highland Way 3D map (prototype)</title>
   <meta name="description" content="Interactive 3D map of the West Highland Way from Kingshouse to Kinlochleven, built on Scottish LiDAR terrain, with a linked elevation profile and official walker information." />
-  <meta name="theme-color" content="#E9EDE6" />
+  <meta name="theme-color" content="#F3F3F1" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -20,37 +20,22 @@
     </button>
 
     <header class="stage">
-      <p class="stage-way"><span>West Highland Way</span><span class="proto">Prototype</span></p>
+      <p class="stage-way">West Highland Way <span class="proto">Prototype</span></p>
       <h1>Kingshouse to Kinlochleven</h1>
       <dl class="stats" id="stats"></dl>
     </header>
 
     <div id="panel-body" class="panel-body">
       <div id="view-overview">
-        <section class="block" aria-labelledby="notices-h">
-          <h2 id="notices-h">Notices</h2>
-          <div id="notices"></div>
-        </section>
-
-        <section class="block" aria-labelledby="sections-h">
-          <h2 id="sections-h">Route sections</h2>
-          <ol class="sections" id="sections"></ol>
-        </section>
-
-        <section class="block" aria-labelledby="places-h">
-          <h2 id="places-h">Along the way</h2>
-          <div class="chips" role="group" aria-label="Show on map" id="chips"></div>
-          <ul class="place-list" id="place-list"></ul>
-          <div id="guidance"></div>
-        </section>
+        <p class="notice" id="notice"></p>
+        <ol class="sections" id="sections" aria-label="Route sections"></ol>
+        <div class="chips" role="group" aria-label="Show on map" id="chips"></div>
       </div>
-
       <article id="view-place" class="place-card" hidden aria-live="polite"></article>
     </div>
 
     <footer class="panel-foot">
-      <button class="link-btn" id="about-btn">About the map data</button>
-      <span>Not for navigation</span>
+      <button class="link-btn" id="about-btn">Walker info and sources</button>
     </footer>
   </aside>
 
@@ -58,6 +43,7 @@
     <div class="profile-read" id="profile-read" aria-hidden="true"></div>
     <div class="profile-plot" id="profile-plot" tabindex="0" role="slider"
          aria-label="Position along the route" aria-valuemin="0" aria-valuemax="14.4" aria-valuenow="0" aria-valuetext=""></div>
+    <div class="profile-pois" id="profile-pois"></div>
   </section>
 
   <div class="controls" id="controls" role="toolbar" aria-label="Map controls" aria-orientation="vertical"></div>
@@ -66,7 +52,7 @@
 
   <dialog id="about" aria-labelledby="about-h">
     <form method="dialog" class="about-close"><button aria-label="Close">Close</button></form>
-    <h2 id="about-h">About the map data</h2>
+    <h2 id="about-h">Walker info and sources</h2>
     <div id="about-body"></div>
   </dialog>
 
