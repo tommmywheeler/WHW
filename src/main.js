@@ -318,7 +318,11 @@ function seasonLine(p) {
   const s = p.season;
   if (!s) return '';
   if (s.status === 'unknown') return '<p class="hours">Season not published, so check before you book.</p>';
-  const text = s.status === 'all_year' ? SEASON_LABEL.all_year : `${SEASON_LABEL[s.status]}${s.season ? `: ${s.season}` : ''}`;
+  const label = SEASON_LABEL[s.status];
+  const text = s.status === 'all_year' ? label
+    : !s.season ? label
+    : s.season.toLowerCase().startsWith(label.toLowerCase()) || /^(open|closed)/i.test(s.season) ? s.season
+    : `${label}: ${s.season}`;
   return `<p class="hours"><b class="${s.status === 'permanently_closed' ? 'shut' : ''}">${esc(text)}</b> <a class="src-link" href="${esc(s.source_url)}" target="_blank" rel="noopener">source</a></p>`;
 }
 
