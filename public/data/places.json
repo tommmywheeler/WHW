@@ -500,6 +500,14 @@
     "source_url": "https://www.premierinn.com/gb/en/hotels/scotland/strathclyde/glasgow/glasgow-milngavie.html",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-way-452702815.jpg",
+    "title": "Premier Inn and Beefeater, West Highland Gate",
+    "author": "Richard Sutcliffe",
+    "link": "https://www.geograph.org.uk/photo/5878911",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2018-08-20"
    }
   },
   {
@@ -764,6 +772,14 @@
     "source_url": "https://www.edenmill.co.uk/accommodation/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/whw-32212.jpg",
+    "title": "Leaving Edenmill",
+    "author": "Lairich Rig",
+    "link": "https://www.geograph.org.uk/photo/4973175",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2016-05-09"
    }
   },
   {
@@ -1150,7 +1166,15 @@
    "route_km": 18.9,
    "off_route_m": 50,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-node-4161662687.jpg",
+    "title": "Mulberry Lodge",
+    "author": "Richard Sutcliffe",
+    "link": "https://www.geograph.org.uk/photo/6886734",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2021-07-02"
+   }
   },
   {
    "id": "whw-34314",
@@ -1179,6 +1203,14 @@
     "source_url": "https://www.clachaninndrymen.co.uk/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/whw-34314.jpg",
+    "title": "Clachan Inn, Drymen",
+    "author": "Peter S",
+    "link": "https://www.geograph.org.uk/photo/4070747",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2014-06-01"
    }
   },
   {
@@ -1226,6 +1258,14 @@
     "source_url": "http://elmbank-drymen.com/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-node-4263416629.jpg",
+    "title": "Elmbank B and B, Drymen",
+    "author": "Kenneth  Allen",
+    "link": "https://www.geograph.org.uk/photo/250391",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2006-09-26"
    }
   },
   {
@@ -1294,6 +1334,14 @@
     "source_url": "https://www.bestwestern.com/en_US/book/hotels-in-glasgow/buchanan-arms-hotel-leisure-sure-hotel-collection/propertyCode.84372.html",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-way-94521117.jpg",
+    "title": "Buchanan Arms Hotel Drymen",
+    "author": "John Firth",
+    "link": "https://www.geograph.org.uk/photo/3066809",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2012-07-26"
    }
   },
   {
@@ -1372,7 +1420,15 @@
    "route_km": 19.3,
    "off_route_m": 750,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-way-443805719.jpg",
+    "title": "Kip in the Kirk at Drymen",
+    "author": "Peter S",
+    "link": "https://www.geograph.org.uk/photo/4070743",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2014-05-31"
+   }
   },
   {
    "id": "whw-32462",
@@ -1567,6 +1623,14 @@
     "source_url": "https://www.theoaktreeinn.co.uk/christmas-2026",
     "source_checked": "2026-12-18",
     "confidence": "high"
+   },
+   "photo": {
+    "file": "photos/whw-30549.jpg",
+    "title": "Oak Tree Inn, Balmaha",
+    "author": "edward mcmaihin",
+    "link": "https://www.geograph.org.uk/photo/2127684",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2010-10-20"
    }
   },
   {
@@ -1785,6 +1849,14 @@
       "month": 11
      }
     }
+   },
+   "photo": {
+    "file": "photos/whw-31143.jpg",
+    "title": "Cashel Campsite",
+    "author": "Derek Mugridge",
+    "link": "https://www.geograph.org.uk/photo/1163521",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2008-04-24"
    }
   },
   {
@@ -1945,6 +2017,14 @@
       "month": 3
      }
     }
+   },
+   "photo": {
+    "file": "photos/osm-node-410864818.jpg",
+    "title": "Rowardennan Hotel",
+    "author": "Richard Sutcliffe",
+    "link": "https://www.geograph.org.uk/photo/7140576",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2022-04-07"
    }
   },
   {
@@ -2090,6 +2170,14 @@
       "month": 10
      }
     }
+   },
+   "photo": {
+    "file": "photos/whw-31448.jpg",
+    "title": "Rowardennan Lodge Youth Hostel",
+    "author": "Peter S",
+    "link": "https://www.geograph.org.uk/photo/4070793",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2014-06-01"
    }
   },
   {
@@ -2161,7 +2249,15 @@
    "route_km": 43.9,
    "off_route_m": 60,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-node-7737771644.jpg",
+    "title": "Ben Lomond Cottage",
+    "author": "Richard Webb",
+    "link": "https://www.geograph.org.uk/photo/4998412",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2015-12-12"
+   }
   },
   {
    "id": "osm-node-11169504238",
@@ -2349,6 +2445,14 @@
     "source_url": "https://www.mountainbothies.org.uk/bothies/southwest-highlands-islands/rowchoish/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-way-446514074.jpg",
+    "title": "Rowchoish",
+    "author": "Richard Webb",
+    "link": "https://www.geograph.org.uk/photo/5774701",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2018-05-12"
    }
   },
   {
@@ -2528,6 +2632,14 @@
       "month": 2
      }
     }
+   },
+   "photo": {
+    "file": "photos/osm-node-969339260.jpg",
+    "title": "Inversnaid Hotel",
+    "author": "Bill Kasman",
+    "link": "https://www.geograph.org.uk/photo/8144427",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2025-09-08"
    }
   },
   {
@@ -2733,6 +2845,14 @@
     "source_url": "https://www.mountainbothies.org.uk/bothies/southwest-highlands-islands/doune-byre/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-way-278797747.jpg",
+    "title": "Doune Byre",
+    "author": "Philip Halling",
+    "link": "https://www.geograph.org.uk/photo/7830100",
+    "licence": "CC BY-SA 2.0",
+    "taken": "1993-06-09"
    }
   },
   {
@@ -2781,6 +2901,14 @@
     "source_url": "https://ardlui.com/campsite-loch-lomond/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-node-3266706459.jpg",
+    "title": "Ardlui Marina & Holiday Home Park",
+    "author": "Terry Walsh",
+    "link": "https://www.geograph.org.uk/photo/553384",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2007-08-23"
    }
   },
   {
@@ -2813,6 +2941,14 @@
      "kind": "all_year",
      "old": false
     }
+   },
+   "photo": {
+    "file": "photos/osm-node-512565084.jpg",
+    "title": "Drovers Inn Inverarnan",
+    "author": "John Firth",
+    "link": "https://www.geograph.org.uk/photo/2952159",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2012-05-11"
    }
   },
   {
@@ -2890,6 +3026,14 @@
      },
      "open": null
     }
+   },
+   "photo": {
+    "file": "photos/whw-30705.jpg",
+    "title": "Beinglas Campsite",
+    "author": "Derek Mugridge",
+    "link": "https://www.geograph.org.uk/photo/1163602",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2008-04-26"
    }
   },
   {
@@ -2988,6 +3132,14 @@
       "month": 10
      }
     }
+   },
+   "photo": {
+    "file": "photos/whw-31432.jpg",
+    "title": "Crianlarich Youth Hostel",
+    "author": "Thomas Nugent",
+    "link": "https://www.geograph.org.uk/photo/5640029",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2017-12-27"
    }
   },
   {
@@ -3468,6 +3620,14 @@
       "month": 10
      }
     }
+   },
+   "photo": {
+    "file": "photos/osm-way-1172724074.jpg",
+    "title": "By the Way, Tyndrum",
+    "author": "Hugh Venables",
+    "link": "https://www.geograph.org.uk/photo/4202571",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2014-09-22"
    }
   },
   {
@@ -3584,6 +3744,14 @@
     "source_url": "https://www.muthuhotelsmgm.com/muthu-ben-doran-hotel.html",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/whw-33375.jpg",
+    "title": "Ben Doran Hotel, Tyndrum",
+    "author": "Craig Wallace",
+    "link": "https://www.geograph.org.uk/photo/5385439",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2017-04-30"
    }
   },
   {
@@ -3684,7 +3852,15 @@
    "route_km": 89.5,
    "off_route_m": 270,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-node-1386523855.jpg",
+    "title": "Buildings at Auch Lodge",
+    "author": "Trevor Littlewood",
+    "link": "https://www.geograph.org.uk/photo/7634367",
+    "licence": "CC BY-SA 2.0",
+    "taken": "1996-08-15"
+   }
   },
   {
    "id": "whw-34729",
@@ -3703,7 +3879,15 @@
    "route_km": 90.0,
    "off_route_m": 70,
    "hours": "",
-   "source": "official"
+   "source": "official",
+   "photo": {
+    "file": "photos/whw-34729.jpg",
+    "title": "New buildings on Auch Estate",
+    "author": "Steven Brown",
+    "link": "https://www.geograph.org.uk/photo/7687954",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2024-01-13"
+   }
   },
   {
    "id": "osm-node-12110716583",
@@ -3895,6 +4079,14 @@
       "month": 2
      }
     }
+   },
+   "photo": {
+    "file": "photos/osm-way-585757445.jpg",
+    "title": "Bridge of Orchy Hotel",
+    "author": "Roger Cornfoot",
+    "link": "https://www.geograph.org.uk/photo/5822427",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2018-06-20"
    }
   },
   {
@@ -4075,6 +4267,14 @@
      "kind": "all_year",
      "old": false
     }
+   },
+   "photo": {
+    "file": "photos/whw-31634.jpg",
+    "title": "Glencoe Mountain Resort",
+    "author": "Iain Russell",
+    "link": "https://www.geograph.org.uk/photo/5495968",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2017-08-12"
    }
   },
   {
@@ -4103,6 +4303,14 @@
     "source_url": "https://www.ladiesscottishclimbingclub.org/index.php/huts/blackrock",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-way-94610847.jpg",
+    "title": "Blackrock Cottage",
+    "author": "DofEcowal",
+    "link": "https://www.geograph.org.uk/photo/1024183",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2008-08-09"
    }
   },
   {
@@ -4247,6 +4455,14 @@
     "source_url": "https://old.frcc.co.uk/wp-content/uploads/2025/07/SMC-booking-information-2025.pdf",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/osm-way-83643673.jpg",
+    "title": "Lagangarbh",
+    "author": "David Brown",
+    "link": "https://www.geograph.org.uk/photo/5563192",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2017-10-07"
    }
   },
   {
@@ -4395,6 +4611,14 @@
     "source_url": "https://www.blackwaterhostel.co.uk/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/whw-28314.jpg",
+    "title": "Blackwater Hostel",
+    "author": "Chris Heaton",
+    "link": "https://www.geograph.org.uk/photo/4959896",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2016-05-09"
    }
   },
   {
@@ -4525,6 +4749,14 @@
     "source_url": "https://thetailraceinn.co.uk/",
     "source_checked": "2026-12-18",
     "confidence": "low"
+   },
+   "photo": {
+    "file": "photos/whw-32418.jpg",
+    "title": "Tailrace Inn in Kinlochmore",
+    "author": "David Brown",
+    "link": "https://www.geograph.org.uk/photo/7767654",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2024-05-03"
    }
   },
   {
@@ -4948,6 +5180,14 @@
      "kind": "all_year",
      "old": false
     }
+   },
+   "photo": {
+    "file": "photos/whw-31444.jpg",
+    "title": "Glen Nevis Youth Hostel",
+    "author": "Lachlan",
+    "link": "https://www.geograph.org.uk/photo/8250202",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2022-07-26"
    }
   },
   {
@@ -5188,7 +5428,15 @@
    "route_km": 151.8,
    "off_route_m": 650,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-node-471028484.jpg",
+    "title": "Ben Nevis Hotel and Leisure Club",
+    "author": "M J Richardson",
+    "link": "https://www.geograph.org.uk/photo/4986483",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2016-06-07"
+   }
   },
   {
    "id": "osm-node-2327994868",
@@ -5567,7 +5815,15 @@
    "route_km": 152.7,
    "off_route_m": 330,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-way-95098407.jpg",
+    "title": "Loch Iall Premier Inn",
+    "author": "Mike Dodman",
+    "link": "https://www.geograph.org.uk/photo/1110230",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2009-01-03"
+   }
   },
   {
    "id": "whw-33651",
@@ -5785,7 +6041,15 @@
    "route_km": 153.0,
    "off_route_m": 30,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-node-254905640.jpg",
+    "title": "Alexandra Hotel, Fort William",
+    "author": "Jim Barton",
+    "link": "https://www.geograph.org.uk/photo/7657486",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2023-11-18"
+   }
   },
   {
    "id": "osm-node-639160361",
@@ -5945,7 +6209,15 @@
    "route_km": 153.2,
    "off_route_m": 110,
    "hours": "",
-   "seasonal": ""
+   "seasonal": "",
+   "photo": {
+    "file": "photos/osm-node-885716653.jpg",
+    "title": "Bank Street Lodge",
+    "author": "Trevor Harris",
+    "link": "https://www.geograph.org.uk/photo/4498321",
+    "licence": "CC BY-SA 2.0",
+    "taken": "2015-05-23"
+   }
   },
   {
    "id": "whw-34652",

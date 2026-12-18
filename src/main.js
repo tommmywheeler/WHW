@@ -116,7 +116,7 @@ map.on('load', () => {
     paint: { 'line-color': '#000', 'line-opacity': ['match', ['get', 'level'], 1, 0.12, 0.06], 'line-width': 0.7 },
   }, 'roads');
 
-  map.addSource('route', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: route.line } } });
+  map.addSource('route', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: smooth(route.line, 2) } } });
   map.addLayer({
     id: 'route', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' },
     paint: { 'line-color': C.ink, 'line-width': ['interpolate', ['linear'], ['zoom'], 9, 2, 12, 3, 15, 5.5] },
@@ -129,6 +129,21 @@ map.on('load', () => {
   syncZoomClass();
   map.once('idle', updateClusters);
 });
+
+// Chaikin corner cutting: rounds off small kinks in the mapped path without moving it far
+function smooth(pts, passes) {
+  let out = pts;
+  for (let k = 0; k < passes; k++) {
+    const next = [out[0]];
+    for (let i = 0; i < out.length - 1; i++) {
+      const [a, b] = [out[i], out[i + 1]];
+      next.push([a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25], [a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75]);
+    }
+    next.push(out[out.length - 1]);
+    out = next;
+  }
+  return out;
+}
 
 /* Keep the camera on the Way: if the view drifts too far from the route, bring it back. */
 const sample = route.line.filter((_, i) => i % 8 === 0);
@@ -283,7 +298,9 @@ function bindRouteHover() {
 const card = $('#card');
 function showCard(html) {
   card.innerHTML = `<button class="close" id="card-close" aria-label="Close">${ICON.close}</button>${html}`;
+  card.classList.toggle('has-photo', html.startsWith('<figure'));
   card.hidden = false;
+  delete card.dataset.camp;
   $('#card-close').addEventListener('click', closeCard);
   card.querySelector('h2')?.focus({ preventScroll: true });
 }
@@ -365,7 +382,10 @@ function openPlace(id, fly) {
     : p.source === 'osm' && p.groups.includes('water') ? 'Check the tap works before relying on it' : '';
   const src = p.source === 'osm' ? `<p class="muted">From <a href="${p.source_url}" target="_blank" rel="noopener">OpenStreetMap</a>, not the official list.</p>` : '';
   const type = p.type.split(', ').slice(0, 2).join(', ');
-  showCard(`<h2 tabindex="-1">${esc(p.name)}</h2>
+  const ph = p.photo;
+  const photo = ph ? `<figure class="photo"><img src="${BASE}${esc(ph.file)}" alt="${esc(ph.title)}" loading="lazy">
+      <figcaption><a href="${esc(ph.link)}" target="_blank" rel="noopener">${esc(ph.author)}</a>, CC BY-SA 2.0</figcaption></figure>` : '';
+  showCard(`${photo}<h2 tabindex="-1">${esc(p.name)}</h2>
     <p class="type">${esc(type)}, ${p.route_km < 0.3 ? 'at the start of the Way' : p.route_km > route.length_m / 1000 - 0.3 ? 'at the end of the Way' : `${p.route_km} km along the Way`}</p>
     ${seasonLine(p)}${hoursLine(p)}
     ${tap ? `<p class="note">${tap}</p>` : ''}
@@ -379,7 +399,7 @@ function openPlace(id, fly) {
 function openList(items, g) {
   showCard(`<h2 tabindex="-1">${GROUPS[g].label}</h2>
     <p class="type">Around ${items[0].route_km} km along the Way</p>
-    <ul class="list">${items.map((p) => `<li><a href="#" data-id="${p.id}">${esc(p.name)}</a></li>`).join('')}</ul>`);
+    <ul class="list">${items.map((p) => `<li><a href="#" data-id="${p.id}">${p.photo ? `<img src="${BASE}${esc(p.photo.file)}" alt="" loading="lazy">` : '<span class="nophoto"></span>'}<span>${esc(p.name)}</span></a></li>`).join('')}</ul>`);
   card.querySelectorAll('a[data-id]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); openPlace(a.dataset.id, true); }));
   const b = items.reduce((bb, p) => bb.extend([p.lon, p.lat]), new maplibregl.LngLatBounds([items[0].lon, items[0].lat], [items[0].lon, items[0].lat]));
   map.fitBounds(b, { padding: padding(), maxZoom: 15, duration: dur(900) });
@@ -389,7 +409,8 @@ function openList(items, g) {
 const ctl = (id, label, icon, extra = '') => `<button class="ctl" id="${id}" aria-label="${label}" title="${label}" ${extra}>${icon}</button>`;
 $('#controls').innerHTML = `${ctl('c-in', 'Zoom in', ICON.plus)}${ctl('c-out', 'Zoom out', ICON.minus)}<span class="ctl-gap"></span>
   ${ctl('c-3d', '3D view', '<span class="ctl-text">3D</span>', 'aria-pressed="true"')}<span class="ctl-gap"></span>
-  ${ctl('c-me', 'Show my location', ICON.locate)}${ctl('c-reset', 'Show the whole route', ICON.reset)}`;
+  ${ctl('c-me', 'Show my location', ICON.locate)}${ctl('c-reset', 'Show the whole route', ICON.reset)}<span class="ctl-gap"></span>
+  ${ctl('c-camp', 'Wild camping spots', ICON.tent, 'aria-pressed="false"')}${ctl('about-btn', 'Info and sources', ICON.info)}`;
 $('#c-in').onclick = () => map.zoomIn({ duration: dur(300) });
 $('#c-out').onclick = () => map.zoomOut({ duration: dur(300) });
 $('#c-3d').onclick = () => map.easeTo({ pitch: map.getPitch() > 5 ? 0 : 50, duration: dur(600) });
@@ -444,5 +465,69 @@ function toast(msg) {
     </ul>`;
 }
 $('#about-btn').onclick = () => $('#about').showModal();
+
+/* ---------------- Wild camping (community feature, visual preview only) ----------------
+   Example spots placed along the Way to show how the feature would look. They are not real
+   recommendations: every card says so. */
+const CAMP_EXAMPLES = [
+  [9.5, 'Riverside meadow', 14], [26.5, 'Woodland clearing', 9], [47.2, 'Lochside shingle', 31], [58.4, 'Quiet bay', 22],
+  [70.3, 'Glen floor by the river', 17], [79.6, 'Pine woodland', 12], [92.1, 'Moorland knoll', 8], [104.5, 'Lochan view', 26],
+  [118.4, 'Below the Staircase', 19], [136.2, 'High glen', 11], [146.8, 'Forest edge', 7],
+];
+const campSpots = CAMP_EXAMPLES.map(([km, name, votes], k) => {
+  const i = Math.min(N - 1, Math.round((km * 1000) / (route.dist[1] - route.dist[0])));
+  const a = route.line[Math.max(0, i - 4)], b = route.line[Math.min(N - 1, i + 4)];
+  const cos = Math.cos((a[1] * Math.PI) / 180);
+  const dx = (b[0] - a[0]) * cos, dy = b[1] - a[1], len = Math.hypot(dx, dy) || 1;
+  const off = 0.0016 * (k % 2 ? 1 : -1); // ~180 m to one side of the path
+  return { id: `camp-${k}`, km, name, votes, lon: route.line[i][0] + (-dy / len) * off / cos, lat: route.line[i][1] + (dx / len) * off };
+});
+const campMarkers = [];
+const myVote = {};
+let campOn = false;
+function toggleCamp() {
+  campOn = !campOn;
+  $('#c-camp').setAttribute('aria-pressed', String(campOn));
+  $('#camp-banner').hidden = !campOn;
+  if (campOn) {
+    for (const s of campSpots) {
+      const el = document.createElement('button');
+      el.type = 'button'; el.className = 'mk g-camp';
+      el.innerHTML = ICON.tent;
+      el.setAttribute('aria-label', `${s.name}, example wild camping spot`);
+      el.addEventListener('click', (ev) => { ev.stopPropagation(); openCamp(s); });
+      campMarkers.push(new maplibregl.Marker({ element: el }).setLngLat([s.lon, s.lat]).addTo(map));
+    }
+  } else {
+    campMarkers.splice(0).forEach((m) => m.remove());
+    if (card.dataset.camp) closeCard();
+  }
+}
+function openCamp(s) {
+  const v = s.votes + (myVote[s.id] || 0);
+  const inPark = s.km > 28 && s.km < 86; // Loch Lomond & The Trossachs National Park section
+  showCard(`<figure class="photo empty">${ICON.camera}<span>No photos yet</span><button class="add-photo" type="button">Add a photo</button></figure>
+    <h2 tabindex="-1">${esc(s.name)}</h2>
+    <p class="type">Wild camping spot, ${s.km} km along the Way</p>
+    <div class="votes" role="group" aria-label="Rate this spot">
+      <button type="button" class="vote up" aria-pressed="${myVote[s.id] === 1}" aria-label="Good spot">${ICON.up}</button>
+      <b>${v}</b>
+      <button type="button" class="vote down" aria-pressed="${myVote[s.id] === -1}" aria-label="Not a good spot">${ICON.down}</button>
+      <span>walkers recommend this</span>
+    </div>
+    ${inPark ? '<p class="muted">Inside the National Park: a camping permit is needed here from 1st March to 30th September.</p>' : ''}
+    <p class="muted">Example spot to preview the feature. Not a real recommendation. <a href="${data.links.camping}" target="_blank" rel="noopener">Wild camping guidance</a></p>`);
+  card.dataset.camp = '1';
+  card.querySelector('.add-photo').addEventListener('click', () => toast('Photo uploads are coming soon.'));
+  card.querySelectorAll('.vote').forEach((b) => b.addEventListener('click', () => {
+    const dir = b.classList.contains('up') ? 1 : -1;
+    myVote[s.id] = myVote[s.id] === dir ? 0 : dir;
+    openCamp(s);
+  }));
+  const i = Math.min(N - 1, Math.round((s.km * 1000) / (route.dist[1] - route.dist[0])));
+  profile.pin(i); showPosition(i);
+}
+$('#c-camp').onclick = toggleCamp;
+$('#camp-suggest').onclick = () => toast('Suggesting spots is coming soon.');
 
 window.__map = map; // for testing

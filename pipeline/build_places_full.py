@@ -164,6 +164,14 @@ for p in places:
         p["season"]["simple"] = simplify(p["season"])
 print(f"seasons: {n_season} places with a sourced season, {len(season)} researched")
 
+# photos (Geograph, CC BY-SA) found by fetch_photos.py
+if os.path.exists(f"{DATA}/photos.json"):
+    photos = json.load(open(f"{DATA}/photos.json"))
+    for p in places:
+        if p["id"] in photos:
+            p["photo"] = photos[p["id"]]
+    print("photos:", sum(1 for p in places if p.get("photo")))
+
 # notices: latest from the official notices feed (closures, diversions, guidance), newest first
 SKIP = re.compile(r"events|thank you|in memory|passport", re.I)
 posts = json.load(open(f"{DATA}/raw/posts.json"))

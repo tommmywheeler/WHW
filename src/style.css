@@ -13,6 +13,7 @@
   --food: #F08A24;
   --stay: #7C5CFA;
   --transport: #3A3A36;
+  --camp: #2E7D4F;
   --focus: #2F7BF5;
   --gap: 16px;
   --profile-h: 172px;
@@ -34,6 +35,22 @@ h1, h2, h3, p { margin: 0; }
 
 #map { position: fixed; inset: 0; }
 #map canvas:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+
+.banner { position: fixed; z-index: 6; top: var(--gap); left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; background: var(--paper); border-radius: 12px; padding: 8px 8px 8px 14px; font-size: 13px; color: var(--ink-2); max-width: calc(100vw - 120px); }
+.banner b { color: var(--ink); font-weight: 600; margin-right: 6px; }
+.banner button { border: 0; background: var(--camp); color: #fff; font-weight: 600; font-size: 13px; border-radius: 8px; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+.g-camp { background: var(--camp); }
+.mk.g-camp { width: 26px; height: 26px; }
+.mk.g-camp svg { display: block; }
+.card .photo.empty { height: 150px; border-radius: 14px 14px 0 0; background: #EEEEE9; display: grid; place-content: center; justify-items: center; gap: 6px; color: var(--ink-3); font-size: 12.5px; }
+.card .photo.empty svg { width: 26px; height: 26px; }
+.add-photo { border: 0; background: var(--paper); border-radius: 8px; padding: 5px 10px; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--ink); }
+.votes { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; color: var(--ink-2); }
+.votes b { font-size: 15px; font-weight: 700; color: var(--ink); min-width: 18px; text-align: center; }
+.vote { width: 32px; height: 32px; border-radius: 8px; border: 0; background: var(--ground); display: grid; place-items: center; cursor: pointer; color: var(--ink-3); }
+.vote svg { width: 16px; height: 16px; }
+.vote[aria-pressed='true'].up { background: var(--camp); color: #fff; }
+.vote[aria-pressed='true'].down { background: #C62828; color: #fff; }
 
 /* ---------- Title ---------- */
 .title { position: fixed; z-index: 5; top: var(--gap); left: calc(var(--gap) + 4px); display: grid; grid-template-columns: auto auto; column-gap: 12px; align-items: baseline; }
@@ -84,7 +101,14 @@ h1, h2, h3, p { margin: 0; }
 .card .close { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border: 0; background: none; border-radius: 8px; cursor: pointer; color: var(--ink-2); display: grid; place-items: center; }
 .card .close svg { width: 16px; height: 16px; }
 .card .close:hover { background: var(--ground); }
-.list a { display: block; padding: 3px 0; }
+.list a { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+.list img, .list .nophoto { width: 44px; height: 34px; border-radius: 6px; object-fit: cover; flex: none; background: var(--ground); }
+.card .photo { margin: -16px -18px 12px; }
+.card .photo img { display: block; width: 100%; height: 170px; object-fit: cover; border-radius: 14px 14px 0 0; }
+.card .photo figcaption { font-size: 11px; color: var(--ink-3); padding: 4px 18px 0; }
+.card .photo figcaption a { color: var(--ink-3); }
+.card.has-photo .close { background: rgba(255, 255, 255, .9); }
+.card .list { max-height: 260px; overflow-y: auto; }
 .card .list { display: block; }
 
 /* ---------- Map HTML: places, towns, position ---------- */

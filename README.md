@@ -51,3 +51,16 @@ python3 build_places_full.py  # official + OSM places, notices
 Requires Python with `numpy`, `opencv-python`, `pyproj`, `shapely`, `networkx` and `beautifulsoup4`.
 
 Not for navigation.
+
+## Photos
+
+Places to stay show a photo where an openly licensed one exists. Photos come from
+[Geograph Britain and Ireland](https://www.geograph.org.uk/) (CC BY-SA 2.0), matched by
+name within 600 m, and each card credits the photographer. Photos from business websites
+are not used. Refresh with `python3 pipeline/fetch_photos.py` before `build_places_full.py`.
+
+## Wild camping (preview)
+
+The tent button shows a visual preview of a community feature: walkers suggest wild camping
+spots, vote on them and add photos. The spots are examples placed along the Way, labelled as
+such on every card; voting works locally only, and suggesting or uploading is not built yet.

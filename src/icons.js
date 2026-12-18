@@ -12,5 +12,10 @@ export const ICON = {
   locate: s('<circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/><circle cx="12" cy="12" r="7"/>'),
   reset: s('<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/>'),
   back: s('<path d="M15 5l-7 7 7 7"/>'),
+  tent: s('<path d="M3 20L12 4l9 16z"/><path d="M12 20l-3.5-6h7z"/><path d="M2 20h20"/>'),
+  info: s('<circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.6" r=".9" fill="currentColor"/>'),
+  up: s('<path d="M12 5l7 8H5z" fill="currentColor" stroke="none"/>'),
+  down: s('<path d="M12 19l7-8H5z" fill="currentColor" stroke="none"/>'),
+  camera: s('<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>'),
   close: s('<path d="M6 6l12 12M18 6L6 18"/>'),
 };
