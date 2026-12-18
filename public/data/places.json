@@ -1,0 +1,479 @@
+{
+ "checked": "2026-12-18",
+ "places": [
+  {
+   "id": "whw-31634",
+   "name": "Glencoe Mountain Resort",
+   "lon": -4.827869,
+   "lat": 56.632441,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "categories": [
+    "Attractions",
+    "Bike Hire",
+    "Campsite",
+    "Food & drink",
+    "Passport Points"
+   ],
+   "summary": "Glencoe Mountain Resort is situated on Meall a’Bhuiridh mountain (Hill of the roaring stag) in the Glencoe valley – just off the A82. Keep an eye out for the signs and flags at the bottom of the driveway. The resort is…",
+   "address": "1 White Corries, Kingshouse, PH49 4HZ",
+   "phone": "01855 851 226",
+   "website": "http://www.glencoemountain.co.uk",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/glencoe-mountain-resort/",
+   "features": {
+    "Top-up tap (listed)": false,
+    "Toilet / shower": true,
+    "Dogs welcome": false,
+    "Passport stamp": true,
+    "Baggage transfer point": true
+   },
+   "route_km": 0.0,
+   "off_route_m": 2210
+  },
+  {
+   "id": "whw-28321",
+   "name": "Kingshouse Hotel and Bunkhouse",
+   "lon": -4.840745,
+   "lat": 56.65129,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "categories": [
+    "Bunkhouse/hostel",
+    "Food & drink",
+    "Hotels",
+    "Passport Points"
+   ],
+   "summary": "Who says adventurers have to rough it? The Kingshouse hotel is far from standard accommodation – stylish and cosy, with views that never tire. Looking for a base? There’s a drying room, bag storage and a bike shed.…",
+   "address": "Kingshouse Hotel, Ballachulish, PH49 4HY",
+   "phone": "01855 851259",
+   "website": "https://www.kingshousehotel.co.uk/",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/kingshouse-hotel-and-bunkhouse/",
+   "features": {
+    "Top-up tap (listed)": false,
+    "Toilet / shower": false,
+    "Dogs welcome": false,
+    "Passport stamp": false,
+    "Baggage transfer point": false
+   },
+   "route_km": 0.0,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-11131394515",
+   "name": "Water tap, Kingshouse Hotel",
+   "lon": -4.838908,
+   "lat": 56.650441,
+   "groups": [
+    "water"
+   ],
+   "categories": [],
+   "summary": "Mapped in OpenStreetMap as a drinking-water tap run by the Kingshouse Hotel. Not on the official Top-up Taps list, so check before relying on it.",
+   "address": "",
+   "phone": "",
+   "website": "",
+   "atco": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11131394515",
+   "features": {},
+   "route_km": 0.0,
+   "off_route_m": 140
+  },
+  {
+   "id": "osm-562715641",
+   "name": "Bus stop: Heather Lea",
+   "lon": -4.959154,
+   "lat": 56.715712,
+   "groups": [
+    "transport"
+   ],
+   "categories": [],
+   "summary": "Bus stop mapped in OpenStreetMap. Check routes and times on Traveline Scotland.",
+   "address": "",
+   "phone": "",
+   "website": "",
+   "atco": "6700712894",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562715641",
+   "features": {},
+   "route_km": 14.1,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-28314",
+   "name": "Blackwater Hostel",
+   "lon": -4.960342,
+   "lat": 56.71439,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "categories": [
+    "Bunkhouse/hostel",
+    "Passport Points",
+    "Self catering"
+   ],
+   "summary": "Blackwater Hostel – Visit Scotland 4 star Hostel – WALKERS WELCOME, CYCLISTS WELCOME Blackwater Hostel is ideal for those walking the West Highland Way as it is the first accommodation you come to as you walk down into…",
+   "address": "Lab Road, Kinlochleven, PH50 4SG",
+   "phone": "01855 831253",
+   "website": "http://www.blackwaterhostel.co.uk/",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/blackwater-hostel/",
+   "features": {
+    "Top-up tap (listed)": true,
+    "Toilet / shower": true,
+    "Dogs welcome": true,
+    "Passport stamp": true,
+    "Baggage transfer point": true
+   },
+   "route_km": 14.2,
+   "off_route_m": 80
+  },
+  {
+   "id": "whw-28323",
+   "name": "Glamping Pods and Campsite",
+   "lon": -4.960342,
+   "lat": 56.71439,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "categories": [
+    "Bunkhouse/hostel",
+    "Campsite",
+    "Passport Points",
+    "Self catering"
+   ],
+   "summary": "from £50pn 4 bed micro lodge – from £65pn 4 bed mega lodge – from £75pn The Glamping Pods & Campsite are situated adjacent to the Blackwater Hostel and are ideally positioned with many pods overlooking the River Leven.…",
+   "address": "Blackwater Hostel, Kinlochleven PH50 4SG, PH50 4SG",
+   "phone": "01855831253",
+   "website": "https://www.blackwaterhostel.co.uk/glamping/",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/glamping-pods-campsite/",
+   "features": {
+    "Top-up tap (listed)": true,
+    "Toilet / shower": true,
+    "Dogs welcome": true,
+    "Passport stamp": true,
+    "Baggage transfer point": true
+   },
+   "route_km": 14.2,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-905998547",
+   "name": "Co-op Food",
+   "lon": -4.964249,
+   "lat": 56.71304,
+   "groups": [
+    "food"
+   ],
+   "categories": [],
+   "summary": "Supermarket mapped in OpenStreetMap. Not on the official listings. Check opening hours before relying on it.",
+   "address": "",
+   "phone": "",
+   "website": "",
+   "atco": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/905998547",
+   "features": {},
+   "route_km": 14.3,
+   "off_route_m": 190
+  },
+  {
+   "id": "whw-31756",
+   "name": "River Leven Ales Ltd",
+   "lon": -4.961832,
+   "lat": 56.713993,
+   "groups": [
+    "food"
+   ],
+   "categories": [
+    "Food & drink"
+   ],
+   "summary": "Family run micro brewery located in Kinlochleven. Although we are not yet open for visitors, our hand crafted beers are available at many locations along the route.",
+   "address": "Lab Road, Kinlochleven, PH50 4SG",
+   "phone": "01855 424224",
+   "website": "http://www.riverlevenales.co.uk",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/river-leven-ales-ltd/",
+   "features": {
+    "Top-up tap (listed)": false,
+    "Toilet / shower": false,
+    "Dogs welcome": false,
+    "Passport stamp": false,
+    "Baggage transfer point": false
+   },
+   "route_km": 14.3,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-12830442399",
+   "name": "Top Up Tap (Scottish Water)",
+   "lon": -4.962652,
+   "lat": 56.713673,
+   "groups": [
+    "water"
+   ],
+   "categories": [],
+   "summary": "Mapped in OpenStreetMap as a Scottish Water top-up tap. It is not on the official Top-up Taps list, so check before relying on it.",
+   "address": "",
+   "phone": "",
+   "website": "",
+   "atco": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12830442399",
+   "features": {},
+   "route_km": 14.3,
+   "off_route_m": 100
+  },
+  {
+   "id": "whw-28322",
+   "name": "West Highland Lodge Hostel",
+   "lon": -4.963824,
+   "lat": 56.713145,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "categories": [
+    "Bunkhouse/hostel",
+    "Passport Points",
+    "Self catering"
+   ],
+   "summary": "private rooms with shared facilities The West Highland Lodge is situated in an elevated position with fantastic views to the Mamore mountains, overlooking the village of Kinlochleven and the River Leven. Ideal for those…",
+   "address": "Kinlochleven, PH50 4RT",
+   "phone": "01855831253",
+   "website": "https://www.blackwaterhostel.co.uk/west-highland-lodge/",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/west-highland-lodge-hostel/",
+   "features": {
+    "Top-up tap (listed)": true,
+    "Toilet / shower": true,
+    "Dogs welcome": true,
+    "Passport stamp": false,
+    "Baggage transfer point": true
+   },
+   "route_km": 14.3,
+   "off_route_m": 170
+  },
+  {
+   "id": "osm-562715642",
+   "name": "Bus stop: Lochaber Road",
+   "lon": -4.96381,
+   "lat": 56.715335,
+   "groups": [
+    "transport"
+   ],
+   "categories": [],
+   "summary": "Bus stop mapped in OpenStreetMap. Check routes and times on Traveline Scotland.",
+   "address": "",
+   "phone": "",
+   "website": "",
+   "atco": "6700712895",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562715642",
+   "features": {},
+   "route_km": 14.4,
+   "off_route_m": 70
+  },
+  {
+   "id": "osm-562711904",
+   "name": "Bus stop: Post Office",
+   "lon": -4.967551,
+   "lat": 56.713036,
+   "groups": [
+    "transport"
+   ],
+   "categories": [],
+   "summary": "Bus stop mapped in OpenStreetMap. Check routes and times on Traveline Scotland.",
+   "address": "",
+   "phone": "",
+   "website": "",
+   "atco": "670010034",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562711904",
+   "features": {},
+   "route_km": 14.4,
+   "off_route_m": 320
+  },
+  {
+   "id": "whw-28311",
+   "name": "MacDonald Hotel and Cabins",
+   "lon": -4.971774,
+   "lat": 56.716461,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "categories": [
+    "Bunkhouse/hostel",
+    "Food & drink",
+    "Hotels",
+    "Inn",
+    "Passport Points"
+   ],
+   "summary": "Hotel from £115 per room per night (single occupancy rates also available) Cabins from £17.50 pppn Camping from £10 pppn EVERYTHING’S RIGHT HERE – ACCOMMODATION, MEALS, BAR, VIEWS AND MORE 11 en suite hotel rooms with…",
+   "address": "Fort William Road, Kinlochleven, PH50 4QL",
+   "phone": "01855 831902",
+   "website": "http://www.macdonaldhotel.co.uk",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/macdonald-hotel-and-cabins/",
+   "features": {
+    "Top-up tap (listed)": false,
+    "Toilet / shower": false,
+    "Dogs welcome": false,
+    "Passport stamp": true,
+    "Baggage transfer point": false
+   },
+   "route_km": 14.4,
+   "off_route_m": 550
+  },
+  {
+   "id": "whw-34222",
+   "name": "Na Gruagaichean",
+   "lon": -4.96876,
+   "lat": 56.712903,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "categories": [
+    "Self catering"
+   ],
+   "summary": "Na Gruagaichean is a cosy and comfortable space to enjoy some time off your feet after a days walking. The property used to be the Salvation Army Hall for the village, and has been sympathetically restored to provide a…",
+   "address": "Na Gruagaichean, Garbhein Crescent, Kinlochleven, PH50 4SE",
+   "phone": "07736443250",
+   "website": "",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/na-gruagaichean/",
+   "features": {
+    "Top-up tap (listed)": true,
+    "Toilet / shower": true,
+    "Dogs welcome": true,
+    "Passport stamp": false,
+    "Baggage transfer point": true
+   },
+   "route_km": 14.4,
+   "off_route_m": 390
+  },
+  {
+   "id": "whw-32418",
+   "name": "Tailrace inn",
+   "lon": -4.964239,
+   "lat": 56.714838,
+   "groups": [
+    "stay"
+   ],
+   "categories": [
+    "Inn",
+    "Passport Points"
+   ],
+   "summary": "Bar with food, drinks and bedrooms",
+   "address": "PH50 4Qh, Kinlochleven, PH50 4QH",
+   "phone": "",
+   "website": "https://www.melvillehotels.co.uk/",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/tailrace-inn/",
+   "features": {
+    "Top-up tap (listed)": false,
+    "Toilet / shower": true,
+    "Dogs welcome": true,
+    "Passport stamp": true,
+    "Baggage transfer point": false
+   },
+   "route_km": 14.4,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-29958",
+   "name": "West Highland Way Holidays",
+   "lon": -4.966896,
+   "lat": 56.713252,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "categories": [
+    "Passport Points",
+    "Self catering"
+   ],
+   "summary": "Nevis Pod, Coe Pod, Etive Pod and Riverside Pod are our 4 self-catering Glamping Pods. Each Pod is detached, private and secluded, yet spacious with a touch of comfort for two adults. Surrounded by nature, within the…",
+   "address": "The Garage, Leven Rd, Kinlochleven, PH50 4RP",
+   "phone": "07964738446",
+   "website": "http://www.westhighlandwayholidays.co.uk",
+   "source": "official",
+   "source_url": "https://www.westhighlandway.org/places/west-highland-way-holidays/",
+   "features": {
+    "Top-up tap (listed)": true,
+    "Toilet / shower": true,
+    "Dogs welcome": false,
+    "Passport stamp": true,
+    "Baggage transfer point": true
+   },
+   "route_km": 14.4,
+   "off_route_m": 270
+  }
+ ],
+ "notices": {
+  "checked": "2026-12-18",
+  "section": {
+   "status": "No closures or diversions are listed for this section.",
+   "detail": "The official Kingshouse to Kinlochleven page shows ‘Be aware: No updates at the moment’.",
+   "url": "https://www.westhighlandway.org/the-route/kingshouse-to-kinlochleven/"
+  },
+  "items": [
+   {
+    "date": "2026-11-03",
+    "title": "Storm Boelo – post-storm checks",
+    "scope": "Whole route",
+    "summary": "Trees are down in various places and rangers are still assessing the damage. Report storm damage to the West Highland Way team.",
+    "url": "https://www.westhighlandway.org/storm-boelo-post-storm-checks/"
+   },
+   {
+    "date": "2026-05-20",
+    "title": "Water consumption – guidance",
+    "scope": "Whole route",
+    "summary": "Use known drinking-water sources first. Treat stream water before drinking, because filtering alone may not make it safe.",
+    "url": "https://www.westhighlandway.org/water-consumption-guidance/"
+   },
+   {
+    "date": "2026-05-11",
+    "title": "Wild fire risk",
+    "scope": "Whole route",
+    "summary": "Use a camping stove. Never light open fires, BBQs or fire bowls during dry periods.",
+    "url": "https://www.westhighlandway.org/wild-fire-risk/"
+   }
+  ],
+  "all_url": "https://www.westhighlandway.org/notices/"
+ },
+ "guidance": {
+  "camping": {
+   "title": "Wild camping",
+   "summary": "The official guidance points to the Scottish Outdoor Access Code: keep groups small, camp well away from buildings and roads, leave no trace, and use a stove rather than an open fire.",
+   "url": "https://www.westhighlandway.org/wild-camping/",
+   "source": "westhighlandway.org (6 Sep 2024)"
+  },
+  "water": {
+   "title": "Drinking water on this section",
+   "summary": "There are no Scottish Water Top-up Taps on the official list between Kingshouse and Kinlochleven. The nearest official taps are at Tyndrum and at the finish in Fort William. Several Kinlochleven listings say they offer a top-up tap.",
+   "url": "https://www.westhighlandway.org/places/category/top-up-taps/"
+  },
+  "transport": {
+   "title": "Getting to and from the Way",
+   "points": [
+    "Milngavie, at the start of the Way, has regular trains and buses from Glasgow.",
+    "Trains run from Fort William back to Glasgow.",
+    "The Citylink coach from Glasgow to Fort William stops along the route, including at Glen Coe.",
+    "Ember runs an electric bus from Fort William to Edinburgh."
+   ],
+   "url": "https://www.westhighlandway.org/getting-started/getting-to-from-the-route/",
+   "planner": "https://www.travelinescotland.com/"
+  }
+ }
+}

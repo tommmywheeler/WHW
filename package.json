@@ -1,0 +1,30 @@
+{
+  "name": "whw",
+  "version": "1.0.0",
+  "description": "West Highland Way 3D map prototype: Kingshouse to Kinlochleven on Scottish LiDAR terrain",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tommmywheeler/whw.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tommmywheeler/whw/issues"
+  },
+  "homepage": "https://github.com/tommmywheeler/whw#readme",
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
+    "maplibre-contour": "^0.2.0",
+    "maplibre-gl": "^6.22.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "type": "module"
+}
