@@ -12,7 +12,7 @@ export function buildStyle({ base, bounds }) {
     tiles: [`${base}terrain/{z}/{x}/{y}.webp`],
     tileSize: 512,
     encoding: 'mapbox',
-    minzoom: 8,
+    minzoom: 7,
     maxzoom: 12,
     bounds,
   };

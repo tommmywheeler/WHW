@@ -35,10 +35,11 @@ L = cum[-1]
 stage_end_m = [cum[b] for b in breaks]
 
 # ---------------- Terrain 50 mosaic ----------------
-pad = 26000  # wide, low-detail surroundings
+pad = 120000  # very wide, low-detail backdrop (only coarse zooms are cut this far out)
 E0 = int((xy[:, 0].min() - pad) // 10000 * 10000); E1 = int(math.ceil((xy[:, 0].max() + pad) / 10000) * 10000)
 N0 = int((xy[:, 1].min() - pad) // 10000 * 10000); N1 = int(math.ceil((xy[:, 1].max() + pad) / 10000) * 10000)
-LET = {(1, 6): "nr", (2, 6): "ns", (1, 7): "nm", (2, 7): "nn", (1, 8): "ng", (2, 8): "nh"}
+LET = {(1, 5): "nw", (2, 5): "nx", (3, 5): "ny", (1, 6): "nr", (2, 6): "ns", (3, 6): "nt",
+       (1, 7): "nm", (2, 7): "nn", (3, 7): "no", (1, 8): "ng", (2, 8): "nh", (3, 8): "nj"}
 res = 50
 t50 = np.zeros(((N1 - N0) // res, (E1 - E0) // res), np.float32)
 zf = zipfile.ZipFile(f"{DATA}/t50/terr50_gagg_gb.zip")
@@ -46,7 +47,10 @@ names = {n.split("/")[-1][:4].lower(): n for n in zf.namelist() if n.endswith(".
 found = 0
 for e in range(E0, E1, 10000):
     for n in range(N0, N1, 10000):
-        key = f"{LET[(e // 100000, n // 100000)]}{(e % 100000) // 10000}{(n % 100000) // 10000}"
+        sq = LET.get((e // 100000, n // 100000))
+        if sq is None:
+            continue
+        key = f"{sq}{(e % 100000) // 10000}{(n % 100000) // 10000}"
         if key not in names:
             continue  # all-sea tile
         inner = zipfile.ZipFile(io.BytesIO(zf.read(names[key])))
@@ -124,7 +128,8 @@ world = box(-25.0, 45.0, 15.0, 70.0)
 rings = []
 # Non-overlapping bands: the corridor stays clear, the surroundings are a faded,
 # low-detail backdrop, and the far edge of the terrain fades out completely.
-BANDS = [(4000, 5500, 0.2), (5500, 7000, 0.42), (7000, 16000, 0.6), (16000, 19000, 0.75), (19000, 22000, 0.9), (22000, None, 1.0)]
+# corridor clear; everything else a uniformly faded backdrop all the way to the horizon
+BANDS = [(4000, 5500, 0.18), (5500, 7000, 0.34), (7000, None, 0.48)]
 for r0, r1, op in BANDS:
     inner = line_bng.buffer(r0, resolution=16).simplify(150)
     outer = line_bng.buffer(r1, resolution=16).simplify(150) if r1 else None
@@ -132,6 +137,7 @@ for r0, r1, op in BANDS:
     rings.append({"type": "Feature", "properties": {"opacity": op}, "geometry": mapping(g)})
 json.dump({"type": "FeatureCollection", "features": rings}, open(f"{PUB}/data/mask.geojson", "w"))
 core = line_bng.buffer(9500)
+mid = line_bng.buffer(30000)
 
 # ---------------- terrain-RGB tiles ----------------
 OUT = f"{PUB}/terrain"
@@ -152,16 +158,17 @@ def encode(h):
 
 count = size = 0
 ii = np.arange(TS) + 0.5
-for z in range(8, 13):
+for z in range(7, 13):
     x0, y0 = tile_xy(lonmin, latmax, z); x1, y1 = tile_xy(lonmax, latmin, z)
     for tx in range(int(x0), int(x1) + 1):
         for ty in range(int(y0), int(y1) + 1):
             # tile bounds in BNG (corners) to test against the corridor
             mxs = ((tx * TS + ii) / (TS * 2 ** z) - 0.5) * C
             mys = (0.5 - (ty * TS + ii) / (TS * 2 ** z)) * C
-            if z >= 11:
+            # z7-9 everywhere, z10 within 30 km of the route, z11-12 in the corridor
+            if z >= 10:
                 cx, cy = mer2bng.transform([mxs[0], mxs[-1], mxs[0], mxs[-1]], [mys[0], mys[0], mys[-1], mys[-1]])
-                if not box(min(cx), min(cy), max(cx), max(cy)).intersects(core):
+                if not box(min(cx), min(cy), max(cx), max(cy)).intersects(core if z >= 11 else mid):
                     continue
             MX, MY = np.meshgrid(mxs, mys)
             Xb, Yb = mer2bng.transform(MX, MY)

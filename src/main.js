@@ -34,7 +34,7 @@ const N = route.line.length;
 
 /* ---------------- Map ---------------- */
 const demSource = new mlcontour.DemSource({
-  url: `${BASE}terrain/{z}/{x}/{y}.webp`, encoding: 'mapbox', maxzoom: 12, minzoom: 8, sparse: true, worker: true,
+  url: `${BASE}terrain/{z}/{x}/{y}.webp`, encoding: 'mapbox', maxzoom: 12, minzoom: 7, sparse: true, worker: true,
 });
 demSource.setupMaplibre(maplibregl);
 
