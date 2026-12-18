@@ -66,8 +66,8 @@ export class Profile {
     el('path', { d: `M${pts.join('L')}`, fill: 'none', stroke: '#141414', 'stroke-width': 1.5, 'stroke-linejoin': 'round' }, svg);
 
     this.cur = el('g', { visibility: 'hidden' }, svg);
-    el('line', { y1: m.t, y2: base, stroke: '#FF5A1F', 'stroke-width': 1.5 }, this.cur);
-    el('circle', { r: 5, fill: '#FF5A1F' }, this.cur);
+    el('line', { y1: m.t, y2: base, stroke: '#141414', 'stroke-width': 1.5 }, this.cur);
+    el('circle', { r: 4, fill: '#141414' }, this.cur);
     this.placeCursor();
   }
 

@@ -17,7 +17,8 @@
    "website": "https://www.thehoneybeebakery.co.uk",
    "source_url": "https://www.westhighlandway.org/places/the-honeybee-bakery/",
    "route_km": 0.0,
-   "off_route_m": 140
+   "off_route_m": 140,
+   "source": "official"
   },
   {
    "id": "whw-33274",
@@ -35,7 +36,8 @@
    "website": "https://www.packtrekker.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/pack-trekker/",
    "route_km": 0.0,
-   "off_route_m": 2060
+   "off_route_m": 2060,
+   "source": "official"
   },
   {
    "id": "whw-32094",
@@ -52,7 +54,8 @@
    "website": "https://www.amsscotland.co.uk",
    "source_url": "https://www.westhighlandway.org/places/ams-baggage-transfers/",
    "route_km": 0.0,
-   "off_route_m": 230
+   "off_route_m": 230,
+   "source": "official"
   },
   {
    "id": "whw-30661",
@@ -69,7 +72,8 @@
    "website": "https://www.travel-lite-uk.com",
    "source_url": "https://www.westhighlandway.org/places/travel-lite-2/",
    "route_km": 0.0,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "source": "official"
   },
   {
    "id": "whw-28351",
@@ -86,7 +90,8 @@
    "website": "http://www.gavinsmill.org",
    "source_url": "https://www.westhighlandway.org/places/gavins-mill/",
    "route_km": 0.0,
-   "off_route_m": 220
+   "off_route_m": 220,
+   "source": "official"
   },
   {
    "id": "whw-34129",
@@ -104,7 +109,8 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/londis-milngavie/",
    "route_km": 0.0,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "source": "official"
   },
   {
    "id": "whw-28360",
@@ -121,7 +127,8 @@
    "website": "https://www.yourwateryourlife.co.uk/tap-marker/douglas-street-milngavie/",
    "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap-2/",
    "route_km": 0.0,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
   },
   {
    "id": "whw-33223",
@@ -138,7 +145,8 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/baxters-newsagents/",
    "route_km": 0.0,
-   "off_route_m": 110
+   "off_route_m": 110,
+   "source": "official"
   },
   {
    "id": "whw-33564",
@@ -155,7 +163,8 @@
    "website": "https://www.md-green.com/",
    "source_url": "https://www.westhighlandway.org/places/m-d-green-milngavie-pharmacy/",
    "route_km": 0.0,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "source": "official"
   },
   {
    "id": "whw-34362",
@@ -172,7 +181,8 @@
    "website": "https://jackobeers.com/",
    "source_url": "https://www.westhighlandway.org/places/jacko-beers/",
    "route_km": 0.0,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "source": "official"
   },
   {
    "id": "whw-31978",
@@ -190,7 +200,296 @@
    "website": "https://www.westendoutdoors.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/west-end-outdoors/",
    "route_km": 0.0,
-   "off_route_m": 2040
+   "off_route_m": 2040,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-4735316541",
+   "name": "Milngavie, Ashfield Road (before)",
+   "lon": -4.319077,
+   "lat": 55.93947,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4735316541",
+   "route_km": 0.0,
+   "off_route_m": 230
+  },
+  {
+   "id": "osm-node-4735316542",
+   "name": "Milngavie, Stewart Street (opp)",
+   "lon": -4.319762,
+   "lat": 55.940015,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4735316542",
+   "route_km": 0.0,
+   "off_route_m": 200
+  },
+  {
+   "id": "osm-node-11074863136",
+   "name": "Waitrose Café",
+   "lon": -4.315197,
+   "lat": 55.934272,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11074863136",
+   "route_km": 0.0,
+   "off_route_m": 810
+  },
+  {
+   "id": "osm-node-12115209680",
+   "name": "Jaw Brew",
+   "lon": -4.313661,
+   "lat": 55.940798,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 141 956 3946",
+   "website": "https://www.jawbrew.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12115209680",
+   "route_km": 0.0,
+   "off_route_m": 270
+  },
+  {
+   "id": "osm-node-12156718053",
+   "name": "Milngavie Fish & Chip Shop",
+   "lon": -4.319275,
+   "lat": 55.940655,
+   "groups": [
+    "food"
+   ],
+   "type": "Takeaway",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12156718053",
+   "route_km": 0.0,
+   "off_route_m": 120
+  },
+  {
+   "id": "osm-node-12156718065",
+   "name": "The Lomond",
+   "lon": -4.316543,
+   "lat": 55.941804,
+   "groups": [
+    "stay"
+   ],
+   "type": "Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://westhighlandapartments.co.uk/the-lomond",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12156718065",
+   "route_km": 0.0,
+   "off_route_m": 90
+  },
+  {
+   "id": "osm-node-12156840691",
+   "name": "Costa",
+   "lon": -4.315356,
+   "lat": 55.939568,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12156840691",
+   "route_km": 0.0,
+   "off_route_m": 260
+  },
+  {
+   "id": "osm-node-12891857771",
+   "name": "YO! Sushi",
+   "lon": -4.314534,
+   "lat": 55.940018,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12891857771",
+   "route_km": 0.0,
+   "off_route_m": 260
+  },
+  {
+   "id": "osm-way-146223209",
+   "name": "Restaurant",
+   "lon": -4.316153,
+   "lat": 55.934816,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/146223209",
+   "route_km": 0.0,
+   "off_route_m": 740
+  },
+  {
+   "id": "osm-way-226419686",
+   "name": "Day-Today",
+   "lon": -4.317549,
+   "lat": 55.937108,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/226419686",
+   "route_km": 0.0,
+   "off_route_m": 480
+  },
+  {
+   "id": "osm-way-443593726",
+   "name": "Best Foot Forward",
+   "lon": -4.30999,
+   "lat": 55.938576,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/443593726",
+   "route_km": 0.0,
+   "off_route_m": 580
+  },
+  {
+   "id": "osm-way-443744780",
+   "name": "Andiamo",
+   "lon": -4.310756,
+   "lat": 55.941623,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/443744780",
+   "route_km": 0.0,
+   "off_route_m": 440
+  },
+  {
+   "id": "osm-way-451085410",
+   "name": "Christine's on the Green",
+   "lon": -4.316956,
+   "lat": 55.937987,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/451085410",
+   "route_km": 0.0,
+   "off_route_m": 380
+  },
+  {
+   "id": "osm-way-452702815",
+   "name": "Premier Inn Milngavie",
+   "lon": -4.31572,
+   "lat": 55.934985,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.premierinn.com/gb/en/hotels/scotland/strathclyde/glasgow/glasgow-milngavie.html",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/452702815",
+   "route_km": 0.0,
+   "off_route_m": 720
+  },
+  {
+   "id": "osm-way-453811833",
+   "name": "Londis",
+   "lon": -4.311714,
+   "lat": 55.939364,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/453811833",
+   "route_km": 0.0,
+   "off_route_m": 440
+  },
+  {
+   "id": "osm-way-839005123",
+   "name": "Aldi",
+   "lon": -4.315109,
+   "lat": 55.932783,
+   "groups": [
+    "food"
+   ],
+   "type": "Supermarket",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.aldi.co.uk/store-finder/l/milngavie/unit-1-west-retail-park/c726",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/839005123",
+   "route_km": 0.0,
+   "off_route_m": 970
   },
   {
    "id": "whw-32086",
@@ -207,7 +506,8 @@
    "website": "https://creaturecomfortsglasgow.com/",
    "source_url": "https://www.westhighlandway.org/places/creature-comforts/",
    "route_km": 0.1,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
   },
   {
    "id": "whw-32193",
@@ -224,7 +524,8 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/graeme-pharmacy/",
    "route_km": 0.1,
-   "off_route_m": 140
+   "off_route_m": 140,
+   "source": "official"
   },
   {
    "id": "whw-33359",
@@ -241,7 +542,26 @@
    "website": "http:/www.garvieandco.com",
    "source_url": "https://www.westhighlandway.org/places/garvie-co/",
    "route_km": 0.1,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-443758688",
+   "name": "ShopLocal",
+   "lon": -4.310556,
+   "lat": 55.943733,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/443758688",
+   "route_km": 0.1,
+   "off_route_m": 510
   },
   {
    "id": "whw-34613",
@@ -259,7 +579,44 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-cafe/",
    "route_km": 0.2,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-12164564579",
+   "name": "Silver Kitchen",
+   "lon": -4.330329,
+   "lat": 55.941566,
+   "groups": [
+    "food"
+   ],
+   "type": "Takeaway",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 141 956 5606",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12164564579",
+   "route_km": 0.3,
+   "off_route_m": 700
+  },
+  {
+   "id": "osm-node-1783174283",
+   "name": "Day-Today",
+   "lon": -4.332594,
+   "lat": 55.946658,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1783174283",
+   "route_km": 0.7,
+   "off_route_m": 660
   },
   {
    "id": "whw-31738",
@@ -278,7 +635,26 @@
    "website": "https://westhighlandway.info/",
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-hotel-campsite/",
    "route_km": 6.2,
-   "off_route_m": 720
+   "off_route_m": 720,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-11146374567",
+   "name": "West Highland Way Hotel",
+   "lon": -4.336864,
+   "lat": 55.98992,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+447488261730",
+   "website": "https://westhighlandway.info/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11146374567",
+   "route_km": 6.2,
+   "off_route_m": 640
   },
   {
    "id": "whw-32212",
@@ -298,7 +674,8 @@
    "website": "https://www.edenmill.co.uk/accommodation/",
    "source_url": "https://www.westhighlandway.org/places/edenmill-rooms/",
    "route_km": 6.7,
-   "off_route_m": 1870
+   "off_route_m": 1870,
+   "source": "official"
   },
   {
    "id": "whw-33553",
@@ -315,7 +692,26 @@
    "website": "https://www.adventurebairns.co.uk",
    "source_url": "https://www.westhighlandway.org/places/adventure-bairns/",
    "route_km": 7.9,
-   "off_route_m": 1250
+   "off_route_m": 1250,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-11035423178",
+   "name": "Drinking water",
+   "lon": -4.362756,
+   "lat": 56.014157,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11035423178",
+   "route_km": 10.4,
+   "off_route_m": 400
   },
   {
    "id": "whw-34481",
@@ -333,7 +729,44 @@
    "website": "https://thebeechtreeinn.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/the-inn-shop-ltd-t-a-the-beech-tree-inn/",
    "route_km": 11.1,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-1762620732",
+   "name": "The Beech Tree",
+   "lon": -4.370676,
+   "lat": 56.020926,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1762620732",
+   "route_km": 11.3,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-11130558270",
+   "name": "Drinking water",
+   "lon": -4.370953,
+   "lat": 56.020954,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130558270",
+   "route_km": 11.3,
+   "off_route_m": 10
   },
   {
    "id": "whw-30813",
@@ -351,7 +784,8 @@
    "website": "https://www.turnipthebeet.co.uk",
    "source_url": "https://www.westhighlandway.org/places/turnip-the-beet-2/",
    "route_km": 12.3,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
   },
   {
    "id": "whw-31242",
@@ -369,7 +803,62 @@
    "website": "http://www.alfiecoffee.co.uk",
    "source_url": "https://www.westhighlandway.org/places/alfie-co-country-coffee-house-gift-shop/",
    "route_km": 13.1,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-10814728038",
+   "name": "Eatery",
+   "lon": -4.386841,
+   "lat": 56.033602,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/10814728038",
+   "route_km": 13.1,
+   "off_route_m": 130
+  },
+  {
+   "id": "osm-node-2510744380",
+   "name": "Roundabout",
+   "lon": -4.395309,
+   "lat": 56.037516,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2510744380",
+   "route_km": 13.7,
+   "off_route_m": 110
+  },
+  {
+   "id": "osm-node-12114107564",
+   "name": "Campsite",
+   "lon": -4.426399,
+   "lat": 56.054929,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12114107564",
+   "route_km": 17.4,
+   "off_route_m": 370
   },
   {
    "id": "whw-28334",
@@ -387,7 +876,44 @@
    "website": "http://www.drymencamping.co.uk",
    "source_url": "https://www.westhighlandway.org/places/drymen-camping/",
    "route_km": 17.5,
+   "off_route_m": 20,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-11165628245",
+   "name": "Drinking water",
+   "lon": -4.432145,
+   "lat": 56.053532,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11165628245",
+   "route_km": 17.5,
    "off_route_m": 20
+  },
+  {
+   "id": "osm-node-11165634285",
+   "name": "Honesty Baker (self service)",
+   "lon": -4.4314,
+   "lat": 56.053132,
+   "groups": [
+    "food"
+   ],
+   "type": "Bakery",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11165634285",
+   "route_km": 17.5,
+   "off_route_m": 50
   },
   {
    "id": "whw-28332",
@@ -405,7 +931,26 @@
    "website": "http://www.altquhurbyre.co.uk",
    "source_url": "https://www.westhighlandway.org/places/altquhur-byre/",
    "route_km": 17.6,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-14222516214",
+   "name": "Campsite",
+   "lon": -4.435532,
+   "lat": 56.06194,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222516214",
+   "route_km": 18.5,
+   "off_route_m": 40
   },
   {
    "id": "whw-34330",
@@ -423,7 +968,8 @@
    "website": "https://www.foxglovecottages.com/",
    "source_url": "https://www.westhighlandway.org/places/foxglove-cottages-loch-lomond/",
    "route_km": 18.7,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "source": "official"
   },
   {
    "id": "whw-34438",
@@ -440,7 +986,26 @@
    "website": "https://www.barnowlcabins.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/barn-owl-cabins/",
    "route_km": 18.7,
-   "off_route_m": 220
+   "off_route_m": 220,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-4161662687",
+   "name": "Mulberry Lodge B&B",
+   "lon": -4.437817,
+   "lat": 56.065254,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://mulberrylodge.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4161662687",
+   "route_km": 18.9,
+   "off_route_m": 50
   },
   {
    "id": "whw-34314",
@@ -459,7 +1024,8 @@
    "website": "https://www.clachaninndrymen.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/the-clachan-inn/",
    "route_km": 19.0,
-   "off_route_m": 870
+   "off_route_m": 870,
+   "source": "official"
   },
   {
    "id": "whw-31036",
@@ -476,7 +1042,80 @@
    "website": "https://www.drymenbakery.co.uk",
    "source_url": "https://www.westhighlandway.org/places/drymen-bakery/",
    "route_km": 19.0,
+   "off_route_m": 820,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-4263416629",
+   "name": "Elmbank Self Catering B&B",
+   "lon": -4.45165,
+   "lat": 56.065892,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 7977756226",
+   "website": "http://elmbank-drymen.com/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4263416629",
+   "route_km": 19.0,
+   "off_route_m": 790
+  },
+  {
+   "id": "osm-node-4284749190",
+   "name": "Skoosh",
+   "lon": -4.452071,
+   "lat": 56.064216,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1360 661212",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4284749190",
+   "route_km": 19.0,
+   "off_route_m": 840
+  },
+  {
+   "id": "osm-node-7737926552",
+   "name": "The Hawthorns",
+   "lon": -4.452108,
+   "lat": 56.065369,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/7737926552",
+   "route_km": 19.0,
    "off_route_m": 820
+  },
+  {
+   "id": "osm-way-94521117",
+   "name": "Buchanan Arms Hotel",
+   "lon": -4.451561,
+   "lat": 56.063457,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/94521117",
+   "route_km": 19.0,
+   "off_route_m": 830
   },
   {
    "id": "whw-28313",
@@ -493,7 +1132,8 @@
    "website": "http://www.bolziccos.com",
    "source_url": "https://www.westhighlandway.org/places/bolziccos-bed-breakfast/",
    "route_km": 19.3,
-   "off_route_m": 760
+   "off_route_m": 760,
+   "source": "official"
   },
   {
    "id": "whw-28348",
@@ -509,6 +1149,43 @@
    "phone": "07900 525 291",
    "website": "https://www.shandonfarmhousebedandbreakfast.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/shandon-farmhouse/",
+   "route_km": 19.3,
+   "off_route_m": 750,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-3760739788",
+   "name": "Ashbank",
+   "lon": -4.452677,
+   "lat": 56.06659,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3760739788",
+   "route_km": 19.3,
+   "off_route_m": 840
+  },
+  {
+   "id": "osm-way-443805719",
+   "name": "Kip in the Kirk",
+   "lon": -4.451181,
+   "lat": 56.06648,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.kipinthekirk.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/443805719",
    "route_km": 19.3,
    "off_route_m": 750
   },
@@ -528,7 +1205,80 @@
    "website": "http://www.glenalva-drymen.co.uk",
    "source_url": "https://www.westhighlandway.org/places/glenalva-bb/",
    "route_km": 19.4,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-4160642490",
+   "name": "Shandon Farmhouse B&B",
+   "lon": -4.44502,
+   "lat": 56.073673,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4160642490",
+   "route_km": 19.4,
+   "off_route_m": 680
+  },
+  {
+   "id": "osm-node-9897423719",
+   "name": "Campsite",
+   "lon": -4.437651,
+   "lat": 56.081956,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9897423719",
+   "route_km": 21.3,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-14222496682",
+   "name": "Campsite",
+   "lon": -4.445631,
+   "lat": 56.08464,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222496682",
+   "route_km": 22.0,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-11130583297",
+   "name": "Campsite",
+   "lon": -4.464396,
+   "lat": 56.085622,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130583297",
+   "route_km": 23.3,
+   "off_route_m": 40
   },
   {
    "id": "whw-34759",
@@ -545,7 +1295,26 @@
    "website": "http://themarhuts.co.uk",
    "source_url": "https://www.westhighlandway.org/places/the-mar-huts/",
    "route_km": 24.7,
-   "off_route_m": 1490
+   "off_route_m": 1490,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-9773491025",
+   "name": "Campsite",
+   "lon": -4.488793,
+   "lat": 56.095059,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9773491025",
+   "route_km": 25.4,
+   "off_route_m": 50
   },
   {
    "id": "whw-28295",
@@ -562,7 +1331,8 @@
    "website": "http://www.whw-bb-lochlomond.com/",
    "source_url": "https://www.westhighlandway.org/places/arrochoile-bb/",
    "route_km": 30.1,
-   "off_route_m": 510
+   "off_route_m": 510,
+   "source": "official"
   },
   {
    "id": "whw-30549",
@@ -581,7 +1351,8 @@
    "website": "https://www.theoaktreeinn.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/the-oak-tree-inn/",
    "route_km": 30.6,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "source": "official"
   },
   {
    "id": "whw-28359",
@@ -598,7 +1369,62 @@
    "website": "https://www.yourwateryourlife.co.uk/tap-marker/tom-weir-gardens-balmaha/",
    "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap/",
    "route_km": 30.6,
-   "off_route_m": 200
+   "off_route_m": 200,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-3120602605",
+   "name": "Balmaha Car Park",
+   "lon": -4.539592,
+   "lat": 56.084627,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3120602605",
+   "route_km": 30.6,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-8867721197",
+   "name": "Top Up Tap",
+   "lon": -4.541294,
+   "lat": 56.084511,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.yourwateryourlife.co.uk/location/tom-weir-gardens-balmaha/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/8867721197",
+   "route_km": 30.7,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-way-277825090",
+   "name": "Balmaha Cottage",
+   "lon": -4.540804,
+   "lat": 56.084584,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/277825090",
+   "route_km": 30.7,
+   "off_route_m": 20
   },
   {
    "id": "whw-31114",
@@ -615,7 +1441,26 @@
    "website": "https://balmahabunkhouse.com/",
    "source_url": "https://www.westhighlandway.org/places/balmaha-bunkhouse/",
    "route_km": 30.8,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-2313749957",
+   "name": "Ferry",
+   "lon": -4.543351,
+   "lat": 56.083877,
+   "groups": [
+    "transport"
+   ],
+   "type": "Ferry",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2313749957",
+   "route_km": 30.9,
+   "off_route_m": 90
   },
   {
    "id": "whw-31692",
@@ -632,7 +1477,26 @@
    "website": "https://www.loch-lomond-waterfront.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/loch-lomond-waterfront-lodges/",
    "route_km": 31.4,
-   "off_route_m": 110
+   "off_route_m": 110,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-11165621480",
+   "name": "Drinking water",
+   "lon": -4.561581,
+   "lat": 56.100203,
+   "groups": [
+    "water"
+   ],
+   "type": "Water tap",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11165621480",
+   "route_km": 33.7,
+   "off_route_m": 40
   },
   {
    "id": "whw-31143",
@@ -651,7 +1515,134 @@
    "website": "http://www.cashel-campsite.com",
    "source_url": "https://www.westhighlandway.org/places/cashel-campsite/",
    "route_km": 35.8,
+   "off_route_m": 90,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-229580713",
+   "name": "Sallochy Campsite - Woodland Camping",
+   "lon": -4.607328,
+   "lat": 56.127167,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.lochlomond-trossachs.org/things-to-do/camping/find-a-campsite/sallochy-campsite/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/229580713",
+   "route_km": 38.5,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-11130583303",
+   "name": "Drinking water",
+   "lon": -4.607974,
+   "lat": 56.127715,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130583303",
+   "route_km": 38.6,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-2327987339",
+   "name": "Coille Mhor Cottage",
+   "lon": -4.624122,
+   "lat": 56.141417,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2327987339",
+   "route_km": 41.0,
+   "off_route_m": 450
+  },
+  {
+   "id": "osm-way-1188431843",
+   "name": "Lochan Maol Dhuinne Camping permit area March-September",
+   "lon": -4.63964,
+   "lat": 56.142975,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.lochlomond-trossachs.org/things-to-do/camping/get-a-permit/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1188431843",
+   "route_km": 41.9,
    "off_route_m": 90
+  },
+  {
+   "id": "osm-node-410864818",
+   "name": "Rowardennan Hotel",
+   "lon": -4.641418,
+   "lat": 56.149314,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/410864818",
+   "route_km": 42.7,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-969244871",
+   "name": "The Clansman",
+   "lon": -4.641347,
+   "lat": 56.149499,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+441360 870273",
+   "website": "https://www.rowardennanhotel.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/969244871",
+   "route_km": 42.7,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-11993646459",
+   "name": "Drinking water",
+   "lon": -4.641521,
+   "lat": 56.149546,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11993646459",
+   "route_km": 42.7,
+   "off_route_m": 20
   },
   {
    "id": "whw-34469",
@@ -668,7 +1659,26 @@
    "website": "http://www.hot-tottie.com",
    "source_url": "https://www.westhighlandway.org/places/hot-tottie/",
    "route_km": 42.8,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-9575327268",
+   "name": "Top Up Tap",
+   "lon": -4.641458,
+   "lat": 56.152142,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.yourwateryourlife.co.uk/location/ben-lomond-car-park-rowardennan/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9575327268",
+   "route_km": 43.0,
+   "off_route_m": 30
   },
   {
    "id": "whw-29731",
@@ -685,7 +1695,8 @@
    "website": "https://booking-directly.com/widgets/g0SZY4znjjBYgqFNderQIuYkcjm9EGL2x8SNWmEegYUdBTTNpqGbkVbq34hD9/properties/unit-selection",
    "source_url": "https://www.westhighlandway.org/places/direct-light/",
    "route_km": 43.6,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "source": "official"
   },
   {
    "id": "whw-31448",
@@ -702,7 +1713,26 @@
    "website": "https://www.hostellingscotland.org.uk/hostels/rowardennan/",
    "source_url": "https://www.westhighlandway.org/places/rowardennan-lodge-youth-hostel/",
    "route_km": 43.6,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-410864835",
+   "name": "Ferry",
+   "lon": -4.644027,
+   "lat": 56.157249,
+   "groups": [
+    "transport"
+   ],
+   "type": "Ferry",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/410864835",
+   "route_km": 43.6,
+   "off_route_m": 140
   },
   {
    "id": "whw-28330",
@@ -719,7 +1749,242 @@
    "website": "https://www.nts.org.uk/holiday-accommodation/bunkhouses/ben-lomond-bunkhouse",
    "source_url": "https://www.westhighlandway.org/places/ben-lomond-bunkhouse/",
    "route_km": 43.8,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-7737771644",
+   "name": "Ben Lomond Cottage",
+   "lon": -4.641268,
+   "lat": 56.159587,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/7737771644",
+   "route_km": 43.9,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-11169504238",
+   "name": "Honesty Box (self-service)",
+   "lon": -4.641906,
+   "lat": 56.159426,
+   "groups": [
+    "food"
+   ],
+   "type": "Takeaway",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11169504238",
+   "route_km": 43.9,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-11130723710",
+   "name": "Campsite",
+   "lon": -4.656045,
+   "lat": 56.172142,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130723710",
+   "route_km": 45.6,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-way-1295100750",
+   "name": "Firkin Point D Wild camping permit area March-September",
+   "lon": -4.665916,
+   "lat": 56.165914,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.lochlomond-trossachs.org/things-to-do/camping/get-a-permit/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1295100750",
+   "route_km": 45.6,
+   "off_route_m": 920
+  },
+  {
+   "id": "osm-node-11130723713",
+   "name": "Campsite",
+   "lon": -4.660912,
+   "lat": 56.174289,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130723713",
+   "route_km": 46.0,
+   "off_route_m": 120
+  },
+  {
+   "id": "osm-node-11130723714",
+   "name": "Campsite",
+   "lon": -4.663009,
+   "lat": 56.175449,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130723714",
+   "route_km": 46.2,
+   "off_route_m": 130
+  },
+  {
+   "id": "osm-node-9897423720",
+   "name": "Campsite",
+   "lon": -4.673506,
+   "lat": 56.181753,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9897423720",
+   "route_km": 47.1,
+   "off_route_m": 370
+  },
+  {
+   "id": "osm-node-11130723716",
+   "name": "Campsite",
+   "lon": -4.679842,
+   "lat": 56.194212,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130723716",
+   "route_km": 48.6,
+   "off_route_m": 120
+  },
+  {
+   "id": "osm-node-11130723715",
+   "name": "Campsite",
+   "lon": -4.68024,
+   "lat": 56.195421,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130723715",
+   "route_km": 48.8,
+   "off_route_m": 130
+  },
+  {
+   "id": "osm-way-446514074",
+   "name": "Rowchoish",
+   "lon": -4.683677,
+   "lat": 56.202258,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bothy",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.mountainbothies.org.uk/bothies/southwest-highlands-islands/rowchoish/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/446514074",
+   "route_km": 49.6,
+   "off_route_m": 220
+  },
+  {
+   "id": "osm-node-11130755236",
+   "name": "Campsite",
+   "lon": -4.6751,
+   "lat": 56.209392,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130755236",
+   "route_km": 50.5,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-11130755235",
+   "name": "Campsite",
+   "lon": -4.674495,
+   "lat": 56.216983,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130755235",
+   "route_km": 51.4,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-11130755237",
+   "name": "Campsite",
+   "lon": -4.676066,
+   "lat": 56.219346,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130755237",
+   "route_km": 51.6,
+   "off_route_m": 50
   },
   {
    "id": "whw-34587",
@@ -736,7 +2001,152 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/cailness-cottage-cafe/",
    "route_km": 51.7,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-12114353985",
+   "name": "Campsite",
+   "lon": -4.676552,
+   "lat": 56.223634,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12114353985",
+   "route_km": 52.2,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-9897423519",
+   "name": "Campsite",
+   "lon": -4.677723,
+   "lat": 56.224592,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9897423519",
+   "route_km": 52.3,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-11130755242",
+   "name": "Campsite",
+   "lon": -4.680936,
+   "lat": 56.230939,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130755242",
+   "route_km": 53.1,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-11130755243",
+   "name": "Campsite",
+   "lon": -4.684338,
+   "lat": 56.238911,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130755243",
+   "route_km": 54.0,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-969339260",
+   "name": "Inversnaid Hotel",
+   "lon": -4.684448,
+   "lat": 56.243135,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1877 386 223",
+   "website": "http://www.lochsandglens.com/HotelInversnaid.asp",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/969339260",
+   "route_km": 54.5,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-969339263",
+   "name": "Inversnaid Lodge",
+   "lon": -4.681015,
+   "lat": 56.243915,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1877 386 254",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/969339263",
+   "route_km": 54.5,
+   "off_route_m": 240
+  },
+  {
+   "id": "osm-node-9411502854",
+   "name": "Drinking water",
+   "lon": -4.68454,
+   "lat": 56.242809,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9411502854",
+   "route_km": 54.5,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-3022920950",
+   "name": "Ferry",
+   "lon": -4.685671,
+   "lat": 56.242824,
+   "groups": [
+    "transport"
+   ],
+   "type": "Ferry",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3022920950",
+   "route_km": 54.6,
+   "off_route_m": 70
   },
   {
    "id": "whw-30376",
@@ -754,7 +2164,188 @@
    "website": "https://inversnaid.com/",
    "source_url": "https://www.westhighlandway.org/places/inversnaid-bunkhouse/",
    "route_km": 54.7,
-   "off_route_m": 920
+   "off_route_m": 920,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-1295100747",
+   "name": "Inveruglas camping permit area March-September",
+   "lon": -4.707739,
+   "lat": 56.25234,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.lochlomond-trossachs.org/things-to-do/camping/get-a-permit/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1295100747",
+   "route_km": 56.0,
+   "off_route_m": 860
+  },
+  {
+   "id": "osm-node-9897423721",
+   "name": "Campsite",
+   "lon": -4.692313,
+   "lat": 56.25938,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9897423721",
+   "route_km": 56.6,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-11130710973",
+   "name": "Campsite",
+   "lon": -4.695194,
+   "lat": 56.284467,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130710973",
+   "route_km": 59.5,
+   "off_route_m": 110
+  },
+  {
+   "id": "osm-node-11130710974",
+   "name": "Campsite",
+   "lon": -4.694115,
+   "lat": 56.284467,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11130710974",
+   "route_km": 59.5,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-way-278797747",
+   "name": "Doune Byre",
+   "lon": -4.695889,
+   "lat": 56.293063,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bothy",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.mountainbothies.org.uk/bothies/southwest-highlands-islands/doune-byre/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/278797747",
+   "route_km": 60.5,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-4896947700",
+   "name": "Ardleish Pier",
+   "lon": -4.704824,
+   "lat": 56.301341,
+   "groups": [
+    "transport"
+   ],
+   "type": "Ferry",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1301 704243",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4896947700",
+   "route_km": 61.6,
+   "off_route_m": 120
+  },
+  {
+   "id": "osm-node-3266706459",
+   "name": "Ardlui Holiday Home Park",
+   "lon": -4.71966,
+   "lat": 56.304412,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1301704243;+44 1301704269",
+   "website": "https://ardlui.com/campsite-loch-lomond/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3266706459",
+   "route_km": 62.0,
+   "off_route_m": 860
+  },
+  {
+   "id": "osm-node-512565084",
+   "name": "The Drovers Inn",
+   "lon": -4.721769,
+   "lat": 56.328382,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/512565084",
+   "route_km": 65.0,
+   "off_route_m": 310
+  },
+  {
+   "id": "osm-node-1749721519",
+   "name": "Rose Cottage",
+   "lon": -4.722507,
+   "lat": 56.329499,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1301 704255",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1749721519",
+   "route_km": 65.0,
+   "off_route_m": 350
+  },
+  {
+   "id": "osm-node-13128847620",
+   "name": "Drinking water",
+   "lon": -4.72189,
+   "lat": 56.328315,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/13128847620",
+   "route_km": 65.0,
+   "off_route_m": 320
   },
   {
    "id": "whw-30705",
@@ -772,7 +2363,44 @@
    "website": "https://beinglascampsite.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/beinglas-campsite/",
    "route_km": 65.2,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-14265749001",
+   "name": "Drinking water",
+   "lon": -4.716891,
+   "lat": 56.33075,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14265749001",
+   "route_km": 65.2,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-14222527751",
+   "name": "Campsite",
+   "lon": -4.666684,
+   "lat": 56.36194,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222527751",
+   "route_km": 70.5,
+   "off_route_m": 10
   },
   {
    "id": "whw-32104",
@@ -789,7 +2417,8 @@
    "website": "https://www.inverardran.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/inverardran-house/",
    "route_km": 74.6,
-   "off_route_m": 1650
+   "off_route_m": 1650,
+   "source": "official"
   },
   {
    "id": "whw-31432",
@@ -806,7 +2435,8 @@
    "website": "https://www.hostellingscotland.org.uk/hostels/crianlarich/",
    "source_url": "https://www.westhighlandway.org/places/crianlarich-youth-hostel/",
    "route_km": 74.6,
-   "off_route_m": 1000
+   "off_route_m": 1000,
+   "source": "official"
   },
   {
    "id": "whw-30689",
@@ -824,7 +2454,8 @@
    "website": "https://www.crianlarichstore.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/crianlarich-stores/",
    "route_km": 74.6,
-   "off_route_m": 960
+   "off_route_m": 960,
+   "source": "official"
   },
   {
    "id": "whw-33928",
@@ -842,7 +2473,26 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/carna-cottage-the-posh-bothy/",
    "route_km": 74.8,
-   "off_route_m": 610
+   "off_route_m": 610,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-14222520165",
+   "name": "Campsite",
+   "lon": -4.633012,
+   "lat": 56.391078,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222520165",
+   "route_km": 74.8,
+   "off_route_m": 40
   },
   {
    "id": "whw-30512",
@@ -860,7 +2510,350 @@
    "website": "http://www.lodgehouse.co.uk",
    "source_url": "https://www.westhighlandway.org/places/lodge-house/",
    "route_km": 75.2,
-   "off_route_m": 650
+   "off_route_m": 650,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-3101842570",
+   "name": "Ewich Guest House  Bed & Breakfast",
+   "lon": -4.655317,
+   "lat": 56.410174,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 18 38 300 300;+44 7790 384947",
+   "website": "http://www.ewich.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3101842570",
+   "route_km": 77.8,
+   "off_route_m": 280
+  },
+  {
+   "id": "osm-node-13017397301",
+   "name": "Campsite",
+   "lon": -4.660308,
+   "lat": 56.411209,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/13017397301",
+   "route_km": 78.4,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-way-1181191597",
+   "name": "Campsite",
+   "lon": -4.669714,
+   "lat": 56.423978,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1181191597",
+   "route_km": 80.2,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-10969664000",
+   "name": "Water tap",
+   "lon": -4.669871,
+   "lat": 56.42464,
+   "groups": [
+    "water"
+   ],
+   "type": "Water tap",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/10969664000",
+   "route_km": 80.3,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-1749662809",
+   "name": "Strathfillan House",
+   "lon": -4.67818,
+   "lat": 56.421993,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1838 400228",
+   "website": "http://www.tyndrum.com/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1749662809",
+   "route_km": 80.9,
+   "off_route_m": 90
+  },
+  {
+   "id": "osm-node-5126522332",
+   "name": "Artisan Café & Deli",
+   "lon": -4.677974,
+   "lat": 56.421923,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1838 400391",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/5126522332",
+   "route_km": 80.9,
+   "off_route_m": 100
+  },
+  {
+   "id": "osm-node-9773493529",
+   "name": "Campsite",
+   "lon": -4.684559,
+   "lat": 56.422819,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9773493529",
+   "route_km": 81.3,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-way-335209581",
+   "name": "Glengarry House",
+   "lon": -4.702615,
+   "lat": 56.431331,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/335209581",
+   "route_km": 83.3,
+   "off_route_m": 170
+  },
+  {
+   "id": "osm-node-4172844823",
+   "name": "Reception & Shop",
+   "lon": -4.708912,
+   "lat": 56.433459,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4172844823",
+   "route_km": 83.7,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-way-59688792",
+   "name": "Muthu Royal Hotel",
+   "lon": -4.710315,
+   "lat": 56.4347,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/59688792",
+   "route_km": 83.8,
+   "off_route_m": 120
+  },
+  {
+   "id": "osm-way-1119048632",
+   "name": "Tyndrum Lodges",
+   "lon": -4.708639,
+   "lat": 56.433929,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1119048632",
+   "route_km": 83.8,
+   "off_route_m": 90
+  },
+  {
+   "id": "osm-node-3892560220",
+   "name": "Pine Trees Leisure Park",
+   "lon": -4.708365,
+   "lat": 56.43448,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3892560220",
+   "route_km": 83.8,
+   "off_route_m": 130
+  },
+  {
+   "id": "osm-node-740551762",
+   "name": "Public Toilets",
+   "lon": -4.710297,
+   "lat": 56.435538,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/740551762",
+   "route_km": 83.9,
+   "off_route_m": 200
+  },
+  {
+   "id": "osm-node-4165969889",
+   "name": "Dalkell Cottage",
+   "lon": -4.71108,
+   "lat": 56.43514,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4165969889",
+   "route_km": 83.9,
+   "off_route_m": 150
+  },
+  {
+   "id": "osm-node-12945164107",
+   "name": "Drinking water",
+   "lon": -4.711887,
+   "lat": 56.433311,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12945164107",
+   "route_km": 83.9,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-way-527288460",
+   "name": "Kilbride Lodge",
+   "lon": -4.711702,
+   "lat": 56.434526,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://kilbridelodge.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/527288460",
+   "route_km": 83.9,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-way-1173115067",
+   "name": "Chalet",
+   "lon": -4.711774,
+   "lat": 56.433205,
+   "groups": [
+    "stay"
+   ],
+   "type": "Chalet",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1173115067",
+   "route_km": 83.9,
+   "off_route_m": 70
+  },
+  {
+   "id": "osm-way-1172724074",
+   "name": "By the Way",
+   "lon": -4.712824,
+   "lat": 56.433707,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://tyndrumbytheway.com",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1172724074",
+   "route_km": 84.0,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-7197486218",
+   "name": "Tyndrum Lower",
+   "lon": -4.713444,
+   "lat": 56.433605,
+   "groups": [
+    "transport"
+   ],
+   "type": "Railway station",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/7197486218",
+   "route_km": 84.0,
+   "off_route_m": 70
   },
   {
    "id": "whw-31125",
@@ -879,7 +2872,8 @@
    "website": "https://highlandholidays.com/parks/tyndrum/?gclid=CjwKCAjwyqWkBhBMEiwAp2yUFqXihb2RS_qg02rh-cmKwWX9p2FUpb8AlZjHBMeCJ3Veq3OTLD82uxoCP6MQAvD_BwE",
    "source_url": "https://www.westhighlandway.org/places/tyndrum-holiday-park/",
    "route_km": 84.3,
-   "off_route_m": 160
+   "off_route_m": 160,
+   "source": "official"
   },
   {
    "id": "whw-28335",
@@ -897,7 +2891,8 @@
    "website": "https://www.therealfoodcafe.com/",
    "source_url": "https://www.westhighlandway.org/places/the-real-food-cafe/",
    "route_km": 84.3,
-   "off_route_m": 210
+   "off_route_m": 210,
+   "source": "official"
   },
   {
    "id": "whw-28329",
@@ -915,7 +2910,8 @@
    "website": "http://www.thegreenwellystop.co.uk",
    "source_url": "https://www.westhighlandway.org/places/the-green-welly-stop/",
    "route_km": 84.3,
-   "off_route_m": 210
+   "off_route_m": 210,
+   "source": "official"
   },
   {
    "id": "whw-33375",
@@ -932,7 +2928,98 @@
    "website": "https://www.muthuhotelsmgm.com/muthu-ben-doran-hotel.html",
    "source_url": "https://www.westhighlandway.org/places/ben-doran-hotel-tyndrum/",
    "route_km": 84.3,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-27864045",
+   "name": "The Tyndrum Inn Restaurant",
+   "lon": -4.711456,
+   "lat": 56.437351,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/27864045",
+   "route_km": 84.5,
+   "off_route_m": 150
+  },
+  {
+   "id": "osm-way-59688781",
+   "name": "Clifton Cottage B&B",
+   "lon": -4.714176,
+   "lat": 56.43782,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/59688781",
+   "route_km": 84.5,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-1509156911",
+   "name": "Drinking water",
+   "lon": -4.712769,
+   "lat": 56.43816,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1509156911",
+   "route_km": 84.6,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-4165952991",
+   "name": "KeyStore",
+   "lon": -4.713463,
+   "lat": 56.438601,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1838 400275",
+   "website": "https://www.keystore.co.uk/store/keystore-express-tyndrum/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4165952991",
+   "route_km": 84.6,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-1386523855",
+   "name": "Auch Lodge",
+   "lon": -4.722944,
+   "lat": 56.481196,
+   "groups": [
+    "stay"
+   ],
+   "type": "Chalet",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://www.auch-invermeran.co.uk/http://www.auch-invermeran.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1386523855",
+   "route_km": 89.5,
+   "off_route_m": 270
   },
   {
    "id": "whw-34729",
@@ -949,7 +3036,44 @@
    "website": "https://www.auchestate.com",
    "source_url": "https://www.westhighlandway.org/places/auch-estate/",
    "route_km": 90.0,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-12110716583",
+   "name": "Campsite",
+   "lon": -4.724014,
+   "lat": 56.485915,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12110716583",
+   "route_km": 90.4,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-6750131461",
+   "name": "Bridge of Orchy",
+   "lon": -4.764319,
+   "lat": 56.516395,
+   "groups": [
+    "transport"
+   ],
+   "type": "Railway station",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/6750131461",
+   "route_km": 94.8,
+   "off_route_m": 40
   },
   {
    "id": "whw-33764",
@@ -966,7 +3090,8 @@
    "website": "http://www.60mileinn.com",
    "source_url": "https://www.westhighlandway.org/places/60-mile-inn/",
    "route_km": 94.9,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "source": "official"
   },
   {
    "id": "whw-28637",
@@ -984,7 +3109,8 @@
    "website": "https://www.westhighlandwaysleeper.com/",
    "source_url": "https://www.westhighlandway.org/places/the-west-highland-way-sleeper/",
    "route_km": 95.0,
-   "off_route_m": 0
+   "off_route_m": 0,
+   "source": "official"
   },
   {
    "id": "whw-30591",
@@ -1001,7 +3127,206 @@
    "website": "https://www.greenstonelodge.co.uk",
    "source_url": "https://www.westhighlandway.org/places/greenstone-lodge/",
    "route_km": 95.1,
+   "off_route_m": 30,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-3800049081",
+   "name": "Hotel",
+   "lon": -4.768871,
+   "lat": 56.517399,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/3800049081",
+   "route_km": 95.1,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-4218094255",
+   "name": "Drinking water",
+   "lon": -4.768841,
+   "lat": 56.517736,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4218094255",
+   "route_km": 95.1,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-5094622524",
+   "name": "Bridge of Orchy Hotel",
+   "lon": -4.768938,
+   "lat": 56.517705,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/5094622524",
+   "route_km": 95.1,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-way-585757445",
+   "name": "Bridge of Orchy Hotel",
+   "lon": -4.769422,
+   "lat": 56.517515,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.bridgeoforchy.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/585757445",
+   "route_km": 95.2,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-way-376602248",
+   "name": "Campsite",
+   "lon": -4.770896,
+   "lat": 56.518241,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/376602248",
+   "route_km": 95.3,
    "off_route_m": 30
+  },
+  {
+   "id": "osm-node-6431142486",
+   "name": "Country House Walkers Bar",
+   "lon": -4.807557,
+   "lat": 56.532915,
+   "groups": [
+    "food"
+   ],
+   "type": "Bar",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/6431142486",
+   "route_km": 98.9,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-12162389049",
+   "name": "Inverornan Hotel",
+   "lon": -4.807603,
+   "lat": 56.532909,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12162389049",
+   "route_km": 98.9,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-way-209014040",
+   "name": "Inveroran",
+   "lon": -4.807472,
+   "lat": 56.532916,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/209014040",
+   "route_km": 98.9,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-9773480116",
+   "name": "Campsite",
+   "lon": -4.81362,
+   "lat": 56.532218,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.inveroran.com/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9773480116",
+   "route_km": 99.3,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-11828234669",
+   "name": "Campsite",
+   "lon": -4.797899,
+   "lat": 56.580759,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11828234669",
+   "route_km": 105.4,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-12338140230",
+   "name": "Campsite",
+   "lon": -4.807079,
+   "lat": 56.595085,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12338140230",
+   "route_km": 107.1,
+   "off_route_m": 40
   },
   {
    "id": "whw-31634",
@@ -1019,7 +3344,62 @@
    "website": "http://www.glencoemountain.co.uk",
    "source_url": "https://www.westhighlandway.org/places/glencoe-mountain-resort/",
    "route_km": 112.2,
-   "off_route_m": 350
+   "off_route_m": 350,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-94610847",
+   "name": "Blackrock Cottage",
+   "lon": -4.826442,
+   "lat": 56.637266,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hut",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.ladiesscottishclimbingclub.org/index.php/huts/blackrock",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/94610847",
+   "route_km": 112.6,
+   "off_route_m": 70
+  },
+  {
+   "id": "osm-node-562717372",
+   "name": "White Corries",
+   "lon": -4.827478,
+   "lat": 56.643165,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562717372",
+   "route_km": 113.3,
+   "off_route_m": 0
+  },
+  {
+   "id": "osm-node-11131394515",
+   "name": "Drinking water",
+   "lon": -4.838908,
+   "lat": 56.650441,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11131394515",
+   "route_km": 114.4,
+   "off_route_m": 20
   },
   {
    "id": "whw-28321",
@@ -1037,7 +3417,170 @@
    "website": "https://www.kingshousehotel.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/kingshouse-hotel-and-bunkhouse/",
    "route_km": 114.5,
+   "off_route_m": 30,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-1200469100",
+   "name": "Campsite",
+   "lon": -4.839715,
+   "lat": 56.651986,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1200469100",
+   "route_km": 114.6,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-way-1195081946",
+   "name": "Hut",
+   "lon": -4.881379,
+   "lat": 56.655832,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hut",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1195081946",
+   "route_km": 117.6,
+   "off_route_m": 410
+  },
+  {
+   "id": "osm-way-83643673",
+   "name": "Lagangarbh",
+   "lon": -4.904261,
+   "lat": 56.661652,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hut",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.smc.org.uk/hut/2",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/83643673",
+   "route_km": 119.0,
+   "off_route_m": 340
+  },
+  {
+   "id": "osm-node-9904099218",
+   "name": "Campsite",
+   "lon": -4.905695,
+   "lat": 56.667277,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9904099218",
+   "route_km": 119.5,
    "off_route_m": 30
+  },
+  {
+   "id": "osm-node-9773483151",
+   "name": "Campsite",
+   "lon": -4.91857,
+   "lat": 56.68148,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9773483151",
+   "route_km": 121.7,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-4170341192",
+   "name": "Quiraing B&B",
+   "lon": -4.95629,
+   "lat": 56.714432,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://www.quiraingguesthouse.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4170341192",
+   "route_km": 128.4,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-node-4169956402",
+   "name": "Forest View",
+   "lon": -4.95727,
+   "lat": 56.714188,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://forestviewbnb.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4169956402",
+   "route_km": 128.5,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-562715641",
+   "name": "Heather Lea",
+   "lon": -4.959154,
+   "lat": 56.715712,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562715641",
+   "route_km": 128.6,
+   "off_route_m": 70
+  },
+  {
+   "id": "osm-node-4170341094",
+   "name": "Danca B&B",
+   "lon": -4.95721,
+   "lat": 56.715902,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4170341094",
+   "route_km": 128.6,
+   "off_route_m": 140
   },
   {
    "id": "whw-28314",
@@ -1055,7 +3598,8 @@
    "website": "http://www.blackwaterhostel.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/blackwater-hostel/",
    "route_km": 128.7,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "source": "official"
   },
   {
    "id": "whw-28323",
@@ -1073,7 +3617,8 @@
    "website": "https://www.blackwaterhostel.co.uk/glamping/",
    "source_url": "https://www.westhighlandway.org/places/glamping-pods-campsite/",
    "route_km": 128.7,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "source": "official"
   },
   {
    "id": "whw-31756",
@@ -1090,7 +3635,26 @@
    "website": "http://www.riverlevenales.co.uk",
    "source_url": "https://www.westhighlandway.org/places/river-leven-ales-ltd/",
    "route_km": 128.8,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "source": "official"
+  },
+  {
+   "id": "osm-way-1385919965",
+   "name": "Kinlochleven Aire Site",
+   "lon": -4.962111,
+   "lat": 56.714132,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/1385919965",
+   "route_km": 128.8,
+   "off_route_m": 80
   },
   {
    "id": "whw-28322",
@@ -1108,7 +3672,8 @@
    "website": "https://www.blackwaterhostel.co.uk/west-highland-lodge/",
    "source_url": "https://www.westhighlandway.org/places/west-highland-lodge-hostel/",
    "route_km": 128.9,
-   "off_route_m": 180
+   "off_route_m": 180,
+   "source": "official"
   },
   {
    "id": "whw-32418",
@@ -1125,7 +3690,8 @@
    "website": "https://www.melvillehotels.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/tailrace-inn/",
    "route_km": 128.9,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "source": "official"
   },
   {
    "id": "whw-29958",
@@ -1143,7 +3709,8 @@
    "website": "http://www.westhighlandwayholidays.co.uk",
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-holidays/",
    "route_km": 128.9,
-   "off_route_m": 270
+   "off_route_m": 270,
+   "source": "official"
   },
   {
    "id": "whw-34222",
@@ -1161,7 +3728,116 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/na-gruagaichean/",
    "route_km": 128.9,
-   "off_route_m": 390
+   "off_route_m": 390,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-905998547",
+   "name": "Co-op Food",
+   "lon": -4.964249,
+   "lat": 56.71304,
+   "groups": [
+    "food"
+   ],
+   "type": "Supermarket",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.coop.co.uk/store-finder/PH50-4RW/leven-road",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/905998547",
+   "route_km": 128.9,
+   "off_route_m": 200
+  },
+  {
+   "id": "osm-node-11279053471",
+   "name": "West Highland Lodge",
+   "lon": -4.962621,
+   "lat": 56.711484,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hostel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://blackwaterhostel.co.uk/west-highland-lodge/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11279053471",
+   "route_km": 128.9,
+   "off_route_m": 370
+  },
+  {
+   "id": "osm-node-905998505",
+   "name": "Rice & Chips (Chinese & English)",
+   "lon": -4.964344,
+   "lat": 56.714577,
+   "groups": [
+    "food"
+   ],
+   "type": "Takeaway",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1855 831349",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/905998505",
+   "route_km": 128.9,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-12830442399",
+   "name": "Top Up Tap",
+   "lon": -4.962652,
+   "lat": 56.713673,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.yourwateryourlife.co.uk/location/kinlochleven/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12830442399",
+   "route_km": 128.9,
+   "off_route_m": 130
+  },
+  {
+   "id": "osm-node-562715642",
+   "name": "Lochaber Road",
+   "lon": -4.96381,
+   "lat": 56.715335,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562715642",
+   "route_km": 129.0,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-way-94129808",
+   "name": "The Old Police Station",
+   "lon": -4.964425,
+   "lat": 56.716026,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/94129808",
+   "route_km": 129.1,
+   "off_route_m": 50
   },
   {
    "id": "whw-28311",
@@ -1179,7 +3855,170 @@
    "website": "http://www.macdonaldhotel.co.uk",
    "source_url": "https://www.westhighlandway.org/places/macdonald-hotel-and-cabins/",
    "route_km": 129.5,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-5003765422",
+   "name": "Edencoille B&B",
+   "lon": -4.971918,
+   "lat": 56.71237,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/5003765422",
+   "route_km": 129.5,
+   "off_route_m": 510
+  },
+  {
+   "id": "osm-node-11131394516",
+   "name": "Kinlochleven Wild Camping Area",
+   "lon": -4.970316,
+   "lat": 56.71695,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11131394516",
+   "route_km": 129.5,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-11828234569",
+   "name": "Campsite",
+   "lon": -4.979429,
+   "lat": 56.719721,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11828234569",
+   "route_km": 130.2,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-12158637601",
+   "name": "really small camp site",
+   "lon": -4.990991,
+   "lat": 56.723391,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12158637601",
+   "route_km": 131.3,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-12175048101",
+   "name": "Campsite",
+   "lon": -5.041286,
+   "lat": 56.731971,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/12175048101",
+   "route_km": 134.6,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-11950495369",
+   "name": "Campsite",
+   "lon": -5.110272,
+   "lat": 56.746607,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/11950495369",
+   "route_km": 140.4,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-14222513025",
+   "name": "Campsite",
+   "lon": -5.081118,
+   "lat": 56.775849,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222513025",
+   "route_km": 144.5,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-14222513026",
+   "name": "Campsite",
+   "lon": -5.072794,
+   "lat": 56.78779,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222513026",
+   "route_km": 146.2,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-14222513027",
+   "name": "Campsite",
+   "lon": -5.075601,
+   "lat": 56.793998,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222513027",
+   "route_km": 147.9,
+   "off_route_m": 30
   },
   {
    "id": "whw-31444",
@@ -1196,7 +4035,476 @@
    "website": "https://www.hostellingscotland.org.uk/hostels/glen-nevis/",
    "source_url": "https://www.westhighlandway.org/places/glen-nevis-youth-hostel/",
    "route_km": 148.5,
-   "off_route_m": 660
+   "off_route_m": 660,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-14222513028",
+   "name": "Campsite",
+   "lon": -5.078002,
+   "lat": 56.79895,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222513028",
+   "route_km": 148.5,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-way-36957248",
+   "name": "Glen Nevis Restaurant & Bar",
+   "lon": -5.069579,
+   "lat": 56.801941,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.glen-nevis.co.uk/food-and-drink",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/36957248",
+   "route_km": 148.7,
+   "off_route_m": 560
+  },
+  {
+   "id": "osm-node-2469940371",
+   "name": "Drinking water",
+   "lon": -5.076541,
+   "lat": 56.803437,
+   "groups": [
+    "water"
+   ],
+   "type": "Drinking water",
+   "tap": true,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2469940371",
+   "route_km": 148.9,
+   "off_route_m": 190
+  },
+  {
+   "id": "osm-node-2469956158",
+   "name": "Glen Nevis campsite shop",
+   "lon": -5.074114,
+   "lat": 56.804239,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2469956158",
+   "route_km": 148.9,
+   "off_route_m": 360
+  },
+  {
+   "id": "osm-way-59696434",
+   "name": "Ben Nevis Inn",
+   "lon": -5.07208,
+   "lat": 56.810376,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 701227",
+   "website": "https://www.ben-nevis-inn.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/59696434",
+   "route_km": 150.1,
+   "off_route_m": 320
+  },
+  {
+   "id": "osm-node-13189860247",
+   "name": "Achintee Farm",
+   "lon": -5.073821,
+   "lat": 56.81083,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 7497 082820",
+   "website": "https://www.achinteefarm.com/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/13189860247",
+   "route_km": 150.2,
+   "off_route_m": 230
+  },
+  {
+   "id": "osm-node-5886061487",
+   "name": "Hotel",
+   "lon": -5.077752,
+   "lat": 56.811657,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/5886061487",
+   "route_km": 150.3,
+   "off_route_m": 10
+  },
+  {
+   "id": "osm-node-5438582813",
+   "name": "M&S Foodhall",
+   "lon": -5.081968,
+   "lat": 56.828534,
+   "groups": [
+    "food"
+   ],
+   "type": "Supermarket",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.marksandspencer.com/stores/fort-william-foodhall-2097",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/5438582813",
+   "route_km": 151.5,
+   "off_route_m": 870
+  },
+  {
+   "id": "osm-node-562714562",
+   "name": "Claggan",
+   "lon": -5.085782,
+   "lat": 56.8219,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562714562",
+   "route_km": 151.7,
+   "off_route_m": 110
+  },
+  {
+   "id": "osm-node-2801442590",
+   "name": "Spar",
+   "lon": -5.086908,
+   "lat": 56.821986,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.spar.co.uk/store-locator/lan10683-spar-claggan",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2801442590",
+   "route_km": 151.7,
+   "off_route_m": 110
+  },
+  {
+   "id": "osm-way-595155091",
+   "name": "Aldi",
+   "lon": -5.083608,
+   "lat": 56.827808,
+   "groups": [
+    "food"
+   ],
+   "type": "Supermarket",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.aldi.co.uk/store-finder/l/fort-william/north-road-rp/c699",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/595155091",
+   "route_km": 151.7,
+   "off_route_m": 770
+  },
+  {
+   "id": "osm-node-471028484",
+   "name": "Ben Nevis Hotel and Leisure Club",
+   "lon": -5.086543,
+   "lat": 56.826927,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/471028484",
+   "route_km": 151.8,
+   "off_route_m": 650
+  },
+  {
+   "id": "osm-node-2327994868",
+   "name": "The Brevins Guesthouse",
+   "lon": -5.08792,
+   "lat": 56.820956,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2327994868",
+   "route_km": 151.8,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-14430255496",
+   "name": "Ben Nevis Services",
+   "lon": -5.088874,
+   "lat": 56.82414,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14430255496",
+   "route_km": 151.9,
+   "off_route_m": 330
+  },
+  {
+   "id": "osm-node-562714564",
+   "name": "Inverlochy Junction",
+   "lon": -5.091864,
+   "lat": 56.823097,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562714564",
+   "route_km": 152.0,
+   "off_route_m": 190
+  },
+  {
+   "id": "osm-way-363761332",
+   "name": "Braemar Guesthouse",
+   "lon": -5.08961,
+   "lat": 56.825633,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.braemarholidays.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/363761332",
+   "route_km": 152.0,
+   "off_route_m": 480
+  },
+  {
+   "id": "osm-way-753114225",
+   "name": "Costa",
+   "lon": -5.09055,
+   "lat": 56.823971,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/753114225",
+   "route_km": 152.0,
+   "off_route_m": 290
+  },
+  {
+   "id": "osm-node-472231412",
+   "name": "Railway Social Club",
+   "lon": -5.093385,
+   "lat": 56.82435,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/472231412",
+   "route_km": 152.1,
+   "off_route_m": 330
+  },
+  {
+   "id": "osm-node-6810715269",
+   "name": "Glenlochy Nevis Bridge Apartments",
+   "lon": -5.09265,
+   "lat": 56.822097,
+   "groups": [
+    "stay"
+   ],
+   "type": "Chalet",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 7734 318796",
+   "website": "https://www.glenlochyguesthouse.co.uk",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/6810715269",
+   "route_km": 152.1,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-node-562711820",
+   "name": "Belford Road",
+   "lon": -5.09559,
+   "lat": 56.821567,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562711820",
+   "route_km": 152.3,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-9676545801",
+   "name": "Brown's Restaurant",
+   "lon": -5.095628,
+   "lat": 56.821499,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 705721",
+   "website": "https://nevisbankinn.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/9676545801",
+   "route_km": 152.3,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-562716550",
+   "name": "Camanachd Crescent",
+   "lon": -5.097671,
+   "lat": 56.822549,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562716550",
+   "route_km": 152.4,
+   "off_route_m": 100
+  },
+  {
+   "id": "osm-way-100833156",
+   "name": "Fort William Shinty Club",
+   "lon": -5.101346,
+   "lat": 56.822805,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 700399",
+   "website": "https://fwshinty.com/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/100833156",
+   "route_km": 152.5,
+   "off_route_m": 220
+  },
+  {
+   "id": "osm-node-14222513029",
+   "name": "Campsite",
+   "lon": -5.098999,
+   "lat": 56.818511,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14222513029",
+   "route_km": 152.6,
+   "off_route_m": 280
+  },
+  {
+   "id": "osm-node-562711828",
+   "name": "Leisure Centre",
+   "lon": -5.100178,
+   "lat": 56.820939,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562711828",
+   "route_km": 152.6,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-way-197076841",
+   "name": "Lidl",
+   "lon": -5.101126,
+   "lat": 56.821922,
+   "groups": [
+    "food"
+   ],
+   "type": "Supermarket",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.lidl.co.uk/s/en-GB/store-finder/fort-william/camanachd-crescent/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/197076841",
+   "route_km": 152.6,
+   "off_route_m": 120
   },
   {
    "id": "whw-32610",
@@ -1213,7 +4521,80 @@
    "website": "https://guisachanguesthouse.co.uk/whw-accommodation",
    "source_url": "https://www.westhighlandway.org/places/guisachan-guesthouse/",
    "route_km": 152.7,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-6064447649",
+   "name": "Ben View Guest House",
+   "lon": -5.102396,
+   "lat": 56.82053,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/6064447649",
+   "route_km": 152.7,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-13965363012",
+   "name": "An Aird One",
+   "lon": -5.103434,
+   "lat": 56.821306,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/13965363012",
+   "route_km": 152.7,
+   "off_route_m": 130
+  },
+  {
+   "id": "osm-way-95098406",
+   "name": "Brewer's Fayre",
+   "lon": -5.104734,
+   "lat": 56.822664,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/95098406",
+   "route_km": 152.7,
+   "off_route_m": 290
+  },
+  {
+   "id": "osm-way-95098407",
+   "name": "Premier Inn",
+   "lon": -5.103932,
+   "lat": 56.823255,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 871 527 8402",
+   "website": "https://www.premierinn.com/gb/en/hotels/scotland/highland/fort-william/fort-william.html",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/95098407",
+   "route_km": 152.7,
+   "off_route_m": 330
   },
   {
    "id": "whw-33651",
@@ -1230,7 +4611,44 @@
    "website": "https://www.citylink.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/scottish-citylink-coaches/",
    "route_km": 152.8,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-562711836",
+   "name": "Belford Hospital",
+   "lon": -5.104118,
+   "lat": 56.819863,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562711836",
+   "route_km": 152.8,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-2801344305",
+   "name": "Ellis Brigham",
+   "lon": -5.104344,
+   "lat": 56.820215,
+   "groups": [
+    "food"
+   ],
+   "type": "Outdoor shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2801344305",
+   "route_km": 152.8,
+   "off_route_m": 50
   },
   {
    "id": "whw-34863",
@@ -1247,7 +4665,278 @@
    "website": "http://braveheart-taxis.co.uk",
    "source_url": "https://www.westhighlandway.org/places/braveheart-taxis/",
    "route_km": 152.9,
-   "off_route_m": 300
+   "off_route_m": 300,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-26530357",
+   "name": "Fort William",
+   "lon": -5.105313,
+   "lat": 56.820558,
+   "groups": [
+    "transport"
+   ],
+   "type": "Railway station",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/26530357",
+   "route_km": 152.9,
+   "off_route_m": 90
+  },
+  {
+   "id": "osm-node-562711852",
+   "name": "Alma Road",
+   "lon": -5.103746,
+   "lat": 56.818131,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562711852",
+   "route_km": 152.9,
+   "off_route_m": 200
+  },
+  {
+   "id": "osm-node-562716248",
+   "name": "St Marys School",
+   "lon": -5.105059,
+   "lat": 56.818429,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562716248",
+   "route_km": 152.9,
+   "off_route_m": 150
+  },
+  {
+   "id": "osm-node-4172690991",
+   "name": "The Café",
+   "lon": -5.105309,
+   "lat": 56.821081,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4172690991",
+   "route_km": 152.9,
+   "off_route_m": 150
+  },
+  {
+   "id": "osm-node-4197338993",
+   "name": "B&B",
+   "lon": -5.103548,
+   "lat": 56.818111,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hostel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4197338993",
+   "route_km": 152.9,
+   "off_route_m": 200
+  },
+  {
+   "id": "osm-way-200736729",
+   "name": "McDonald's",
+   "lon": -5.10585,
+   "lat": 56.822197,
+   "groups": [
+    "food"
+   ],
+   "type": "Takeaway",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 701861",
+   "website": "https://www.mcdonalds.com/gb/en-gb/location/fort-william/fort-william/an-aird/8260670.html",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/200736729",
+   "route_km": 152.9,
+   "off_route_m": 270
+  },
+  {
+   "id": "osm-node-254905640",
+   "name": "Alexandra Hotel",
+   "lon": -5.106639,
+   "lat": 56.819327,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 702241",
+   "website": "https://www.strathmorehotels.com/alexandra+hotel/home/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/254905640",
+   "route_km": 153.0,
+   "off_route_m": 30
+  },
+  {
+   "id": "osm-node-639160361",
+   "name": "Nevisport",
+   "lon": -5.107457,
+   "lat": 56.819902,
+   "groups": [
+    "food"
+   ],
+   "type": "Outdoor shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.nevisport.com/fort-william",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/639160361",
+   "route_km": 153.0,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-2801344802",
+   "name": "Lochaber Cafe",
+   "lon": -5.106223,
+   "lat": 56.820309,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2801344802",
+   "route_km": 153.0,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-node-4171781494",
+   "name": "Ardmory B&B",
+   "lon": -5.106236,
+   "lat": 56.817755,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4171781494",
+   "route_km": 153.0,
+   "off_route_m": 210
+  },
+  {
+   "id": "osm-node-305522609",
+   "name": "International Food Store",
+   "lon": -5.108851,
+   "lat": 56.819414,
+   "groups": [
+    "food"
+   ],
+   "type": "Shop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/305522609",
+   "route_km": 153.1,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-562716454",
+   "name": "Middle St",
+   "lon": -5.109136,
+   "lat": 56.819793,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562716454",
+   "route_km": 153.1,
+   "off_route_m": 80
+  },
+  {
+   "id": "osm-node-4171746298",
+   "name": "Saint Andrew's Guest House",
+   "lon": -5.107146,
+   "lat": 56.818003,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://www.standrewsguesthouse.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4171746298",
+   "route_km": 153.1,
+   "off_route_m": 160
+  },
+  {
+   "id": "osm-node-471620946",
+   "name": "Stables Restaurant",
+   "lon": -5.108538,
+   "lat": 56.818232,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/471620946",
+   "route_km": 153.2,
+   "off_route_m": 100
+  },
+  {
+   "id": "osm-node-885716653",
+   "name": "Bank Street Lodge",
+   "lon": -5.108446,
+   "lat": 56.818135,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hostel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 700070",
+   "website": "https://www.bankstreetlodge.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/885716653",
+   "route_km": 153.2,
+   "off_route_m": 110
   },
   {
    "id": "whw-34652",
@@ -1264,7 +4953,134 @@
    "website": "https://erichwallace.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/eric-h-wallace-fishing-tackle-and-gift-shop/",
    "route_km": 153.3,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-254909716",
+   "name": "The Crofter",
+   "lon": -5.110155,
+   "lat": 56.818596,
+   "groups": [
+    "food"
+   ],
+   "type": "Pub",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/254909716",
+   "route_km": 153.3,
+   "off_route_m": 40
+  },
+  {
+   "id": "osm-node-255102399",
+   "name": "Best Western Imperial Hotel",
+   "lon": -5.110665,
+   "lat": 56.818774,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.bestwestern.co.uk/hotels/best-western-imperial-hotel-83483",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/255102399",
+   "route_km": 153.3,
+   "off_route_m": 50
+  },
+  {
+   "id": "osm-node-4171774798",
+   "name": "Stobahn B&B",
+   "lon": -5.108639,
+   "lat": 56.817546,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4171774798",
+   "route_km": 153.3,
+   "off_route_m": 140
+  },
+  {
+   "id": "osm-node-4171748704",
+   "name": "Glenmoidart B&B",
+   "lon": -5.109823,
+   "lat": 56.816737,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4171748704",
+   "route_km": 153.4,
+   "off_route_m": 150
+  },
+  {
+   "id": "osm-node-6749616142",
+   "name": "Ossians",
+   "lon": -5.111946,
+   "lat": 56.817637,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/6749616142",
+   "route_km": 153.4,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-13108588401",
+   "name": "The Helferindernot",
+   "lon": -5.103492,
+   "lat": 56.813039,
+   "groups": [
+    "stay"
+   ],
+   "type": "Campsite",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/13108588401",
+   "route_km": 153.4,
+   "off_route_m": 710
+  },
+  {
+   "id": "osm-node-14100941013",
+   "name": "Three Wise Monkeys",
+   "lon": -5.111079,
+   "lat": 56.81693,
+   "groups": [
+    "food"
+   ],
+   "type": "Café",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/14100941013",
+   "route_km": 153.4,
+   "off_route_m": 90
   },
   {
    "id": "whw-28265",
@@ -1281,7 +5097,8 @@
    "website": "http://www.ossians.com",
    "source_url": "https://www.westhighlandway.org/places/ossians/",
    "route_km": 153.5,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "source": "official"
   },
   {
    "id": "whw-32118",
@@ -1298,7 +5115,44 @@
    "website": "http://www.granitehousefortwilliam.co.uk",
    "source_url": "https://www.westhighlandway.org/places/the-granite-house-2/",
    "route_km": 153.5,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-562711873",
+   "name": "Argyll Road",
+   "lon": -5.110592,
+   "lat": 56.81523,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bus stop",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/562711873",
+   "route_km": 153.5,
+   "off_route_m": 240
+  },
+  {
+   "id": "osm-node-6810071718",
+   "name": "Melrose",
+   "lon": -5.109778,
+   "lat": 56.815347,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 705184",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/6810071718",
+   "route_km": 153.5,
+   "off_route_m": 260
   },
   {
    "id": "whw-32197",
@@ -1315,7 +5169,8 @@
    "website": "http://www.scottishexperience.com",
    "source_url": "https://www.westhighlandway.org/places/chalmers/",
    "route_km": 153.6,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "source": "official"
   },
   {
    "id": "whw-28629",
@@ -1332,7 +5187,8 @@
    "website": "https://www.blackislebrewery.com/bars/fort-william-bar/",
    "source_url": "https://www.westhighlandway.org/places/black-isle-bar-fort-william/",
    "route_km": 153.6,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "source": "official"
   },
   {
    "id": "whw-34543",
@@ -1349,7 +5205,8 @@
    "website": "",
    "source_url": "https://www.westhighlandway.org/places/blas-na-mara-seafood-shack/",
    "route_km": 153.6,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "source": "official"
   },
   {
    "id": "whw-28361",
@@ -1366,7 +5223,332 @@
    "website": "https://www.yourwateryourlife.co.uk/tap-marker/gordon-square-fort-william/",
    "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap-3/",
    "route_km": 153.6,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "source": "official"
+  },
+  {
+   "id": "osm-node-254878072",
+   "name": "Spar",
+   "lon": -5.118046,
+   "lat": 56.812028,
+   "groups": [
+    "food"
+   ],
+   "type": "Supermarket",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 705562",
+   "website": "https://www.spar.co.uk/store-locator/lan10842-spar-grange-fort-william",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/254878072",
+   "route_km": 153.6,
+   "off_route_m": 540
+  },
+  {
+   "id": "osm-node-254907335",
+   "name": "West End Hotel",
+   "lon": -5.115799,
+   "lat": 56.815053,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/254907335",
+   "route_km": 153.6,
+   "off_route_m": 190
+  },
+  {
+   "id": "osm-node-470296811",
+   "name": "Camusnagaul passenger ferry",
+   "lon": -5.114752,
+   "lat": 56.816808,
+   "groups": [
+    "transport"
+   ],
+   "type": "Ferry",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://www.lochabertransport.org.uk/TransportinLochaber/PublicTransport/Ferries/CamusnagaulFerry.aspx",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/470296811",
+   "route_km": 153.6,
+   "off_route_m": 60
+  },
+  {
+   "id": "osm-node-1749766905",
+   "name": "Gowan Brae House",
+   "lon": -5.114066,
+   "lat": 56.814704,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 704 399",
+   "website": "https://www.gowanbrae.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/1749766905",
+   "route_km": 153.6,
+   "off_route_m": 190
+  },
+  {
+   "id": "osm-node-2065633611",
+   "name": "Myrtle Bank Guest House",
+   "lon": -5.119538,
+   "lat": 56.812764,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 702034",
+   "website": "http://www.myrtlebankguesthouse.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2065633611",
+   "route_km": 153.6,
+   "off_route_m": 530
+  },
+  {
+   "id": "osm-node-2260062088",
+   "name": "Travelodge",
+   "lon": -5.113742,
+   "lat": 56.816405,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.travelodge.co.uk/hotels/565/Fort-William-hotel",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2260062088",
+   "route_km": 153.6,
+   "off_route_m": 20
+  },
+  {
+   "id": "osm-node-2534025582",
+   "name": "The Willows Guest House",
+   "lon": -5.124389,
+   "lat": 56.809547,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 705 122",
+   "website": "https://www.thewillowsfortwilliam.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/2534025582",
+   "route_km": 153.6,
+   "off_route_m": 990
+  },
+  {
+   "id": "osm-node-4171925695",
+   "name": "China Palace (Take away)",
+   "lon": -5.115219,
+   "lat": 56.81589,
+   "groups": [
+    "food"
+   ],
+   "type": "Restaurant",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4171925695",
+   "route_km": 153.6,
+   "off_route_m": 90
+  },
+  {
+   "id": "osm-node-4241466293",
+   "name": "Crolinnhe Guest House",
+   "lon": -5.120902,
+   "lat": 56.810711,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 703 795",
+   "website": "https://www.crolinnhe.com/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4241466293",
+   "route_km": 153.6,
+   "off_route_m": 760
+  },
+  {
+   "id": "osm-node-4248785698",
+   "name": "Lawriestone Guesthouse",
+   "lon": -5.123061,
+   "lat": 56.810547,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 705849",
+   "website": "http://www.lawriestone.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4248785698",
+   "route_km": 153.6,
+   "off_route_m": 850
+  },
+  {
+   "id": "osm-node-4895229224",
+   "name": "Fassfern Guest House",
+   "lon": -5.117902,
+   "lat": 56.813664,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 704298",
+   "website": "http://www.fassfernguesthouse.co.uk",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4895229224",
+   "route_km": 153.6,
+   "off_route_m": 390
+  },
+  {
+   "id": "osm-node-4895229227",
+   "name": "Dalchreggan B&B",
+   "lon": -5.121003,
+   "lat": 56.811829,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 704826",
+   "website": "https://www.dalchreggan.com",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4895229227",
+   "route_km": 153.6,
+   "off_route_m": 660
+  },
+  {
+   "id": "osm-node-4895229229",
+   "name": "Westcourt B&B",
+   "lon": -5.122013,
+   "lat": 56.811243,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 708801",
+   "website": "https://westcourt-fortwilliam.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/4895229229",
+   "route_km": 153.6,
+   "off_route_m": 750
+  },
+  {
+   "id": "osm-node-5294473225",
+   "name": "Braeside House",
+   "lon": -5.111655,
+   "lat": 56.814613,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 701445",
+   "website": "https://www.braeside-house.co.uk",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/5294473225",
+   "route_km": 153.6,
+   "off_route_m": 250
+  },
+  {
+   "id": "osm-way-200855909",
+   "name": "The Garrison",
+   "lon": -5.114837,
+   "lat": 56.8154,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/200855909",
+   "route_km": 153.6,
+   "off_route_m": 120
+  },
+  {
+   "id": "osm-way-202338677",
+   "name": "Highland Hotel",
+   "lon": -5.112176,
+   "lat": 56.815515,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "http://www.lochsandglens.com/our-hotels/the-highland-hotel/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/202338677",
+   "route_km": 153.6,
+   "off_route_m": 150
+  },
+  {
+   "id": "osm-way-404366371",
+   "name": "Lochview House",
+   "lon": -5.113036,
+   "lat": 56.812665,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1397 703149",
+   "website": "https://lochview.co.uk/",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/way/404366371",
+   "route_km": 153.6,
+   "off_route_m": 420
+  },
+  {
+   "id": "osm-node-10605005604",
+   "name": "Camdale",
+   "lon": -5.118666,
+   "lat": 56.80792,
+   "groups": [
+    "stay"
+   ],
+   "type": "Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "",
+   "source": "osm",
+   "source_url": "https://www.openstreetmap.org/node/10605005604",
+   "route_km": 153.6,
+   "off_route_m": 980
   }
  ],
  "notices": [

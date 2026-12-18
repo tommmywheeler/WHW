@@ -4,8 +4,8 @@ An interactive 3D map of the whole West Highland Way, Milngavie to Fort William 
 
 ## What it does
 
-- **Map:** quiet monochrome terrain. A corridor around the Way is shown in full; everything else, about 120 km in every direction, is a faded, lower-detail backdrop of the same terrain, and the camera stays on the route, so you can't wander off. On wide screens the map is turned so the Way runs left to right, lining up with the profile. On phones it runs bottom to top.
-- **Places:** official listings shown as coloured dots (blue water, orange food and shops, purple places to stay, grey transport). Zoom in and they become circles with icons. Select one for a small card with links to its source.
+- **Map:** quiet monochrome terrain. A corridor around the Way is shown in full; everything else, about 120 km in every direction, is a faded, lower-detail backdrop of the same terrain, and the camera stays on the route, so you can't wander off. The map is always north-up (rotation is locked).
+- **Places:** official listings plus OpenStreetMap places the official list doesn't have (it only includes member businesses), shown as coloured dots (blue water, orange food and shops, purple places to stay, grey transport). Zoom in and they become circles with icons. Select one for a small card with links to its source.
 - **Text:** only the towns the Way passes through, with stage towns taking priority where names would collide.
 - **Elevation profile:** linked both ways with the map, with stage towns along the axis and water, food and places to stay in thin lanes above it.
 - **Built with:** [MapLibre GL JS](https://maplibre.org/) and Inter.
@@ -18,6 +18,7 @@ An interactive 3D map of the whole West Highland Way, Milngavie to Fort William 
 | Route | OpenStreetMap superroute [16287](https://www.openstreetmap.org/relation/16287) and its eight stage relations | ODbL |
 | Town positions | OpenStreetMap place nodes | ODbL |
 | Places, notices | westhighlandway.org listings API and notices (checked 18 Dec 2026) | Official site content, linked back |
+| More places (cafés, pubs, shops, accommodation, taps, stops) | OpenStreetMap, within 1 km of the route (taps 500 m, stops 300 m), de-duplicated against the official list and labelled in each card | ODbL |
 | Basemap (water, roads, buildings) | OpenFreeMap / OpenMapTiles | © OpenMapTiles, © OpenStreetMap contributors |
 
 The route measures 153.6 km against the official 154 km. The climb comes out at about 3,016 m, and the highest point, 549 m, is at the Devil's Staircase. Nothing is invented: opening hours, prices and timetables aren't copied, and each place links to its own listing.
@@ -42,7 +43,8 @@ Set `WHW_DATA` to a working folder holding the OS Terrain 50 ASCII grid download
 cd pipeline
 python3 fetch_route.py        # route from OpenStreetMap -> $WHW_DATA/whw_route_raw.geojson
 python3 build_full.py         # terrain tiles, route profile, stages, corridor mask
-python3 build_places_full.py  # official places and notices
+python3 fetch_osm_places.py    # OpenStreetMap places along the route
+python3 build_places_full.py  # official + OSM places, notices
 ```
 
 Requires Python with `numpy`, `opencv-python`, `pyproj`, `shapely`, `networkx` and `beautifulsoup4`.

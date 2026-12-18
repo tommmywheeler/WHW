@@ -54,7 +54,7 @@ map.addControl(new maplibregl.AttributionControl({
     'Contains OS data © Crown copyright and database right 2026 (OS Terrain 50)',
     '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>',
     'Route © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
-    'Places: <a href="https://www.westhighlandway.org/" target="_blank" rel="noopener">westhighlandway.org</a>',
+    'Places: <a href="https://www.westhighlandway.org/" target="_blank" rel="noopener">westhighlandway.org</a> and OpenStreetMap',
   ],
 }), 'bottom-right');
 map.on('error', (e) => console.warn('map:', e.sourceId || '', e.error?.message || e.error));
@@ -72,7 +72,7 @@ let HOME = null;
 function homeView() {
   const a = route.line[0], b = route.line[N - 1];
   const travel = (Math.atan2((b[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180), b[1] - a[1]) * 180) / Math.PI;
-  const bearing = isMobile() ? Math.round(travel) : Math.round(travel - 90);
+  const bearing = 0; // always north-up
   // fit the route's own outline in the rotated frame (a lat/lon box over-fits once rotated)
   // screen x/y of a mercator point under this bearing: rotate by -bearing (mercator y points down)
   const th = (-bearing * Math.PI) / 180, cs = Math.cos(th), sn = Math.sin(th);
@@ -89,6 +89,11 @@ function homeView() {
   const c2 = new maplibregl.MercatorCoordinate(cx * cs + (cy + shift) * sn, -cx * sn + (cy + shift) * cs).toLngLat();
   return { center: c2 || c, zoom: zoom - 0.1, bearing, pitch: 40 };
 }
+
+// Always face north: no rotating by mouse, touch or keyboard.
+map.dragRotate.disable();
+map.touchZoomRotate.disableRotation();
+map.keyboard.disableRotation();
 
 map.on('load', () => {
   map.setTerrain({ source: 'terrain', exaggeration: 1.3 });
@@ -187,11 +192,13 @@ map.on('zoom', syncZoomClass);
 
 /* ---------------- Profile <-> map ---------------- */
 const posEl = document.createElement('div'); posEl.className = 'pos-mk';
-const posMarker = new maplibregl.Marker({ element: posEl });
+posEl.innerHTML = '<span class="pos-label"></span><span class="pos-stem"></span><span class="pos-dot"></span>';
+const posMarker = new maplibregl.Marker({ element: posEl, anchor: 'bottom' });
 let posShown = false;
 function showPosition(i) {
   if (i == null) { posMarker.remove(); posShown = false; return; }
   posMarker.setLngLat(route.line[i]);
+  posEl.firstChild.textContent = `${(route.dist[i] / 1000).toFixed(1)} km`;
   if (!posShown) { posMarker.addTo(map); posShown = true; }
 }
 const profile = new Profile($('#profile-plot'), $('#profile-read'), $('#profile-pois'), route, {
@@ -254,13 +261,17 @@ function openPlace(id, fly) {
   if (p.website) links.push(`<li><a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a></li>`);
   if (p.phone) links.push(`<li><a href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a></li>`);
   if (p.groups.includes('transport')) links.push(`<li><a href="${data.links.traveline}" target="_blank" rel="noopener">Times</a></li>`);
-  links.push(`<li><a href="${p.source_url}" target="_blank" rel="noopener">Official listing</a></li>`);
-  const tap = p.official_tap ? 'Scottish Water top-up tap.' : p.tap ? 'Lists a top-up tap for walkers.' : '';
+  if (p.source === 'official') links.push(`<li><a href="${p.source_url}" target="_blank" rel="noopener">Official listing</a></li>`);
+  const tap = p.official_tap ? 'Scottish Water top-up tap.'
+    : p.source === 'official' && p.tap ? 'Lists a top-up tap for walkers.'
+    : p.source === 'osm' && p.groups.includes('water') ? 'Check it’s working and safe to drink before relying on it.' : '';
+  const src = p.source === 'osm' ? `<p class="note">Not on the official West Highland Way listings. From <a href="${p.source_url}" target="_blank" rel="noopener">OpenStreetMap</a>.</p>` : '';
   showCard(`<h2 tabindex="-1">${esc(p.name)}</h2>
     <p class="type">${esc(p.type)}</p>
     <p class="where">${placeWhere(p)}</p>
     ${tap ? `<p class="note">${tap}</p>` : ''}
-    <ul>${links.join('')}</ul>`);
+    ${links.length ? `<ul>${links.join('')}</ul>` : ''}
+    ${src}`);
   const i = Math.min(N - 1, Math.round((p.route_km * 1000) / (route.dist[1] - route.dist[0])));
   profile.pin(i); showPosition(i);
   if (fly) map.easeTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), 14), duration: dur(900) });
@@ -277,18 +288,16 @@ function openList(items, g) {
 /* ---------------- Controls ---------------- */
 const ctl = (id, label, icon, extra = '') => `<button class="ctl" id="${id}" aria-label="${label}" title="${label}" ${extra}>${icon}</button>`;
 $('#controls').innerHTML = `${ctl('c-in', 'Zoom in', ICON.plus)}${ctl('c-out', 'Zoom out', ICON.minus)}<span class="ctl-gap"></span>
-  ${ctl('c-3d', '3D view', '<span class="ctl-text">3D</span>', 'aria-pressed="true"')}${ctl('c-north', 'Face north', `<span class="compass">${ICON.compass}</span>`)}<span class="ctl-gap"></span>
+  ${ctl('c-3d', '3D view', '<span class="ctl-text">3D</span>', 'aria-pressed="true"')}<span class="ctl-gap"></span>
   ${ctl('c-me', 'Show my location', ICON.locate)}${ctl('c-reset', 'Show the whole route', ICON.reset)}`;
 $('#c-in').onclick = () => map.zoomIn({ duration: dur(300) });
 $('#c-out').onclick = () => map.zoomOut({ duration: dur(300) });
 $('#c-3d').onclick = () => map.easeTo({ pitch: map.getPitch() > 5 ? 0 : 50, duration: dur(600) });
-$('#c-north').onclick = () => map.easeTo({ bearing: 0, duration: dur(600) });
 $('#c-reset').onclick = () => { closeCard(); if (HOME) map.easeTo({ ...HOME, duration: dur(1000) }); };
 const syncControls = () => {
-  $('#c-north .compass').style.transform = `rotate(${-map.getBearing()}deg)`;
   $('#c-3d').setAttribute('aria-pressed', String(map.getPitch() > 5));
 };
-map.on('rotate', syncControls); map.on('pitch', syncControls); syncControls();
+map.on('pitch', syncControls); syncControls();
 
 let meMarker = null;
 $('#c-me').onclick = () => {
@@ -330,7 +339,7 @@ function toast(msg) {
     <ul>
       <li>Terrain: OS Terrain 50. Contains OS data © Crown copyright and database right 2026, Open Government Licence.</li>
       <li>Route: <a href="https://www.openstreetmap.org/relation/${route.osm_relation}" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL), ${(route.length_m / 1000).toFixed(1)} km against the official ${totalOfficial.toFixed(0)} km.</li>
-      <li>Places and notices: <a href="${L.listings}" target="_blank" rel="noopener">westhighlandway.org</a>, checked ${fmtDate(data.checked)}. Hours and prices change, so each place links to its source.</li>
+      <li>Places and notices: <a href="${L.listings}" target="_blank" rel="noopener">westhighlandway.org</a>, checked ${fmtDate(data.checked)}. The official list only includes member businesses, so other cafés, shops, places to stay, taps and stops come from OpenStreetMap (ODbL) and are marked as such. Hours and prices change, so check with each place.</li>
       <li>Basemap: OpenFreeMap © OpenMapTiles © OpenStreetMap contributors.</li>
     </ul>`;
 }

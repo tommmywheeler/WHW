@@ -49,6 +49,42 @@ for p in json.load(open(f"{DATA}/raw/places1.json")):
         "phone": (p.get("phone") or "").strip(), "website": web, "source_url": p["link"],
         "route_km": round(dist[i] / 1000, 1), "off_route_m": int(round(off * 1000, -1)),
     })
+for p in places:
+    p["source"] = "official"
+
+# ---- OpenStreetMap: everything the official list doesn't have ----
+STOP = {"the", "hotel", "inn", "cafe", "café", "bar", "and", "&", "b&b", "guest", "house", "lodge", "campsite", "hostel", "bunkhouse", "tea", "room", "rooms", "restaurant", "of"}
+TOWNWORDS = {w for t in json.load(open(f"{PUB}/data/towns.json")) for w in t["name"].lower().split()} | {"loch", "lomond", "glen", "ben", "highland", "way", "west", "scottish", "water"}
+def words(n):
+    return {w.strip(".,'’()") for w in n.lower().replace("-", " ").split()} - STOP - TOWNWORDS - {""}
+osm = json.load(open(f"{DATA}/osm_places.json"))
+added, dup = 0, 0
+for o in osm:
+    ll = [o["lon"], o["lat"]]
+    i = min(range(0, len(line), 4), key=lambda j: dkm(ll, line[j]))
+    off = dkm(ll, line[i])
+    limit = {"water": 0.5, "transport": 0.3}.get(o["group"], 1.0)
+    if off > limit:
+        continue
+    # duplicate of an official listing (or of an OSM place already kept)?
+    is_dup = False
+    for p in places:
+        d = dkm(ll, [p["lon"], p["lat"]])
+        if d < 0.25 and (words(o["name"]) & words(p["name"])) or (d < 0.06 and o["group"] in p["groups"]):
+            is_dup = True; break
+        if o["group"] == "transport" and p["source"] == "osm" and "transport" in p["groups"] and p["name"] == o["name"] and d < 0.4:
+            is_dup = True; break
+    if is_dup:
+        dup += 1; continue
+    places.append({
+        "id": "osm-" + o["osm"].replace("/", "-"), "name": o["name"], "lon": o["lon"], "lat": o["lat"],
+        "groups": [o["group"]], "type": o["type"], "tap": o["group"] == "water", "official_tap": False,
+        "phone": o["phone"], "website": o["website"], "source": "osm",
+        "source_url": f"https://www.openstreetmap.org/{o['osm']}",
+        "route_km": round(dist[i] / 1000, 1), "off_route_m": int(round(off * 1000, -1)),
+    })
+    added += 1
+print(f"OpenStreetMap: {added} added, {dup} duplicates of listed places skipped")
 places.sort(key=lambda p: p["route_km"])
 
 # notices: latest from the official notices feed (closures, diversions, guidance), newest first
@@ -67,6 +103,6 @@ json.dump({"checked": CHECKED, "places": places, "notices": notices,
                "traveline": "https://www.travelinescotland.com/"}},
           open(f"{PUB}/data/places.json", "w"), ensure_ascii=False, indent=1)
 from collections import Counter
-print(len(places), "places", Counter(g for p in places for g in p["groups"]))
+print(len(places), "places", Counter(g for p in places for g in p["groups"]), Counter(p["source"] for p in places))
 print("official taps:", [p["name"] + f" @{p['route_km']}" for p in places if p["official_tap"]])
 print("notices:", [n["title"] for n in notices])
