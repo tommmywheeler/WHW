@@ -2,6 +2,7 @@ import './style.css';
 import * as maplibregl from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import mlcontour from 'maplibre-contour';
+import OpeningHours from 'opening_hours';
 import { buildStyle, C } from './mapstyle.js';
 import { ICON } from './icons.js';
 import { Profile } from './profile.js';
@@ -99,7 +100,8 @@ map.on('load', () => {
   map.setTerrain({ source: 'terrain', exaggeration: 1.3 });
   HOME = homeView();
   map.jumpTo(HOME);
-  map.setMinZoom(HOME.zoom - 0.6);
+  // furthest you can zoom out: the whole route with a little space around it
+  map.setMinZoom(HOME.zoom - 0.15);
 
   map.addSource('contours', {
     type: 'vector',
@@ -125,6 +127,7 @@ map.on('load', () => {
   addTowns();
   addPlaces();
   syncZoomClass();
+  map.once('idle', updateClusters);
 });
 
 /* Keep the camera on the Way: if the view drifts too far from the route, bring it back. */
@@ -190,6 +193,52 @@ function addPlaces() {
 const syncZoomClass = () => map.getContainer().classList.toggle('near', map.getZoom() >= 12.5);
 map.on('zoom', syncZoomClass);
 
+/* Same-category places that sit close together on screen become one counted circle,
+   and split apart again as you zoom in. */
+const clusterMarkers = [];
+const CLUSTER_PX = 26, NO_CLUSTER_Z = 15;
+function updateClusters() {
+  for (const c of clusterMarkers) c.remove();
+  clusterMarkers.length = 0;
+  const z = map.getZoom();
+  const all = places.map((p) => ({ p, g: primaryGroup(p), el: markers.get(p.id)?.getElement() })).filter((x) => x.el);
+  for (const x of all) x.el.hidden = false;
+  if (z >= NO_CLUSTER_Z) return;
+  const byGroup = {};
+  for (const x of all) {
+    if (x.p.id === selected) continue; // keep the selected place visible on its own
+    x.pt = map.project([x.p.lon, x.p.lat]);
+    (byGroup[x.g] ||= []).push(x);
+  }
+  for (const [g, list] of Object.entries(byGroup)) {
+    const groups = [];
+    for (const x of list) {
+      const hit = groups.find((c) => Math.hypot(c.pt.x - x.pt.x, c.pt.y - x.pt.y) < CLUSTER_PX);
+      if (hit) { hit.items.push(x); hit.pt = { x: (hit.pt.x * (hit.items.length - 1) + x.pt.x) / hit.items.length, y: (hit.pt.y * (hit.items.length - 1) + x.pt.y) / hit.items.length }; }
+      else groups.push({ pt: x.pt, items: [x] });
+    }
+    for (const c of groups) {
+      if (c.items.length < 2) continue;
+      for (const x of c.items) x.el.hidden = true;
+      const lon = c.items.reduce((a, x) => a + x.p.lon, 0) / c.items.length;
+      const lat = c.items.reduce((a, x) => a + x.p.lat, 0) / c.items.length;
+      const el = document.createElement('button');
+      el.type = 'button';
+      el.className = `mk cl g-${g}`;
+      el.textContent = c.items.length;
+      el.setAttribute('aria-label', `${c.items.length} ${GROUPS[g].label.toLowerCase()} here. Select to zoom in.`);
+      el.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        const b = c.items.reduce((bb, x) => bb.extend([x.p.lon, x.p.lat]), new maplibregl.LngLatBounds([lon, lat], [lon, lat]));
+        const cam = map.cameraForBounds(b, { padding: padding(), maxZoom: 16 });
+        map.easeTo({ center: cam.center, zoom: Math.max(cam.zoom, map.getZoom() + 1.5), duration: dur(700) });
+      });
+      clusterMarkers.push(new maplibregl.Marker({ element: el }).setLngLat([lon, lat]).addTo(map));
+    }
+  }
+}
+map.on('moveend', updateClusters);
+
 /* ---------------- Profile <-> map ---------------- */
 const posEl = document.createElement('div'); posEl.className = 'pos-mk';
 posEl.innerHTML = '<span class="pos-label"></span><span class="pos-stem"></span><span class="pos-dot"></span>';
@@ -243,9 +292,35 @@ function closeCard() {
   if (prev) markers.get(prev)?.getElement().setAttribute('aria-pressed', 'false');
   selected = null;
   card.hidden = true;
+  updateClusters();
   if (prev) markers.get(prev)?.getElement().focus({ preventScroll: true });
 }
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden && !$('#about').open) closeCard(); });
+
+const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const hhmm = (d) => d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+function hoursLine(p) {
+  if (!p.hours) return '';
+  try {
+    const oh = new OpeningHours(p.hours, { address: { country_code: 'gb', state: 'Scotland' } });
+    const now = new Date();
+    const open = oh.getState(now);
+    const next = oh.getNextChange(now);
+    const when = (d) => (d.toDateString() === now.toDateString() ? hhmm(d) : `${DAYS[d.getDay()]} ${hhmm(d)}`);
+    if (open) return `<p class="hours"><b class="open">Open now</b>${next ? `, closes ${when(next)}` : ''}</p>`;
+    return `<p class="hours"><b>Closed now</b>${next ? `, opens ${when(next)}` : ''}</p>`;
+  } catch {
+    return `<p class="hours">Hours: ${esc(p.hours)}</p>`;
+  }
+}
+const SEASON_LABEL = { all_year: 'Open all year', seasonal: 'Seasonal', closed_winter: 'Closed for winter', permanently_closed: 'Permanently closed' };
+function seasonLine(p) {
+  const s = p.season;
+  if (!s) return '';
+  if (s.status === 'unknown') return '<p class="hours">Season not published, so check before you book.</p>';
+  const text = s.status === 'all_year' ? SEASON_LABEL.all_year : `${SEASON_LABEL[s.status]}${s.season ? `: ${s.season}` : ''}`;
+  return `<p class="hours"><b class="${s.status === 'permanently_closed' ? 'shut' : ''}">${esc(text)}</b> <a class="src-link" href="${esc(s.source_url)}" target="_blank" rel="noopener">source</a></p>`;
+}
 
 function placeWhere(p) {
   const off = p.off_route_m <= 30 ? 'on the Way' : p.off_route_m >= 1000 ? `${(p.off_route_m / 1000).toFixed(1)} km off the Way` : `${p.off_route_m} m off the Way`;
@@ -266,14 +341,17 @@ function openPlace(id, fly) {
     : p.source === 'official' && p.tap ? 'Lists a top-up tap for walkers.'
     : p.source === 'osm' && p.groups.includes('water') ? 'Check it’s working and safe to drink before relying on it.' : '';
   const src = p.source === 'osm' ? `<p class="note">Not on the official West Highland Way listings. From <a href="${p.source_url}" target="_blank" rel="noopener">OpenStreetMap</a>.</p>` : '';
+  const hoursNote = p.hours || (p.season && p.season.status !== 'unknown') ? '<p class="note">Hours and seasons change, so check before you go.</p>' : '';
   showCard(`<h2 tabindex="-1">${esc(p.name)}</h2>
     <p class="type">${esc(p.type)}</p>
     <p class="where">${placeWhere(p)}</p>
+    ${seasonLine(p)}${hoursLine(p)}
     ${tap ? `<p class="note">${tap}</p>` : ''}
     ${links.length ? `<ul>${links.join('')}</ul>` : ''}
-    ${src}`);
+    ${src}${hoursNote}`);
   const i = Math.min(N - 1, Math.round((p.route_km * 1000) / (route.dist[1] - route.dist[0])));
   profile.pin(i); showPosition(i);
+  updateClusters();
   if (fly) map.easeTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), 14), duration: dur(900) });
 }
 function openList(items, g) {

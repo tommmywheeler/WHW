@@ -18,6 +18,7 @@
    "source_url": "https://www.westhighlandway.org/places/the-honeybee-bakery/",
    "route_km": 0.0,
    "off_route_m": 140,
+   "hours": "Mo 09:00-17:00; Tu 09:00-17:00; We 09:00-17:00; Th 09:00-17:00; Fr 09:00-17:00; Sa 09:00-17:00",
    "source": "official"
   },
   {
@@ -37,6 +38,7 @@
    "source_url": "https://www.westhighlandway.org/places/pack-trekker/",
    "route_km": 0.0,
    "off_route_m": 2060,
+   "hours": "",
    "source": "official"
   },
   {
@@ -55,6 +57,7 @@
    "source_url": "https://www.westhighlandway.org/places/ams-baggage-transfers/",
    "route_km": 0.0,
    "off_route_m": 230,
+   "hours": "Mo 08:00-18:00; Tu 08:00-18:00; We 08:00-18:00; Th 08:00-18:00; Fr 08:00-18:00; Sa 08:00-18:00; Su 08:00-18:00",
    "source": "official"
   },
   {
@@ -73,6 +76,7 @@
    "source_url": "https://www.westhighlandway.org/places/travel-lite-2/",
    "route_km": 0.0,
    "off_route_m": 30,
+   "hours": "Mo 08:00-18:00; Tu 08:00-18:00; We 08:00-18:00; Th 08:00-18:00; Fr 08:00-18:00; Sa 08:00-18:00; Su 08:00-18:00",
    "source": "official"
   },
   {
@@ -91,6 +95,7 @@
    "source_url": "https://www.westhighlandway.org/places/gavins-mill/",
    "route_km": 0.0,
    "off_route_m": 220,
+   "hours": "Tu 10:00-16:30; We 10:00-16:30; Th 10:00-16:30; Fr 10:00-16:30; Sa 10:00-16:30",
    "source": "official"
   },
   {
@@ -110,6 +115,7 @@
    "source_url": "https://www.westhighlandway.org/places/londis-milngavie/",
    "route_km": 0.0,
    "off_route_m": 20,
+   "hours": "Mo 08:00-18:00; Tu 08:00-18:00; We 08:00-18:00; Th 08:00-18:00; Fr 08:00-18:00; Sa 09:00-17:00; Su 09:00-17:00",
    "source": "official"
   },
   {
@@ -128,6 +134,7 @@
    "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap-2/",
    "route_km": 0.0,
    "off_route_m": 60,
+   "hours": "",
    "source": "official"
   },
   {
@@ -146,6 +153,7 @@
    "source_url": "https://www.westhighlandway.org/places/baxters-newsagents/",
    "route_km": 0.0,
    "off_route_m": 110,
+   "hours": "",
    "source": "official"
   },
   {
@@ -164,6 +172,7 @@
    "source_url": "https://www.westhighlandway.org/places/m-d-green-milngavie-pharmacy/",
    "route_km": 0.0,
    "off_route_m": 30,
+   "hours": "Mo 08:45-17:45; Tu 08:45-17:45; We 08:45-17:45; Th 08:45-17:45; Fr 08:45-17:45; Sa 09:00-17:30",
    "source": "official"
   },
   {
@@ -182,6 +191,7 @@
    "source_url": "https://www.westhighlandway.org/places/jacko-beers/",
    "route_km": 0.0,
    "off_route_m": 100,
+   "hours": "Mo 11:00-19:00; We 11:00-19:00; Th 11:00-19:00; Fr 11:00-19:00; Sa 11:00-19:00; Su 11:00-19:00",
    "source": "official"
   },
   {
@@ -201,6 +211,7 @@
    "source_url": "https://www.westhighlandway.org/places/west-end-outdoors/",
    "route_km": 0.0,
    "off_route_m": 2040,
+   "hours": "",
    "source": "official"
   },
   {
@@ -219,7 +230,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4735316541",
    "route_km": 0.0,
-   "off_route_m": 230
+   "off_route_m": 230,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4735316542",
@@ -237,7 +250,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4735316542",
    "route_km": 0.0,
-   "off_route_m": 200
+   "off_route_m": 200,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11074863136",
@@ -255,7 +270,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11074863136",
    "route_km": 0.0,
-   "off_route_m": 810
+   "off_route_m": 810,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12115209680",
@@ -273,7 +290,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12115209680",
    "route_km": 0.0,
-   "off_route_m": 270
+   "off_route_m": 270,
+   "hours": "Mo-Su 12:00-22:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12156718053",
@@ -291,7 +310,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12156718053",
    "route_km": 0.0,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12156718065",
@@ -309,7 +330,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12156718065",
    "route_km": 0.0,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12156840691",
@@ -327,7 +350,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12156840691",
    "route_km": 0.0,
-   "off_route_m": 260
+   "off_route_m": 260,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12891857771",
@@ -345,7 +370,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12891857771",
    "route_km": 0.0,
-   "off_route_m": 260
+   "off_route_m": 260,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-146223209",
@@ -363,7 +390,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/146223209",
    "route_km": 0.0,
-   "off_route_m": 740
+   "off_route_m": 740,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-226419686",
@@ -381,7 +410,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/226419686",
    "route_km": 0.0,
-   "off_route_m": 480
+   "off_route_m": 480,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-443593726",
@@ -399,7 +430,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/443593726",
    "route_km": 0.0,
-   "off_route_m": 580
+   "off_route_m": 580,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-443744780",
@@ -417,7 +450,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/443744780",
    "route_km": 0.0,
-   "off_route_m": 440
+   "off_route_m": 440,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-451085410",
@@ -435,7 +470,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/451085410",
    "route_km": 0.0,
-   "off_route_m": 380
+   "off_route_m": 380,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-452702815",
@@ -453,7 +490,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/452702815",
    "route_km": 0.0,
-   "off_route_m": 720
+   "off_route_m": 720,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Official page states no season or closure; one Sept 2026 guest review mentions ongoing renovations (not an official closure).",
+    "source_url": "https://www.premierinn.com/gb/en/hotels/scotland/strathclyde/glasgow/glasgow-milngavie.html",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-way-453811833",
@@ -471,7 +518,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/453811833",
    "route_km": 0.0,
-   "off_route_m": 440
+   "off_route_m": 440,
+   "hours": "Mo-Fr 06:00-23:00; Sa-Su 07:00-22:00",
+   "seasonal": ""
   },
   {
    "id": "osm-way-839005123",
@@ -489,7 +538,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/839005123",
    "route_km": 0.0,
-   "off_route_m": 970
+   "off_route_m": 970,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-32086",
@@ -507,6 +558,7 @@
    "source_url": "https://www.westhighlandway.org/places/creature-comforts/",
    "route_km": 0.1,
    "off_route_m": 60,
+   "hours": "Mo 09:00-17:30; Tu 09:00-17:30; We 09:00-17:30; Th 09:00-17:30; Fr 09:00-17:30; Sa 09:00-17:30; Su 12:00-16:00",
    "source": "official"
   },
   {
@@ -525,6 +577,7 @@
    "source_url": "https://www.westhighlandway.org/places/graeme-pharmacy/",
    "route_km": 0.1,
    "off_route_m": 140,
+   "hours": "Mo 08:30-18:00; Tu 08:30-18:00; We 08:30-18:00; Th 08:30-18:00; Fr 08:30-18:00; Sa 09:00-17:00",
    "source": "official"
   },
   {
@@ -543,6 +596,7 @@
    "source_url": "https://www.westhighlandway.org/places/garvie-co/",
    "route_km": 0.1,
    "off_route_m": 70,
+   "hours": "Mo 10:00-23:00; Tu 10:00-23:00; We 10:00-23:00; Th 10:00-23:00; Fr 10:00-00:00; Sa 10:00-00:00; Su 10:00-23:00",
    "source": "official"
   },
   {
@@ -561,7 +615,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/443758688",
    "route_km": 0.1,
-   "off_route_m": 510
+   "off_route_m": 510,
+   "hours": "Mo-Sa 07:00-20:00; Su 08:00-18:00",
+   "seasonal": ""
   },
   {
    "id": "whw-34613",
@@ -580,6 +636,7 @@
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-cafe/",
    "route_km": 0.2,
    "off_route_m": 130,
+   "hours": "Mo 08:00-17:00; Tu 08:00-17:00; We 08:00-17:00; Th 08:00-17:00; Fr 08:00-17:00; Sa 08:00-17:00; Su 09:00-16:00",
    "source": "official"
   },
   {
@@ -598,7 +655,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12164564579",
    "route_km": 0.3,
-   "off_route_m": 700
+   "off_route_m": 700,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-1783174283",
@@ -616,7 +675,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1783174283",
    "route_km": 0.7,
-   "off_route_m": 660
+   "off_route_m": 660,
+   "hours": "Mo-Sa 06:30-21:00; Su 08:00-20:00",
+   "seasonal": ""
   },
   {
    "id": "whw-31738",
@@ -636,7 +697,16 @@
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-hotel-campsite/",
    "route_km": 6.2,
    "off_route_m": 720,
-   "source": "official"
+   "hours": "Mo 00:00-00:00; Tu 00:00-00:00; We 00:00-00:00; Th 00:00-00:00; Fr 00:00-00:00; Sa 00:00-00:00; Su 00:00-00:00",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "westhighlandway.org lists 'Open 24 hours' Mon-Sun (reservations line) but no season dates; own site gives none.",
+    "source_url": "https://www.westhighlandway.org/?p=31738",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-11146374567",
@@ -654,7 +724,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11146374567",
    "route_km": 6.2,
-   "off_route_m": 640
+   "off_route_m": 640,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Same business as whw-31738 (Ardoch House, Blanefield); own site states no season.",
+    "source_url": "https://westhighlandway.info/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-32212",
@@ -675,7 +755,16 @@
    "source_url": "https://www.westhighlandway.org/places/edenmill-rooms/",
    "route_km": 6.7,
    "off_route_m": 1870,
-   "source": "official"
+   "hours": "Mo 08:00-17:00; Tu 08:00-17:00; We 08:00-17:00; Th 08:00-17:00; Fr 08:00-17:00; Sa 08:00-17:00; Su 08:00-17:00",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "No accommodation season stated; farm cafe listed open 7 days 9am-5pm on own site (westhighlandway.org says 8am-5pm).",
+    "source_url": "https://www.edenmill.co.uk/accommodation/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-33553",
@@ -693,6 +782,7 @@
    "source_url": "https://www.westhighlandway.org/places/adventure-bairns/",
    "route_km": 7.9,
    "off_route_m": 1250,
+   "hours": "",
    "source": "official"
   },
   {
@@ -711,7 +801,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11035423178",
    "route_km": 10.4,
-   "off_route_m": 400
+   "off_route_m": 400,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34481",
@@ -730,6 +822,7 @@
    "source_url": "https://www.westhighlandway.org/places/the-inn-shop-ltd-t-a-the-beech-tree-inn/",
    "route_km": 11.1,
    "off_route_m": 100,
+   "hours": "",
    "source": "official"
   },
   {
@@ -748,7 +841,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1762620732",
    "route_km": 11.3,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130558270",
@@ -766,7 +861,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130558270",
    "route_km": 11.3,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-30813",
@@ -785,6 +882,7 @@
    "source_url": "https://www.westhighlandway.org/places/turnip-the-beet-2/",
    "route_km": 12.3,
    "off_route_m": 60,
+   "hours": "Mo 09:00-17:00; Tu 09:00-17:00; We 09:00-17:00; Th 09:00-17:00; Fr 09:00-17:00; Sa 09:00-17:00; Su 09:00-16:00",
    "source": "official"
   },
   {
@@ -804,6 +902,7 @@
    "source_url": "https://www.westhighlandway.org/places/alfie-co-country-coffee-house-gift-shop/",
    "route_km": 13.1,
    "off_route_m": 60,
+   "hours": "Tu 10:00-16:00; We 10:00-16:00; Th 10:00-16:00; Fr 10:00-16:00; Sa 10:00-15:00",
    "source": "official"
   },
   {
@@ -822,7 +921,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/10814728038",
    "route_km": 13.1,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "hours": "09:30-16:30",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2510744380",
@@ -840,7 +941,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2510744380",
    "route_km": 13.7,
-   "off_route_m": 110
+   "off_route_m": 110,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12114107564",
@@ -858,7 +961,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12114107564",
    "route_km": 17.4,
-   "off_route_m": 370
+   "off_route_m": 370,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28334",
@@ -877,7 +982,16 @@
    "source_url": "https://www.westhighlandway.org/places/drymen-camping/",
    "route_km": 17.5,
    "off_route_m": 20,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "seasonal",
+    "season": "14 March to 8 October 2027",
+    "note": "Own site: 2027 season Sun 14 Mar to last night Fri 8 Oct; westhighlandway.org says mid-March to mid-October.",
+    "source_url": "http://www.drymencamping.co.uk",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-11165628245",
@@ -895,7 +1009,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11165628245",
    "route_km": 17.5,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11165634285",
@@ -913,7 +1029,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11165634285",
    "route_km": 17.5,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28332",
@@ -932,7 +1050,16 @@
    "source_url": "https://www.westhighlandway.org/places/altquhur-byre/",
    "route_km": 17.6,
    "off_route_m": 50,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site and westhighlandway.org give no season.",
+    "source_url": "http://www.altquhurbyre.co.uk",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-14222516214",
@@ -950,7 +1077,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222516214",
    "route_km": 18.5,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34330",
@@ -969,6 +1098,7 @@
    "source_url": "https://www.westhighlandway.org/places/foxglove-cottages-loch-lomond/",
    "route_km": 18.7,
    "off_route_m": 100,
+   "hours": "",
    "source": "official"
   },
   {
@@ -987,6 +1117,7 @@
    "source_url": "https://www.westhighlandway.org/places/barn-owl-cabins/",
    "route_km": 18.7,
    "off_route_m": 220,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1005,7 +1136,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4161662687",
    "route_km": 18.9,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34314",
@@ -1025,7 +1158,16 @@
    "source_url": "https://www.westhighlandway.org/places/the-clachan-inn/",
    "route_km": 19.0,
    "off_route_m": 870,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site offers walker rooms and food 'daily' but states no season or winter closure.",
+    "source_url": "https://www.clachaninndrymen.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-31036",
@@ -1043,6 +1185,7 @@
    "source_url": "https://www.westhighlandway.org/places/drymen-bakery/",
    "route_km": 19.0,
    "off_route_m": 820,
+   "hours": "Mo 08:00-17:00; Tu 08:00-17:00; We 08:00-17:00; Th 08:00-17:00; Fr 08:00-17:00; Sa 08:00-17:00; Su 08:00-17:00",
    "source": "official"
   },
   {
@@ -1061,7 +1204,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4263416629",
    "route_km": 19.0,
-   "off_route_m": 790
+   "off_route_m": 790,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Website could not be reached; no other source found.",
+    "source_url": "http://elmbank-drymen.com/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-4284749190",
@@ -1079,7 +1232,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4284749190",
    "route_km": 19.0,
-   "off_route_m": 840
+   "off_route_m": 840,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-7737926552",
@@ -1097,7 +1252,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/7737926552",
    "route_km": 19.0,
-   "off_route_m": 820
+   "off_route_m": 820,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-94521117",
@@ -1115,7 +1272,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/94521117",
    "route_km": 19.0,
-   "off_route_m": 830
+   "off_route_m": 830,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Now marketed as 'Buchanan Arms Hotel & Leisure, Sure Hotel Collection' (Best Western); no season or closure stated.",
+    "source_url": "https://www.bestwestern.com/en_US/book/hotels-in-glasgow/buchanan-arms-hotel-leisure-sure-hotel-collection/propertyCode.84372.html",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-28313",
@@ -1133,6 +1300,7 @@
    "source_url": "https://www.westhighlandway.org/places/bolziccos-bed-breakfast/",
    "route_km": 19.3,
    "off_route_m": 760,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1151,6 +1319,7 @@
    "source_url": "https://www.westhighlandway.org/places/shandon-farmhouse/",
    "route_km": 19.3,
    "off_route_m": 750,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1169,7 +1338,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3760739788",
    "route_km": 19.3,
-   "off_route_m": 840
+   "off_route_m": 840,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-443805719",
@@ -1187,7 +1358,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/443805719",
    "route_km": 19.3,
-   "off_route_m": 750
+   "off_route_m": 750,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-32462",
@@ -1206,6 +1379,7 @@
    "source_url": "https://www.westhighlandway.org/places/glenalva-bb/",
    "route_km": 19.4,
    "off_route_m": 30,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1224,7 +1398,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4160642490",
    "route_km": 19.4,
-   "off_route_m": 680
+   "off_route_m": 680,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-9897423719",
@@ -1242,7 +1418,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9897423719",
    "route_km": 21.3,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14222496682",
@@ -1260,7 +1438,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222496682",
    "route_km": 22.0,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130583297",
@@ -1278,7 +1458,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130583297",
    "route_km": 23.3,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34759",
@@ -1296,7 +1478,16 @@
    "source_url": "https://www.westhighlandway.org/places/the-mar-huts/",
    "route_km": 24.7,
    "off_route_m": 1490,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site and westhighlandway.org state no season.",
+    "source_url": "http://themarhuts.co.uk",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-9773491025",
@@ -1314,7 +1505,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9773491025",
    "route_km": 25.4,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28295",
@@ -1332,6 +1525,7 @@
    "source_url": "https://www.westhighlandway.org/places/arrochoile-bb/",
    "route_km": 30.1,
    "off_route_m": 510,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1352,7 +1546,16 @@
    "source_url": "https://www.westhighlandway.org/places/the-oak-tree-inn/",
    "route_km": 30.6,
    "off_route_m": 40,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "No season stated; own site shows inn open 7 days 1-30 Dec 2026 except closed Christmas Day.",
+    "source_url": "https://www.theoaktreeinn.co.uk/christmas-2026",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "whw-28359",
@@ -1370,6 +1573,7 @@
    "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap/",
    "route_km": 30.6,
    "off_route_m": 200,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1388,7 +1592,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3120602605",
    "route_km": 30.6,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-8867721197",
@@ -1406,7 +1612,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/8867721197",
    "route_km": 30.7,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-277825090",
@@ -1424,7 +1632,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/277825090",
    "route_km": 30.7,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-31114",
@@ -1442,7 +1652,16 @@
    "source_url": "https://www.westhighlandway.org/places/balmaha-bunkhouse/",
    "route_km": 30.8,
    "off_route_m": 50,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "seasonal",
+    "season": "1 April to 31 October",
+    "note": "Independent Hostels listing; year not stated, own site gives no dates.",
+    "source_url": "https://independenthostels.co.uk/members/balmaha",
+    "source_checked": "2026-12-18",
+    "confidence": "medium"
+   }
   },
   {
    "id": "osm-node-2313749957",
@@ -1460,7 +1679,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2313749957",
    "route_km": 30.9,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-31692",
@@ -1478,6 +1699,7 @@
    "source_url": "https://www.westhighlandway.org/places/loch-lomond-waterfront-lodges/",
    "route_km": 31.4,
    "off_route_m": 110,
+   "hours": "",
    "source": "official"
   },
   {
@@ -1496,7 +1718,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11165621480",
    "route_km": 33.7,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-31143",
@@ -1516,7 +1740,16 @@
    "source_url": "https://www.westhighlandway.org/places/cashel-campsite/",
    "route_km": 35.8,
    "off_route_m": 90,
-   "source": "official"
+   "hours": "Mo 07:00-22:00; Tu 07:00-22:00; We 07:00-22:00; Th 07:00-22:00; Fr 07:00-22:00; Sa 07:00-22:00; Su 07:00-22:00",
+   "source": "official",
+   "season": {
+    "status": "seasonal",
+    "season": "1 March to 30 November",
+    "note": "Opening dates from the campsite's own booking system (linked from its site); year not stated. Run by Let The Wood Times Roll Ltd.",
+    "source_url": "https://cashel-campsite.campmanager.com/24387/Check-Availability",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-way-229580713",
@@ -1534,7 +1767,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/229580713",
    "route_km": 38.5,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "seasonal",
+    "season": "March to September (closed 1 October 2026 to 28 February 2027)",
+    "note": "National Park campsite; book online, up to 3 nights.",
+    "source_url": "https://www.lochlomond-trossachs.org/things-to-do/camping/get-a-permit/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-11130583303",
@@ -1552,7 +1795,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130583303",
    "route_km": 38.6,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2327987339",
@@ -1570,7 +1815,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2327987339",
    "route_km": 41.0,
-   "off_route_m": 450
+   "off_route_m": 450,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-1188431843",
@@ -1588,7 +1835,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1188431843",
    "route_km": 41.9,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "seasonal",
+    "season": "Permit needed 1 March to 30 September; no permit needed October to February",
+    "note": "£4.50 per tent per night, max 3 nights, book up to 4 weeks ahead; byelaws confirmed for 2027 season.",
+    "source_url": "https://www.lochlomond-trossachs.org/park-authority/camping-in-the-park-feedback-publications/camping-management-byelaws-review-key-information/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-410864818",
@@ -1606,7 +1863,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/410864818",
    "route_km": 42.7,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "closed_winter",
+    "season": "Closed late October to March (2022 report)",
+    "note": "Hotel's own site gives no season; winter closure is from a 2022 westhighlandway.org update, so may be out of date. Shop open daily April to September.",
+    "source_url": "https://www.westhighlandway.org/?p=29075",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-969244871",
@@ -1624,7 +1891,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/969244871",
    "route_km": 42.7,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "Mo-Su 06:00-22:00+",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11993646459",
@@ -1642,7 +1911,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11993646459",
    "route_km": 42.7,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34469",
@@ -1660,6 +1931,7 @@
    "source_url": "https://www.westhighlandway.org/places/hot-tottie/",
    "route_km": 42.8,
    "off_route_m": 40,
+   "hours": "Th 09:00-17:00; Fr 09:00-17:00; Sa 09:00-17:00; Su 09:00-17:00",
    "source": "official"
   },
   {
@@ -1678,7 +1950,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9575327268",
    "route_km": 43.0,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-29731",
@@ -1696,7 +1970,16 @@
    "source_url": "https://www.westhighlandway.org/places/direct-light/",
    "route_km": 43.6,
    "off_route_m": 10,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "No source found stating a season for this listing.",
+    "source_url": "",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-31448",
@@ -1714,7 +1997,16 @@
    "source_url": "https://www.westhighlandway.org/places/rowardennan-lodge-youth-hostel/",
    "route_km": 43.6,
    "off_route_m": 120,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "seasonal",
+    "season": "March to October; exclusive private hire only November to March",
+    "note": "",
+    "source_url": "https://www.hostellingscotland.org.uk/hostels/rowardennan/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-410864835",
@@ -1732,7 +2024,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/410864835",
    "route_km": 43.6,
-   "off_route_m": 140
+   "off_route_m": 140,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28330",
@@ -1750,7 +2044,16 @@
    "source_url": "https://www.westhighlandway.org/places/ben-lomond-bunkhouse/",
    "route_km": 43.8,
    "off_route_m": 70,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "all_year",
+    "season": "",
+    "note": "Open for winter; exclusive use only (3-night min) over Christmas and New Year, no Christmas/Boxing Day arrivals.",
+    "source_url": "https://www.nts.org.uk/holiday-accommodation/bunkhouses/ben-lomond-bunkhouse",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-7737771644",
@@ -1768,7 +2071,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/7737771644",
    "route_km": 43.9,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11169504238",
@@ -1786,7 +2091,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11169504238",
    "route_km": 43.9,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130723710",
@@ -1804,7 +2111,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130723710",
    "route_km": 45.6,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-1295100750",
@@ -1822,7 +2131,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1295100750",
    "route_km": 45.6,
-   "off_route_m": 920
+   "off_route_m": 920,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "seasonal",
+    "season": "Permit needed 1 March to 30 September; no permit needed October to February",
+    "note": "Camping Management Zone rules; the zone list itself was not checked for this specific area.",
+    "source_url": "https://www.lochlomond-trossachs.org/park-authority/camping-in-the-park-feedback-publications/camping-management-byelaws-review-key-information/",
+    "source_checked": "2026-12-18",
+    "confidence": "medium"
+   }
   },
   {
    "id": "osm-node-11130723713",
@@ -1840,7 +2159,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130723713",
    "route_km": 46.0,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130723714",
@@ -1858,7 +2179,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130723714",
    "route_km": 46.2,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-9897423720",
@@ -1876,25 +2199,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9897423720",
    "route_km": 47.1,
-   "off_route_m": 370
-  },
-  {
-   "id": "osm-node-11130723716",
-   "name": "Campsite",
-   "lon": -4.679842,
-   "lat": 56.194212,
-   "groups": [
-    "stay"
-   ],
-   "type": "Campsite",
-   "tap": false,
-   "official_tap": false,
-   "phone": "",
-   "website": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/11130723716",
-   "route_km": 48.6,
-   "off_route_m": 120
+   "off_route_m": 370,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130723715",
@@ -1912,7 +2219,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130723715",
    "route_km": 48.8,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-446514074",
@@ -1930,7 +2239,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/446514074",
    "route_km": 49.6,
-   "off_route_m": 220
+   "off_route_m": 220,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "MBA page lists no closures or stalking restrictions; no fires outside, no vehicle access.",
+    "source_url": "https://www.mountainbothies.org.uk/bothies/southwest-highlands-islands/rowchoish/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-11130755236",
@@ -1948,7 +2267,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130755236",
    "route_km": 50.5,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130755235",
@@ -1966,7 +2287,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130755235",
    "route_km": 51.4,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130755237",
@@ -1984,7 +2307,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130755237",
    "route_km": 51.6,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34587",
@@ -2002,25 +2327,8 @@
    "source_url": "https://www.westhighlandway.org/places/cailness-cottage-cafe/",
    "route_km": 51.7,
    "off_route_m": 60,
+   "hours": "Mo 09:00-15:00; Tu 09:00-15:00; We 09:00-15:00; Th 09:00-15:00; Fr 09:00-15:00; Sa 09:00-15:00; Su 09:00-15:00",
    "source": "official"
-  },
-  {
-   "id": "osm-node-12114353985",
-   "name": "Campsite",
-   "lon": -4.676552,
-   "lat": 56.223634,
-   "groups": [
-    "stay"
-   ],
-   "type": "Campsite",
-   "tap": false,
-   "official_tap": false,
-   "phone": "",
-   "website": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/12114353985",
-   "route_km": 52.2,
-   "off_route_m": 40
   },
   {
    "id": "osm-node-9897423519",
@@ -2038,7 +2346,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9897423519",
    "route_km": 52.3,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130755242",
@@ -2056,7 +2366,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130755242",
    "route_km": 53.1,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130755243",
@@ -2074,7 +2386,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130755243",
    "route_km": 54.0,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-969339260",
@@ -2092,7 +2406,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/969339260",
    "route_km": 54.5,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "closed_winter",
+    "season": "Closes for winter from end of October (2022 report); taking guests again by late February",
+    "note": "Coach-tour hotel (Lochs & Glens); B&B rooms released four weeks ahead; a winter holiday departed 28 Feb 2026.",
+    "source_url": "https://www.westhighlandway.org/?p=29075",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-969339263",
@@ -2110,7 +2434,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/969339263",
    "route_km": 54.5,
-   "off_route_m": 240
+   "off_route_m": 240,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-9411502854",
@@ -2128,7 +2454,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9411502854",
    "route_km": 54.5,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-3022920950",
@@ -2146,7 +2474,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3022920950",
    "route_km": 54.6,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-30376",
@@ -2165,7 +2495,16 @@
    "source_url": "https://www.westhighlandway.org/places/inversnaid-bunkhouse/",
    "route_km": 54.7,
    "off_route_m": 920,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "closed_winter",
+    "season": "Closes end of October, then private hire only (2022 report)",
+    "note": "Own site gives no dates; phone 01877 386249 to check.",
+    "source_url": "https://www.westhighlandway.org/?p=29075",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-way-1295100747",
@@ -2183,7 +2522,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1295100747",
    "route_km": 56.0,
-   "off_route_m": 860
+   "off_route_m": 860,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "seasonal",
+    "season": "Permit needed 1 March to 30 September; no permit needed October to February",
+    "note": "Camping Management Zone rules; the zone list itself was not checked for this specific area.",
+    "source_url": "https://www.lochlomond-trossachs.org/park-authority/camping-in-the-park-feedback-publications/camping-management-byelaws-review-key-information/",
+    "source_checked": "2026-12-18",
+    "confidence": "medium"
+   }
   },
   {
    "id": "osm-node-9897423721",
@@ -2201,7 +2550,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9897423721",
    "route_km": 56.6,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11130710973",
@@ -2219,25 +2570,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11130710973",
    "route_km": 59.5,
-   "off_route_m": 110
-  },
-  {
-   "id": "osm-node-11130710974",
-   "name": "Campsite",
-   "lon": -4.694115,
-   "lat": 56.284467,
-   "groups": [
-    "stay"
-   ],
-   "type": "Campsite",
-   "tap": false,
-   "official_tap": false,
-   "phone": "",
-   "website": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/11130710974",
-   "route_km": 59.5,
-   "off_route_m": 50
+   "off_route_m": 110,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-278797747",
@@ -2255,7 +2590,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/278797747",
    "route_km": 60.5,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "MBA page lists no closures or restrictions.",
+    "source_url": "https://www.mountainbothies.org.uk/bothies/southwest-highlands-islands/doune-byre/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-4896947700",
@@ -2273,7 +2618,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4896947700",
    "route_km": 61.6,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-3266706459",
@@ -2291,7 +2638,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3266706459",
    "route_km": 62.0,
-   "off_route_m": 860
+   "off_route_m": 860,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Tents are no longer accepted; only three camping pods. No season published.",
+    "source_url": "https://ardlui.com/campsite-loch-lomond/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-512565084",
@@ -2309,7 +2666,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/512565084",
    "route_km": 65.0,
-   "off_route_m": 310
+   "off_route_m": 310,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "all_year",
+    "season": "",
+    "note": "Open all year except Christmas Day and Boxing Day per a 2022 report; own site lists events in December 2026.",
+    "source_url": "https://www.westhighlandway.org/?p=29075",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-1749721519",
@@ -2327,7 +2694,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1749721519",
    "route_km": 65.0,
-   "off_route_m": 350
+   "off_route_m": 350,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-13128847620",
@@ -2345,7 +2714,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/13128847620",
    "route_km": 65.0,
-   "off_route_m": 320
+   "off_route_m": 320,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-30705",
@@ -2364,7 +2735,16 @@
    "source_url": "https://www.westhighlandway.org/places/beinglas-campsite/",
    "route_km": 65.2,
    "off_route_m": 60,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "closed_winter",
+    "season": "Campsite closed for the season from 12 October; reopening date not published",
+    "note": "Bookings for 2027 are open.",
+    "source_url": "https://beinglascampsite.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-14265749001",
@@ -2382,7 +2762,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14265749001",
    "route_km": 65.2,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14222527751",
@@ -2400,7 +2782,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222527751",
    "route_km": 70.5,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-32104",
@@ -2418,6 +2802,7 @@
    "source_url": "https://www.westhighlandway.org/places/inverardran-house/",
    "route_km": 74.6,
    "off_route_m": 1650,
+   "hours": "",
    "source": "official"
   },
   {
@@ -2436,7 +2821,16 @@
    "source_url": "https://www.westhighlandway.org/places/crianlarich-youth-hostel/",
    "route_km": 74.6,
    "off_route_m": 1000,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "seasonal",
+    "season": "April to October",
+    "note": "Can be booked for exclusive private hire (RentaHostel) all year.",
+    "source_url": "https://www.hostellingscotland.org.uk/hostels/crianlarich/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "whw-30689",
@@ -2455,6 +2849,7 @@
    "source_url": "https://www.westhighlandway.org/places/crianlarich-stores/",
    "route_km": 74.6,
    "off_route_m": 960,
+   "hours": "",
    "source": "official"
   },
   {
@@ -2474,6 +2869,7 @@
    "source_url": "https://www.westhighlandway.org/places/carna-cottage-the-posh-bothy/",
    "route_km": 74.8,
    "off_route_m": 610,
+   "hours": "",
    "source": "official"
   },
   {
@@ -2492,7 +2888,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222520165",
    "route_km": 74.8,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-30512",
@@ -2511,6 +2909,7 @@
    "source_url": "https://www.westhighlandway.org/places/lodge-house/",
    "route_km": 75.2,
    "off_route_m": 650,
+   "hours": "",
    "source": "official"
   },
   {
@@ -2529,7 +2928,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3101842570",
    "route_km": 77.8,
-   "off_route_m": 280
+   "off_route_m": 280,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-13017397301",
@@ -2547,7 +2948,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/13017397301",
    "route_km": 78.4,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-1181191597",
@@ -2565,7 +2968,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1181191597",
    "route_km": 80.2,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-10969664000",
@@ -2583,7 +2988,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/10969664000",
    "route_km": 80.3,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-1749662809",
@@ -2601,7 +3008,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1749662809",
    "route_km": 80.9,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-5126522332",
@@ -2619,7 +3028,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/5126522332",
    "route_km": 80.9,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "hours": "Mo-Su 10:00-16:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-9773493529",
@@ -2637,7 +3048,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9773493529",
    "route_km": 81.3,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-335209581",
@@ -2655,7 +3068,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/335209581",
    "route_km": 83.3,
-   "off_route_m": 170
+   "off_route_m": 170,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4172844823",
@@ -2673,7 +3088,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4172844823",
    "route_km": 83.7,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "09:00-18:00",
+   "seasonal": ""
   },
   {
    "id": "osm-way-59688792",
@@ -2691,7 +3108,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/59688792",
    "route_km": 83.8,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Neither the Muthu site nor VisitScotland gives a season.",
+    "source_url": "https://visitscotland.com/info/accommodation/muthu-royal-hotel-tyndrum-p1596851",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-way-1119048632",
@@ -2705,11 +3132,21 @@
    "tap": false,
    "official_tap": false,
    "phone": "",
-   "website": "",
+   "website": "https://tyndrumlodges.co.uk/",
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1119048632",
    "route_km": 83.8,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "all_year",
+    "season": "",
+    "note": "Own site says it offers B&B accommodation throughout the year.",
+    "source_url": "https://tyndrumlodges.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-3892560220",
@@ -2727,7 +3164,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3892560220",
    "route_km": 83.8,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-740551762",
@@ -2745,7 +3184,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/740551762",
    "route_km": 83.9,
-   "off_route_m": 200
+   "off_route_m": 200,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4165969889",
@@ -2763,7 +3204,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4165969889",
    "route_km": 83.9,
-   "off_route_m": 150
+   "off_route_m": 150,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12945164107",
@@ -2781,7 +3224,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12945164107",
    "route_km": 83.9,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-527288460",
@@ -2799,7 +3244,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/527288460",
    "route_km": 83.9,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-1173115067",
@@ -2817,7 +3264,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1173115067",
    "route_km": 83.9,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-1172724074",
@@ -2835,7 +3284,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1172724074",
    "route_km": 84.0,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "seasonal",
+    "season": "1 April to 15 October",
+    "note": "2026 season ended Thursday 15 October; 2027 season starts Thursday 1 April.",
+    "source_url": "https://tyndrumbytheway.com",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-7197486218",
@@ -2853,7 +3312,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/7197486218",
    "route_km": 84.0,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-31125",
@@ -2873,7 +3334,16 @@
    "source_url": "https://www.westhighlandway.org/places/tyndrum-holiday-park/",
    "route_km": 84.3,
    "off_route_m": 160,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site gives only reception hours (9am to 5pm), no season.",
+    "source_url": "https://highlandholidays.com/parks/tyndrum/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-28335",
@@ -2892,6 +3362,7 @@
    "source_url": "https://www.westhighlandway.org/places/the-real-food-cafe/",
    "route_km": 84.3,
    "off_route_m": 210,
+   "hours": "Mo 08:00-20:00; Tu 08:00-20:00; We 08:00-20:00; Th 08:00-20:00; Fr 08:00-20:00; Sa 08:00-20:00; Su 08:00-20:00",
    "source": "official"
   },
   {
@@ -2911,6 +3382,7 @@
    "source_url": "https://www.westhighlandway.org/places/the-green-welly-stop/",
    "route_km": 84.3,
    "off_route_m": 210,
+   "hours": "",
    "source": "official"
   },
   {
@@ -2929,7 +3401,16 @@
    "source_url": "https://www.westhighlandway.org/places/ben-doran-hotel-tyndrum/",
    "route_km": 84.3,
    "off_route_m": 100,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own page gives no season or closure dates.",
+    "source_url": "https://www.muthuhotelsmgm.com/muthu-ben-doran-hotel.html",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-way-27864045",
@@ -2947,7 +3428,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/27864045",
    "route_km": 84.5,
-   "off_route_m": 150
+   "off_route_m": 150,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-59688781",
@@ -2965,7 +3448,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/59688781",
    "route_km": 84.5,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-1509156911",
@@ -2983,7 +3468,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1509156911",
    "route_km": 84.6,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4165952991",
@@ -3001,7 +3488,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4165952991",
    "route_km": 84.6,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "07:00-18:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-1386523855",
@@ -3019,7 +3508,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1386523855",
    "route_km": 89.5,
-   "off_route_m": 270
+   "off_route_m": 270,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34729",
@@ -3037,6 +3528,7 @@
    "source_url": "https://www.westhighlandway.org/places/auch-estate/",
    "route_km": 90.0,
    "off_route_m": 70,
+   "hours": "",
    "source": "official"
   },
   {
@@ -3055,7 +3547,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12110716583",
    "route_km": 90.4,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "24/7",
+   "seasonal": ""
   },
   {
    "id": "osm-node-6750131461",
@@ -3073,7 +3567,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/6750131461",
    "route_km": 94.8,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-33764",
@@ -3087,11 +3583,20 @@
    "tap": false,
    "official_tap": false,
    "phone": "07555 493666",
-   "website": "http://www.60mileinn.com",
+   "website": "https://60mileinn.co.uk/",
    "source_url": "https://www.westhighlandway.org/places/60-mile-inn/",
    "route_km": 94.9,
    "off_route_m": 40,
-   "source": "official"
+   "hours": "Mo 07:00-22:00; Tu 07:00-22:00; We 07:00-22:00; Th 07:00-22:00; Fr 07:00-22:00; Sa 07:00-22:00; Su 07:00-22:00",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Website has moved to 60mileinn.co.uk, which gives no season.",
+    "source_url": "https://60mileinn.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-28637",
@@ -3110,7 +3615,16 @@
    "source_url": "https://www.westhighlandway.org/places/the-west-highland-way-sleeper/",
    "route_km": 95.0,
    "off_route_m": 0,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site says it is taking bookings for the 2027 season but gives no dates.",
+    "source_url": "https://www.westhighlandwaysleeper.com/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-30591",
@@ -3128,6 +3642,7 @@
    "source_url": "https://www.westhighlandway.org/places/greenstone-lodge/",
    "route_km": 95.1,
    "off_route_m": 30,
+   "hours": "",
    "source": "official"
   },
   {
@@ -3146,7 +3661,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/3800049081",
    "route_km": 95.1,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4218094255",
@@ -3164,43 +3681,38 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4218094255",
    "route_km": 95.1,
-   "off_route_m": 40
-  },
-  {
-   "id": "osm-node-5094622524",
-   "name": "Bridge of Orchy Hotel",
-   "lon": -4.768938,
-   "lat": 56.517705,
-   "groups": [
-    "food"
-   ],
-   "type": "Restaurant",
-   "tap": false,
-   "official_tap": false,
-   "phone": "",
-   "website": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/5094622524",
-   "route_km": 95.1,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-585757445",
    "name": "Bridge of Orchy Hotel",
-   "lon": -4.769422,
-   "lat": 56.517515,
+   "lon": -4.768938,
+   "lat": 56.517705,
    "groups": [
+    "food",
     "stay"
    ],
-   "type": "Hotel",
+   "type": "Hotel, Restaurant",
    "tap": false,
    "official_tap": false,
    "phone": "",
    "website": "https://www.bridgeoforchy.co.uk/",
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/585757445",
-   "route_km": 95.2,
-   "off_route_m": 50
+   "route_km": 95.1,
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "closed_winter",
+    "season": "Closed for winter, reopens 10 February",
+    "note": "Own site says it is closed for the winter and reopens 10 February (year not stated, presumably 2027).",
+    "source_url": "https://www.bridgeoforchy.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-way-376602248",
@@ -3218,7 +3730,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/376602248",
    "route_km": 95.3,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-6431142486",
@@ -3236,7 +3750,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/6431142486",
    "route_km": 98.9,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "Mo-Su 12:00-23:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12162389049",
@@ -3254,7 +3770,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12162389049",
    "route_km": 98.9,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-209014040",
@@ -3268,11 +3786,21 @@
    "tap": false,
    "official_tap": false,
    "phone": "",
-   "website": "",
+   "website": "https://www.inveroran.com/",
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/209014040",
    "route_km": 98.9,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site (inveroran.com, copyright 2022) gives no season.",
+    "source_url": "https://www.inveroran.com/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-9773480116",
@@ -3290,7 +3818,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9773480116",
    "route_km": 99.3,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11828234669",
@@ -3308,7 +3838,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11828234669",
    "route_km": 105.4,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12338140230",
@@ -3326,7 +3858,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12338140230",
    "route_km": 107.1,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-31634",
@@ -3345,7 +3879,16 @@
    "source_url": "https://www.westhighlandway.org/places/glencoe-mountain-resort/",
    "route_km": 112.2,
    "off_route_m": 350,
-   "source": "official"
+   "hours": "Mo 09:00-20:00; Tu 09:00-20:00; We 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; Sa 09:00-20:00; Su 09:00-20:00",
+   "source": "official",
+   "season": {
+    "status": "all_year",
+    "season": "",
+    "note": "Own accommodation page says 'The site is open all year'; tents only, no motorhomes; café has reduced low-season hours (8am-4pm, 29 Oct to 15 Dec).",
+    "source_url": "https://www.glencoemountain.co.uk/accommodation",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-way-94610847",
@@ -3363,7 +3906,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/94610847",
    "route_km": 112.6,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Club hut booked via the LSCC bookings secretary with a deposit; page lists a reciprocal-rights club rate, season not stated; not for drop-in walkers.",
+    "source_url": "https://www.ladiesscottishclimbingclub.org/index.php/huts/blackrock",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-562717372",
@@ -3381,7 +3934,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562717372",
    "route_km": 113.3,
-   "off_route_m": 0
+   "off_route_m": 0,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11131394515",
@@ -3399,7 +3954,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11131394515",
    "route_km": 114.4,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28321",
@@ -3418,7 +3975,16 @@
    "source_url": "https://www.westhighlandway.org/places/kingshouse-hotel-and-bunkhouse/",
    "route_km": 114.5,
    "off_route_m": 30,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site gives no season; only notice is closed 18 December for non-booked visitors.",
+    "source_url": "https://www.kingshousehotel.co.uk/faqs/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-way-1200469100",
@@ -3436,7 +4002,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1200469100",
    "route_km": 114.6,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-1195081946",
@@ -3454,7 +4022,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1195081946",
    "route_km": 117.6,
-   "off_route_m": 410
+   "off_route_m": 410,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "No source found identifying this hut.",
+    "source_url": "",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-way-83643673",
@@ -3472,7 +4050,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/83643673",
    "route_km": 119.0,
-   "off_route_m": 340
+   "off_route_m": 340,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "SMC club hut booked by emailing the hut custodian (clubs/members); not a public walkers' hostel; season not stated.",
+    "source_url": "https://old.frcc.co.uk/wp-content/uploads/2025/07/SMC-booking-information-2025.pdf",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-9904099218",
@@ -3490,7 +4078,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9904099218",
    "route_km": 119.5,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-9773483151",
@@ -3508,7 +4098,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9773483151",
    "route_km": 121.7,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4170341192",
@@ -3526,7 +4118,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4170341192",
    "route_km": 128.4,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4169956402",
@@ -3544,7 +4138,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4169956402",
    "route_km": 128.5,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562715641",
@@ -3562,7 +4158,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562715641",
    "route_km": 128.6,
-   "off_route_m": 70
+   "off_route_m": 70,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4170341094",
@@ -3580,7 +4178,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4170341094",
    "route_km": 128.6,
-   "off_route_m": 140
+   "off_route_m": 140,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28314",
@@ -3599,7 +4199,16 @@
    "source_url": "https://www.westhighlandway.org/places/blackwater-hostel/",
    "route_km": 128.7,
    "off_route_m": 80,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site gives no opening season (latest news post is 2024).",
+    "source_url": "https://www.blackwaterhostel.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-28323",
@@ -3618,7 +4227,16 @@
    "source_url": "https://www.westhighlandway.org/places/glamping-pods-campsite/",
    "route_km": 128.7,
    "off_route_m": 80,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site describes '12, all season pods' but does not state opening months.",
+    "source_url": "https://www.blackwaterhostel.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-31756",
@@ -3636,6 +4254,7 @@
    "source_url": "https://www.westhighlandway.org/places/river-leven-ales-ltd/",
    "route_km": 128.8,
    "off_route_m": 90,
+   "hours": "",
    "source": "official"
   },
   {
@@ -3654,7 +4273,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/1385919965",
    "route_km": 128.8,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "No official source found giving its season.",
+    "source_url": "",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-28322",
@@ -3673,7 +4302,16 @@
    "source_url": "https://www.westhighlandway.org/places/west-highland-lodge-hostel/",
    "route_km": 128.9,
    "off_route_m": 180,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Run by Blackwater Hostel; no season stated on its site.",
+    "source_url": "https://www.blackwaterhostel.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-32418",
@@ -3691,7 +4329,16 @@
    "source_url": "https://www.westhighlandway.org/places/tailrace-inn/",
    "route_km": 128.9,
    "off_route_m": 60,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site lists daily bar and food hours (food 12-8.30pm) but no season; footer names Tailrace Highlands Inn Limited, not Melville Hotels.",
+    "source_url": "https://thetailraceinn.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "whw-29958",
@@ -3710,6 +4357,7 @@
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-holidays/",
    "route_km": 128.9,
    "off_route_m": 270,
+   "hours": "",
    "source": "official"
   },
   {
@@ -3729,6 +4377,7 @@
    "source_url": "https://www.westhighlandway.org/places/na-gruagaichean/",
    "route_km": 128.9,
    "off_route_m": 390,
+   "hours": "",
    "source": "official"
   },
   {
@@ -3747,7 +4396,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/905998547",
    "route_km": 128.9,
-   "off_route_m": 200
+   "off_route_m": 200,
+   "hours": "Mo-Su 07:00-22:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11279053471",
@@ -3765,7 +4416,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11279053471",
    "route_km": 128.9,
-   "off_route_m": 370
+   "off_route_m": 370,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Duplicate of whw-28322; no season stated.",
+    "source_url": "https://www.blackwaterhostel.co.uk/",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-905998505",
@@ -3783,7 +4444,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/905998505",
    "route_km": 128.9,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12830442399",
@@ -3801,7 +4464,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12830442399",
    "route_km": 128.9,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562715642",
@@ -3819,7 +4484,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562715642",
    "route_km": 129.0,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-94129808",
@@ -3837,7 +4504,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/94129808",
    "route_km": 129.1,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28311",
@@ -3856,7 +4525,16 @@
    "source_url": "https://www.westhighlandway.org/places/macdonald-hotel-and-cabins/",
    "route_km": 129.5,
    "off_route_m": 90,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Own site gives no season or opening dates.",
+    "source_url": "http://www.macdonaldhotel.co.uk",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-5003765422",
@@ -3874,7 +4552,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/5003765422",
    "route_km": 129.5,
-   "off_route_m": 510
+   "off_route_m": 510,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11131394516",
@@ -3892,7 +4572,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11131394516",
    "route_km": 129.5,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Informal area; no source found.",
+    "source_url": "",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-11828234569",
@@ -3910,7 +4600,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11828234569",
    "route_km": 130.2,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-12158637601",
@@ -3928,7 +4620,17 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12158637601",
    "route_km": 131.3,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": "",
+   "season": {
+    "status": "unknown",
+    "season": "",
+    "note": "Informal OSM spot; no source found.",
+    "source_url": "",
+    "source_checked": "2026-12-18",
+    "confidence": "low"
+   }
   },
   {
    "id": "osm-node-12175048101",
@@ -3946,7 +4648,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/12175048101",
    "route_km": 134.6,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-11950495369",
@@ -3964,7 +4668,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/11950495369",
    "route_km": 140.4,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14222513025",
@@ -3982,7 +4688,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222513025",
    "route_km": 144.5,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14222513026",
@@ -4000,7 +4708,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222513026",
    "route_km": 146.2,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14222513027",
@@ -4018,7 +4728,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222513027",
    "route_km": 147.9,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-31444",
@@ -4036,7 +4748,16 @@
    "source_url": "https://www.westhighlandway.org/places/glen-nevis-youth-hostel/",
    "route_km": 148.5,
    "off_route_m": 660,
-   "source": "official"
+   "hours": "",
+   "source": "official",
+   "season": {
+    "status": "all_year",
+    "season": "",
+    "note": "Hostelling Scotland lists it as 'Open all year'; closed 10:00-14:00 daily for cleaning.",
+    "source_url": "https://www.hostellingscotland.org.uk/hostels/glen-nevis/",
+    "source_checked": "2026-12-18",
+    "confidence": "high"
+   }
   },
   {
    "id": "osm-node-14222513028",
@@ -4054,7 +4775,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222513028",
    "route_km": 148.5,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-36957248",
@@ -4072,7 +4795,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/36957248",
    "route_km": 148.7,
-   "off_route_m": 560
+   "off_route_m": 560,
+   "hours": "Mo-Su 11:00-23:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2469940371",
@@ -4090,7 +4815,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2469940371",
    "route_km": 148.9,
-   "off_route_m": 190
+   "off_route_m": 190,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2469956158",
@@ -4108,7 +4835,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2469956158",
    "route_km": 148.9,
-   "off_route_m": 360
+   "off_route_m": 360,
+   "hours": "Su-Th 08:00-20:00; Fr,Sa 08:00-21:00",
+   "seasonal": ""
   },
   {
    "id": "osm-way-59696434",
@@ -4126,7 +4855,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/59696434",
    "route_km": 150.1,
-   "off_route_m": 320
+   "off_route_m": 320,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-13189860247",
@@ -4144,7 +4875,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/13189860247",
    "route_km": 150.2,
-   "off_route_m": 230
+   "off_route_m": 230,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-5886061487",
@@ -4162,7 +4895,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/5886061487",
    "route_km": 150.3,
-   "off_route_m": 10
+   "off_route_m": 10,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-5438582813",
@@ -4180,7 +4915,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/5438582813",
    "route_km": 151.5,
-   "off_route_m": 870
+   "off_route_m": 870,
+   "hours": "Mo-Sa 08:00-20:00; Su 09:00-18:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562714562",
@@ -4198,7 +4935,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562714562",
    "route_km": 151.7,
-   "off_route_m": 110
+   "off_route_m": 110,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2801442590",
@@ -4216,7 +4955,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2801442590",
    "route_km": 151.7,
-   "off_route_m": 110
+   "off_route_m": 110,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-595155091",
@@ -4234,7 +4975,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/595155091",
    "route_km": 151.7,
-   "off_route_m": 770
+   "off_route_m": 770,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-471028484",
@@ -4252,7 +4995,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/471028484",
    "route_km": 151.8,
-   "off_route_m": 650
+   "off_route_m": 650,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2327994868",
@@ -4270,7 +5015,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2327994868",
    "route_km": 151.8,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14430255496",
@@ -4288,7 +5035,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14430255496",
    "route_km": 151.9,
-   "off_route_m": 330
+   "off_route_m": 330,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562714564",
@@ -4306,7 +5055,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562714564",
    "route_km": 152.0,
-   "off_route_m": 190
+   "off_route_m": 190,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-363761332",
@@ -4324,7 +5075,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/363761332",
    "route_km": 152.0,
-   "off_route_m": 480
+   "off_route_m": 480,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-753114225",
@@ -4342,7 +5095,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/753114225",
    "route_km": 152.0,
-   "off_route_m": 290
+   "off_route_m": 290,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-472231412",
@@ -4360,7 +5115,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/472231412",
    "route_km": 152.1,
-   "off_route_m": 330
+   "off_route_m": 330,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-6810715269",
@@ -4378,7 +5135,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/6810715269",
    "route_km": 152.1,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562711820",
@@ -4396,7 +5155,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562711820",
    "route_km": 152.3,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-9676545801",
@@ -4414,7 +5175,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/9676545801",
    "route_km": 152.3,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562716550",
@@ -4432,7 +5195,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562716550",
    "route_km": 152.4,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-100833156",
@@ -4450,7 +5215,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/100833156",
    "route_km": 152.5,
-   "off_route_m": 220
+   "off_route_m": 220,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14222513029",
@@ -4468,7 +5235,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14222513029",
    "route_km": 152.6,
-   "off_route_m": 280
+   "off_route_m": 280,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562711828",
@@ -4486,7 +5255,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562711828",
    "route_km": 152.6,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-197076841",
@@ -4504,7 +5275,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/197076841",
    "route_km": 152.6,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "hours": "Mo-Sa 08:00-22:00; Su 08:00-20:00",
+   "seasonal": ""
   },
   {
    "id": "whw-32610",
@@ -4522,6 +5295,7 @@
    "source_url": "https://www.westhighlandway.org/places/guisachan-guesthouse/",
    "route_km": 152.7,
    "off_route_m": 70,
+   "hours": "Mo 07:00-22:30; Tu 07:00-22:30; We 07:00-22:30; Th 07:00-22:30; Fr 07:00-22:30; Sa 07:00-22:30; Su 07:00-22:30",
    "source": "official"
   },
   {
@@ -4540,7 +5314,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/6064447649",
    "route_km": 152.7,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-13965363012",
@@ -4558,7 +5334,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/13965363012",
    "route_km": 152.7,
-   "off_route_m": 130
+   "off_route_m": 130,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-95098406",
@@ -4576,7 +5354,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/95098406",
    "route_km": 152.7,
-   "off_route_m": 290
+   "off_route_m": 290,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-95098407",
@@ -4594,7 +5374,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/95098407",
    "route_km": 152.7,
-   "off_route_m": 330
+   "off_route_m": 330,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-33651",
@@ -4612,6 +5394,7 @@
    "source_url": "https://www.westhighlandway.org/places/scottish-citylink-coaches/",
    "route_km": 152.8,
    "off_route_m": 130,
+   "hours": "",
    "source": "official"
   },
   {
@@ -4630,7 +5413,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562711836",
    "route_km": 152.8,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2801344305",
@@ -4648,7 +5433,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2801344305",
    "route_km": 152.8,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "Mo-Su,PH 09:00-18:00",
+   "seasonal": ""
   },
   {
    "id": "whw-34863",
@@ -4666,6 +5453,7 @@
    "source_url": "https://www.westhighlandway.org/places/braveheart-taxis/",
    "route_km": 152.9,
    "off_route_m": 300,
+   "hours": "",
    "source": "official"
   },
   {
@@ -4684,7 +5472,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/26530357",
    "route_km": 152.9,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562711852",
@@ -4702,7 +5492,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562711852",
    "route_km": 152.9,
-   "off_route_m": 200
+   "off_route_m": 200,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562716248",
@@ -4720,7 +5512,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562716248",
    "route_km": 152.9,
-   "off_route_m": 150
+   "off_route_m": 150,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4172690991",
@@ -4738,7 +5532,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4172690991",
    "route_km": 152.9,
-   "off_route_m": 150
+   "off_route_m": 150,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4197338993",
@@ -4756,7 +5552,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4197338993",
    "route_km": 152.9,
-   "off_route_m": 200
+   "off_route_m": 200,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-200736729",
@@ -4774,7 +5572,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/200736729",
    "route_km": 152.9,
-   "off_route_m": 270
+   "off_route_m": 270,
+   "hours": "Mo-Su 07:00-22:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-254905640",
@@ -4792,7 +5592,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/254905640",
    "route_km": 153.0,
-   "off_route_m": 30
+   "off_route_m": 30,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-639160361",
@@ -4810,7 +5612,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/639160361",
    "route_km": 153.0,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "Mo-Fr 09:00-17:30; Su 09:30-17:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2801344802",
@@ -4828,7 +5632,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2801344802",
    "route_km": 153.0,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4171781494",
@@ -4846,7 +5652,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4171781494",
    "route_km": 153.0,
-   "off_route_m": 210
+   "off_route_m": 210,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-305522609",
@@ -4864,7 +5672,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/305522609",
    "route_km": 153.1,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-562716454",
@@ -4882,7 +5692,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562716454",
    "route_km": 153.1,
-   "off_route_m": 80
+   "off_route_m": 80,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4171746298",
@@ -4900,7 +5712,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4171746298",
    "route_km": 153.1,
-   "off_route_m": 160
+   "off_route_m": 160,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-471620946",
@@ -4918,7 +5732,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/471620946",
    "route_km": 153.2,
-   "off_route_m": 100
+   "off_route_m": 100,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-885716653",
@@ -4936,7 +5752,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/885716653",
    "route_km": 153.2,
-   "off_route_m": 110
+   "off_route_m": 110,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-34652",
@@ -4954,6 +5772,7 @@
    "source_url": "https://www.westhighlandway.org/places/eric-h-wallace-fishing-tackle-and-gift-shop/",
    "route_km": 153.3,
    "off_route_m": 30,
+   "hours": "Mo 09:00-18:30; Tu 09:00-18:30; We 09:00-18:30; Th 09:00-18:30; Fr 09:00-18:30; Sa 09:00-18:30; Su 09:00-18:30",
    "source": "official"
   },
   {
@@ -4972,7 +5791,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/254909716",
    "route_km": 153.3,
-   "off_route_m": 40
+   "off_route_m": 40,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-255102399",
@@ -4990,7 +5811,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/255102399",
    "route_km": 153.3,
-   "off_route_m": 50
+   "off_route_m": 50,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4171774798",
@@ -5008,7 +5831,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4171774798",
    "route_km": 153.3,
-   "off_route_m": 140
+   "off_route_m": 140,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4171748704",
@@ -5026,7 +5851,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4171748704",
    "route_km": 153.4,
-   "off_route_m": 150
+   "off_route_m": 150,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-6749616142",
@@ -5044,7 +5871,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/6749616142",
    "route_km": 153.4,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-13108588401",
@@ -5062,7 +5891,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/13108588401",
    "route_km": 153.4,
-   "off_route_m": 710
+   "off_route_m": 710,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-14100941013",
@@ -5080,7 +5911,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/14100941013",
    "route_km": 153.4,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-28265",
@@ -5098,6 +5931,7 @@
    "source_url": "https://www.westhighlandway.org/places/ossians/",
    "route_km": 153.5,
    "off_route_m": 20,
+   "hours": "Mo 08:00-22:30; Tu 08:00-22:30; We 08:00-22:30; Th 08:00-22:30; Fr 08:00-22:30; Sa 08:00-22:30; Su 20:00-22:30",
    "source": "official"
   },
   {
@@ -5116,6 +5950,7 @@
    "source_url": "https://www.westhighlandway.org/places/the-granite-house-2/",
    "route_km": 153.5,
    "off_route_m": 10,
+   "hours": "Mo 10:00-17:30; Tu 10:00-17:30; We 10:00-17:30; Th 10:00-17:30; Fr 10:00-17:30; Sa 10:00-17:30",
    "source": "official"
   },
   {
@@ -5134,7 +5969,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/562711873",
    "route_km": 153.5,
-   "off_route_m": 240
+   "off_route_m": 240,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-6810071718",
@@ -5152,7 +5989,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/6810071718",
    "route_km": 153.5,
-   "off_route_m": 260
+   "off_route_m": 260,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "whw-32197",
@@ -5170,6 +6009,7 @@
    "source_url": "https://www.westhighlandway.org/places/chalmers/",
    "route_km": 153.6,
    "off_route_m": 20,
+   "hours": "",
    "source": "official"
   },
   {
@@ -5188,6 +6028,7 @@
    "source_url": "https://www.westhighlandway.org/places/black-isle-bar-fort-william/",
    "route_km": 153.6,
    "off_route_m": 30,
+   "hours": "",
    "source": "official"
   },
   {
@@ -5206,6 +6047,7 @@
    "source_url": "https://www.westhighlandway.org/places/blas-na-mara-seafood-shack/",
    "route_km": 153.6,
    "off_route_m": 20,
+   "hours": "",
    "source": "official"
   },
   {
@@ -5224,6 +6066,7 @@
    "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap-3/",
    "route_km": 153.6,
    "off_route_m": 30,
+   "hours": "",
    "source": "official"
   },
   {
@@ -5242,7 +6085,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/254878072",
    "route_km": 153.6,
-   "off_route_m": 540
+   "off_route_m": 540,
+   "hours": "Mo-Sa 07:00-22:00; Su 08:00-22:00",
+   "seasonal": ""
   },
   {
    "id": "osm-node-254907335",
@@ -5260,7 +6105,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/254907335",
    "route_km": 153.6,
-   "off_route_m": 190
+   "off_route_m": 190,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-470296811",
@@ -5278,7 +6125,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/470296811",
    "route_km": 153.6,
-   "off_route_m": 60
+   "off_route_m": 60,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-1749766905",
@@ -5296,7 +6145,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/1749766905",
    "route_km": 153.6,
-   "off_route_m": 190
+   "off_route_m": 190,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2065633611",
@@ -5314,7 +6165,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2065633611",
    "route_km": 153.6,
-   "off_route_m": 530
+   "off_route_m": 530,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2260062088",
@@ -5332,7 +6185,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2260062088",
    "route_km": 153.6,
-   "off_route_m": 20
+   "off_route_m": 20,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-2534025582",
@@ -5350,7 +6205,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/2534025582",
    "route_km": 153.6,
-   "off_route_m": 990
+   "off_route_m": 990,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4171925695",
@@ -5368,7 +6225,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4171925695",
    "route_km": 153.6,
-   "off_route_m": 90
+   "off_route_m": 90,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4241466293",
@@ -5386,7 +6245,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4241466293",
    "route_km": 153.6,
-   "off_route_m": 760
+   "off_route_m": 760,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4248785698",
@@ -5404,7 +6265,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4248785698",
    "route_km": 153.6,
-   "off_route_m": 850
+   "off_route_m": 850,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4895229224",
@@ -5422,7 +6285,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4895229224",
    "route_km": 153.6,
-   "off_route_m": 390
+   "off_route_m": 390,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4895229227",
@@ -5440,7 +6305,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4895229227",
    "route_km": 153.6,
-   "off_route_m": 660
+   "off_route_m": 660,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-4895229229",
@@ -5458,7 +6325,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/4895229229",
    "route_km": 153.6,
-   "off_route_m": 750
+   "off_route_m": 750,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-5294473225",
@@ -5476,7 +6345,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/5294473225",
    "route_km": 153.6,
-   "off_route_m": 250
+   "off_route_m": 250,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-200855909",
@@ -5494,7 +6365,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/200855909",
    "route_km": 153.6,
-   "off_route_m": 120
+   "off_route_m": 120,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-202338677",
@@ -5512,7 +6385,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/202338677",
    "route_km": 153.6,
-   "off_route_m": 150
+   "off_route_m": 150,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-way-404366371",
@@ -5530,7 +6405,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/way/404366371",
    "route_km": 153.6,
-   "off_route_m": 420
+   "off_route_m": 420,
+   "hours": "",
+   "seasonal": ""
   },
   {
    "id": "osm-node-10605005604",
@@ -5548,7 +6425,9 @@
    "source": "osm",
    "source_url": "https://www.openstreetmap.org/node/10605005604",
    "route_km": 153.6,
-   "off_route_m": 980
+   "off_route_m": 980,
+   "hours": "",
+   "seasonal": ""
   }
  ],
  "notices": [

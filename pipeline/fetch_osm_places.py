@@ -79,7 +79,8 @@ for k, c in enumerate(centres):
         name = t.get("name") or LABEL[hit[1]]
         found[key] = {"osm": key, "name": name, "lon": round(ll[0], 6), "lat": round(ll[1], 6),
                       "group": GROUP[hit], "type": LABEL[hit[1]], "website": t.get("website") or t.get("contact:website") or "",
-                      "phone": t.get("phone") or t.get("contact:phone") or "", "named": "name" in t}
+                      "phone": t.get("phone") or t.get("contact:phone") or "", "named": "name" in t,
+                      "hours": t.get("opening_hours", ""), "seasonal": t.get("seasonal", "")}
     if k % 10 == 0:
         print(f"box {k+1}/{len(centres)}: {len(found)} places so far", flush=True)
 json.dump(list(found.values()), open(f"{DATA}/osm_places.json", "w"), indent=1)

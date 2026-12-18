@@ -41,6 +41,15 @@ for p in json.load(open(f"{DATA}/raw/places1.json")):
     web = p.get("website") or ""
     if "airbnb." in web:
         web = ""
+    # official hours come as a list like ["Mo 08:00-22:30", ...]; turn into an opening_hours string
+    hours = ""
+    raw = (p.get("business_hours") or {}).get("raw") or ""
+    m = re.match(r"\s*(\[[^\]]*\])", raw)
+    if m:
+        try:
+            hours = "; ".join(json.loads(m.group(1)))
+        except ValueError:
+            hours = ""
     places.append({
         "id": f"whw-{p['id']}", "name": html.unescape(p["title"]["rendered"]),
         "lon": round(ll[0], 6), "lat": round(ll[1], 6), "groups": groups,
@@ -48,6 +57,7 @@ for p in json.load(open(f"{DATA}/raw/places1.json")):
         "tap": tap, "official_tap": "Top-up Taps" in cats,
         "phone": (p.get("phone") or "").strip(), "website": web, "source_url": p["link"],
         "route_km": round(dist[i] / 1000, 1), "off_route_m": int(round(off * 1000, -1)),
+        "hours": hours,
     })
 for p in places:
     p["source"] = "official"
@@ -82,10 +92,47 @@ for o in osm:
         "phone": o["phone"], "website": o["website"], "source": "osm",
         "source_url": f"https://www.openstreetmap.org/{o['osm']}",
         "route_km": round(dist[i] / 1000, 1), "off_route_m": int(round(off * 1000, -1)),
+        "hours": o.get("hours", ""), "seasonal": o.get("seasonal", ""),
     })
     added += 1
 print(f"OpenStreetMap: {added} added, {dup} duplicates of listed places skipped")
+# merge OSM entries with the same name a few metres apart (e.g. a hotel and its restaurant)
+merged = []
+for p in places:
+    twin = next((q for q in merged if q["source"] == "osm" and p["source"] == "osm" and q["name"] == p["name"]
+                 and dkm([q["lon"], q["lat"]], [p["lon"], p["lat"]]) < 0.15), None)
+    if twin:
+        for g in p["groups"]:
+            if g not in twin["groups"]: twin["groups"].append(g)
+        if "stay" in p["groups"] and "stay" not in twin["groups"][:1]:
+            twin["id"], twin["type"], twin["source_url"] = p["id"], f"{p['type']}, {twin['type']}", p["source_url"]
+        elif p["type"] not in twin["type"]:
+            twin["type"] += f", {p['type']}"
+        twin["website"] = twin["website"] or p["website"]; twin["phone"] = twin["phone"] or p["phone"]
+        twin["hours"] = twin.get("hours") or p.get("hours", "")
+    else:
+        merged.append(p)
+print(f"merged {len(places) - len(merged)} same-name OSM duplicates")
+places = merged
 places.sort(key=lambda p: p["route_km"])
+
+# ---- seasonal opening from the accommodation research (one JSON per route section) ----
+import glob
+RES = os.environ.get("WHW_RESEARCH", "/home/claude/research_notes/West Highland Way accommodation seasons")
+season = {}
+for f in glob.glob(f"{RES}/*.json"):
+    for r in json.load(open(f)):
+        season[r["id"]] = {k: r.get(k, "") for k in ("status", "season", "note", "source_url", "source_checked", "confidence")}
+# website corrections found during the research
+WEB_FIX = {"whw-33764": "https://60mileinn.co.uk/", "osm-way-1119048632": "https://tyndrumlodges.co.uk/", "osm-way-209014040": "https://www.inveroran.com/"}
+n_season = 0
+for p in places:
+    if p["id"] in season:
+        p["season"] = season[p["id"]]
+        n_season += season[p["id"]]["status"] != "unknown"
+    if p["id"] in WEB_FIX:
+        p["website"] = WEB_FIX[p["id"]]
+print(f"seasons: {n_season} places with a sourced season, {len(season)} researched")
 
 # notices: latest from the official notices feed (closures, diversions, guidance), newest first
 SKIP = re.compile(r"events|thank you|in memory|passport", re.I)
