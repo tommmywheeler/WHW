@@ -298,38 +298,57 @@ function closeCard() {
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden && !$('#about').open) closeCard(); });
 
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const hhmm = (d) => d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+const ordinal = (n) => `${n}${n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'}`;
+const dayMonth = (d) => (d.day ? `${ordinal(d.day)} ${MONTHS[d.month - 1]}` : MONTHS[d.month - 1]);
+const status = (cls, main, sub = '') => `<p class="status"><b class="${cls}">${main}</b>${sub ? `<span>${sub}</span>` : ''}</p>`;
+
 function hoursLine(p) {
   if (!p.hours) return '';
   try {
     const oh = new OpeningHours(p.hours, { address: { country_code: 'gb', state: 'Scotland' } });
     const now = new Date();
-    const open = oh.getState(now);
     const next = oh.getNextChange(now);
     const when = (d) => (d.toDateString() === now.toDateString() ? hhmm(d) : `${DAYS[d.getDay()]} ${hhmm(d)}`);
-    if (open) return `<p class="hours"><b class="open">Open now</b>${next ? `, closes ${when(next)}` : ''}</p>`;
-    return `<p class="hours"><b>Closed now</b>${next ? `, opens ${when(next)}` : ''}</p>`;
+    return oh.getState(now)
+      ? status('open', 'Open now', next ? `Closes ${when(next)}` : '')
+      : status('shut', 'Closed now', next ? `Opens ${when(next)}` : '');
   } catch {
-    return `<p class="hours">Hours: ${esc(p.hours)}</p>`;
+    return '';
   }
 }
-const SEASON_LABEL = { all_year: 'Open all year', seasonal: 'Seasonal', closed_winter: 'Closed for winter', permanently_closed: 'Permanently closed' };
+
+// Is today inside a season that runs from `open` to `close` (month/day, may wrap the new year)?
+function inSeason(open, close, now = new Date()) {
+  const v = (d, end) => d.month * 100 + (d.day ?? (end ? 31 : 1));
+  const t = (now.getMonth() + 1) * 100 + now.getDate();
+  const a = v(open, false), b = v(close, true);
+  return a <= b ? t >= a && t <= b : t >= a || t <= b;
+}
 function seasonLine(p) {
   const s = p.season;
   if (!s) return '';
-  if (s.status === 'unknown') return '<p class="hours">Season not published, so check before you book.</p>';
-  const label = SEASON_LABEL[s.status];
-  const text = s.status === 'all_year' ? label
-    : !s.season ? label
-    : s.season.toLowerCase().startsWith(label.toLowerCase()) || /^(open|closed)/i.test(s.season) ? s.season
-    : `${label}: ${s.season}`;
-  return `<p class="hours"><b class="${s.status === 'permanently_closed' ? 'shut' : ''}">${esc(text)}</b> <a class="src-link" href="${esc(s.source_url)}" target="_blank" rel="noopener">source</a></p>`;
+  if (s.status === 'unknown') return '<p class="muted">Season not published. Check before you book.</p>';
+  if (s.status === 'permanently_closed') return status('shut', 'Permanently closed');
+  const k = s.simple || {};
+  const old = k.old ? '<p class="muted">Based on older information.</p>' : '';
+  if (k.kind === 'all_year') return status('open', 'Open all year') + old;
+  if (k.kind === 'permit') return status('', 'Camping permit needed', `${dayMonth(k.start)} to ${dayMonth(k.end)}`);
+  const now = new Date();
+  if (k.open && k.close && inSeason(k.open, k.close, now)) return status('open', 'Open for the season', `Until ${dayMonth(k.close)}`) + old;
+  // closed now: we know it's out of season if we have both dates, or if it closed and hasn't reopened
+  const opensLater = k.open ? `Opens ${dayMonth(k.open)}` : 'Reopening date not published';
+  if (k.open && k.close) return status('shut', 'Closed for winter', opensLater) + old;
+  if (k.open && !k.close) {
+    const t = (now.getMonth() + 1) * 100 + now.getDate();
+    const o = k.open.month * 100 + (k.open.day ?? 1);
+    return (t < o || now.getMonth() >= 9 ? status('shut', 'Closed for winter', opensLater) : status('open', 'Open for the season')) + old;
+  }
+  if (k.close && !k.open) return status('shut', 'Closed for winter', opensLater) + old;
+  return '';
 }
 
-function placeWhere(p) {
-  const off = p.off_route_m <= 30 ? 'on the Way' : p.off_route_m >= 1000 ? `${(p.off_route_m / 1000).toFixed(1)} km off the Way` : `${p.off_route_m} m off the Way`;
-  return `${p.route_km} km from Milngavie, ${off}`;
-}
 function openPlace(id, fly) {
   const p = places.find((x) => x.id === id);
   if (!p) return;
@@ -341,18 +360,17 @@ function openPlace(id, fly) {
   if (p.phone) links.push(`<li><a href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a></li>`);
   if (p.groups.includes('transport')) links.push(`<li><a href="${data.links.traveline}" target="_blank" rel="noopener">Times</a></li>`);
   if (p.source === 'official') links.push(`<li><a href="${p.source_url}" target="_blank" rel="noopener">Official listing</a></li>`);
-  const tap = p.official_tap ? 'Scottish Water top-up tap.'
-    : p.source === 'official' && p.tap ? 'Lists a top-up tap for walkers.'
-    : p.source === 'osm' && p.groups.includes('water') ? 'Check it’s working and safe to drink before relying on it.' : '';
-  const src = p.source === 'osm' ? `<p class="note">Not on the official West Highland Way listings. From <a href="${p.source_url}" target="_blank" rel="noopener">OpenStreetMap</a>.</p>` : '';
-  const hoursNote = p.hours || (p.season && p.season.status !== 'unknown') ? '<p class="note">Hours and seasons change, so check before you go.</p>' : '';
+  const tap = p.official_tap ? 'Scottish Water refill tap'
+    : p.source === 'official' && p.tap ? 'Water refill for walkers'
+    : p.source === 'osm' && p.groups.includes('water') ? 'Check the tap works before relying on it' : '';
+  const src = p.source === 'osm' ? `<p class="muted">From <a href="${p.source_url}" target="_blank" rel="noopener">OpenStreetMap</a>, not the official list.</p>` : '';
+  const type = p.type.split(', ').slice(0, 2).join(', ');
   showCard(`<h2 tabindex="-1">${esc(p.name)}</h2>
-    <p class="type">${esc(p.type)}</p>
-    <p class="where">${placeWhere(p)}</p>
+    <p class="type">${esc(type)}, ${p.route_km < 0.3 ? 'at the start of the Way' : p.route_km > route.length_m / 1000 - 0.3 ? 'at the end of the Way' : `${p.route_km} km along the Way`}</p>
     ${seasonLine(p)}${hoursLine(p)}
     ${tap ? `<p class="note">${tap}</p>` : ''}
     ${links.length ? `<ul>${links.join('')}</ul>` : ''}
-    ${src}${hoursNote}`);
+    ${src}`);
   const i = Math.min(N - 1, Math.round((p.route_km * 1000) / (route.dist[1] - route.dist[0])));
   profile.pin(i); showPosition(i);
   updateClusters();
@@ -360,7 +378,7 @@ function openPlace(id, fly) {
 }
 function openList(items, g) {
   showCard(`<h2 tabindex="-1">${GROUPS[g].label}</h2>
-    <p class="where">Around ${items[0].route_km} km from Milngavie</p>
+    <p class="type">Around ${items[0].route_km} km along the Way</p>
     <ul class="list">${items.map((p) => `<li><a href="#" data-id="${p.id}">${esc(p.name)}</a></li>`).join('')}</ul>`);
   card.querySelectorAll('a[data-id]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); openPlace(a.dataset.id, true); }));
   const b = items.reduce((bb, p) => bb.extend([p.lon, p.lat]), new maplibregl.LngLatBounds([items[0].lon, items[0].lat], [items[0].lon, items[0].lat]));

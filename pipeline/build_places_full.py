@@ -132,6 +132,36 @@ for p in places:
         n_season += season[p["id"]]["status"] != "unknown"
     if p["id"] in WEB_FIX:
         p["website"] = WEB_FIX[p["id"]]
+# Simplify each season into opens / closes dates for plain wording in the app
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+DATE = re.compile(r"(?:(\d{1,2})\s+)?(" + "|".join(MONTHS) + r")", re.I)
+def dates(text):
+    return [{"day": int(d) if d else None, "month": MONTHS.index(m.lower()) + 1} for d, m in DATE.findall(text)]
+def simplify(r):
+    t = r.get("season") or ""
+    out = {"kind": r["status"], "old": "2022" in t}
+    if r["status"] == "all_year" or not t:
+        return out
+    if t.lower().startswith("permit"):
+        ds = dates(t)
+        out.update(kind="permit", start=ds[0] if ds else None, end=ds[1] if len(ds) > 1 else None)
+        return out
+    low = t.lower(); ds = dates(t)
+    if r["status"] == "seasonal":
+        out.update(kind="season", open=ds[0] if ds else None, close=ds[1] if len(ds) > 1 else None)
+    else:  # closed_winter
+        k = max(low.find("reopen"), low.find("again"))
+        if k >= 0:
+            before, after = dates(t[:k]), dates(t[k:])
+            out.update(kind="season", close=before[0] if before else None, open=after[0] if after else None)
+        elif re.search(r"closed\b.*\bto\b", low) and len(ds) >= 2:
+            out.update(kind="season", close=ds[0], open=ds[1])
+        else:
+            out.update(kind="season", close=ds[0] if ds else None, open=None)
+    return out
+for p in places:
+    if p.get("season") and p["season"]["status"] != "unknown":
+        p["season"]["simple"] = simplify(p["season"])
 print(f"seasons: {n_season} places with a sourced season, {len(season)} researched")
 
 # notices: latest from the official notices feed (closures, diversions, guidance), newest first

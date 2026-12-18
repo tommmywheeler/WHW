@@ -990,7 +990,19 @@
     "note": "Own site: 2027 season Sun 14 Mar to last night Fri 8 Oct; westhighlandway.org says mid-March to mid-October.",
     "source_url": "http://www.drymencamping.co.uk",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": 14,
+      "month": 3
+     },
+     "close": {
+      "day": 8,
+      "month": 10
+     }
+    }
    }
   },
   {
@@ -1660,7 +1672,19 @@
     "note": "Independent Hostels listing; year not stated, own site gives no dates.",
     "source_url": "https://independenthostels.co.uk/members/balmaha",
     "source_checked": "2026-12-18",
-    "confidence": "medium"
+    "confidence": "medium",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": 1,
+      "month": 4
+     },
+     "close": {
+      "day": 31,
+      "month": 10
+     }
+    }
    }
   },
   {
@@ -1748,7 +1772,19 @@
     "note": "Opening dates from the campsite's own booking system (linked from its site); year not stated. Run by Let The Wood Times Roll Ltd.",
     "source_url": "https://cashel-campsite.campmanager.com/24387/Check-Availability",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": 1,
+      "month": 3
+     },
+     "close": {
+      "day": 30,
+      "month": 11
+     }
+    }
    }
   },
   {
@@ -1776,7 +1812,19 @@
     "note": "National Park campsite; book online, up to 3 nights.",
     "source_url": "https://www.lochlomond-trossachs.org/things-to-do/camping/get-a-permit/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": null,
+      "month": 3
+     },
+     "close": {
+      "day": null,
+      "month": 9
+     }
+    }
    }
   },
   {
@@ -1844,7 +1892,19 @@
     "note": "£4.50 per tent per night, max 3 nights, book up to 4 weeks ahead; byelaws confirmed for 2027 season.",
     "source_url": "https://www.lochlomond-trossachs.org/park-authority/camping-in-the-park-feedback-publications/camping-management-byelaws-review-key-information/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "permit",
+     "old": false,
+     "start": {
+      "day": 1,
+      "month": 3
+     },
+     "end": {
+      "day": 30,
+      "month": 9
+     }
+    }
    }
   },
   {
@@ -1872,7 +1932,19 @@
     "note": "Hotel's own site gives no season; winter closure is from a 2022 westhighlandway.org update, so may be out of date. Shop open daily April to September.",
     "source_url": "https://www.westhighlandway.org/?p=29075",
     "source_checked": "2026-12-18",
-    "confidence": "low"
+    "confidence": "low",
+    "simple": {
+     "kind": "season",
+     "old": true,
+     "close": {
+      "day": null,
+      "month": 10
+     },
+     "open": {
+      "day": null,
+      "month": 3
+     }
+    }
    }
   },
   {
@@ -2005,7 +2077,19 @@
     "note": "",
     "source_url": "https://www.hostellingscotland.org.uk/hostels/rowardennan/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": null,
+      "month": 3
+     },
+     "close": {
+      "day": null,
+      "month": 10
+     }
+    }
    }
   },
   {
@@ -2052,7 +2136,11 @@
     "note": "Open for winter; exclusive use only (3-night min) over Christmas and New Year, no Christmas/Boxing Day arrivals.",
     "source_url": "https://www.nts.org.uk/holiday-accommodation/bunkhouses/ben-lomond-bunkhouse",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "all_year",
+     "old": false
+    }
    }
   },
   {
@@ -2140,7 +2228,19 @@
     "note": "Camping Management Zone rules; the zone list itself was not checked for this specific area.",
     "source_url": "https://www.lochlomond-trossachs.org/park-authority/camping-in-the-park-feedback-publications/camping-management-byelaws-review-key-information/",
     "source_checked": "2026-12-18",
-    "confidence": "medium"
+    "confidence": "medium",
+    "simple": {
+     "kind": "permit",
+     "old": false,
+     "start": {
+      "day": 1,
+      "month": 3
+     },
+     "end": {
+      "day": 30,
+      "month": 9
+     }
+    }
    }
   },
   {
@@ -2415,7 +2515,19 @@
     "note": "Coach-tour hotel (Lochs & Glens); B&B rooms released four weeks ahead; a winter holiday departed 28 Feb 2026.",
     "source_url": "https://www.westhighlandway.org/?p=29075",
     "source_checked": "2026-12-18",
-    "confidence": "low"
+    "confidence": "low",
+    "simple": {
+     "kind": "season",
+     "old": true,
+     "close": {
+      "day": null,
+      "month": 10
+     },
+     "open": {
+      "day": null,
+      "month": 2
+     }
+    }
    }
   },
   {
@@ -2503,7 +2615,16 @@
     "note": "Own site gives no dates; phone 01877 386249 to check.",
     "source_url": "https://www.westhighlandway.org/?p=29075",
     "source_checked": "2026-12-18",
-    "confidence": "low"
+    "confidence": "low",
+    "simple": {
+     "kind": "season",
+     "old": true,
+     "close": {
+      "day": null,
+      "month": 10
+     },
+     "open": null
+    }
    }
   },
   {
@@ -2531,7 +2652,19 @@
     "note": "Camping Management Zone rules; the zone list itself was not checked for this specific area.",
     "source_url": "https://www.lochlomond-trossachs.org/park-authority/camping-in-the-park-feedback-publications/camping-management-byelaws-review-key-information/",
     "source_checked": "2026-12-18",
-    "confidence": "medium"
+    "confidence": "medium",
+    "simple": {
+     "kind": "permit",
+     "old": false,
+     "start": {
+      "day": 1,
+      "month": 3
+     },
+     "end": {
+      "day": 30,
+      "month": 9
+     }
+    }
    }
   },
   {
@@ -2675,7 +2808,11 @@
     "note": "Open all year except Christmas Day and Boxing Day per a 2022 report; own site lists events in December 2026.",
     "source_url": "https://www.westhighlandway.org/?p=29075",
     "source_checked": "2026-12-18",
-    "confidence": "low"
+    "confidence": "low",
+    "simple": {
+     "kind": "all_year",
+     "old": false
+    }
    }
   },
   {
@@ -2743,7 +2880,16 @@
     "note": "Bookings for 2027 are open.",
     "source_url": "https://beinglascampsite.co.uk/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "close": {
+      "day": 12,
+      "month": 10
+     },
+     "open": null
+    }
    }
   },
   {
@@ -2829,7 +2975,19 @@
     "note": "Can be booked for exclusive private hire (RentaHostel) all year.",
     "source_url": "https://www.hostellingscotland.org.uk/hostels/crianlarich/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": null,
+      "month": 4
+     },
+     "close": {
+      "day": null,
+      "month": 10
+     }
+    }
    }
   },
   {
@@ -3145,7 +3303,11 @@
     "note": "Own site says it offers B&B accommodation throughout the year.",
     "source_url": "https://tyndrumlodges.co.uk/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "all_year",
+     "old": false
+    }
    }
   },
   {
@@ -3293,7 +3455,19 @@
     "note": "2026 season ended Thursday 15 October; 2027 season starts Thursday 1 April.",
     "source_url": "https://tyndrumbytheway.com",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "open": {
+      "day": 1,
+      "month": 4
+     },
+     "close": {
+      "day": 15,
+      "month": 10
+     }
+    }
    }
   },
   {
@@ -3711,7 +3885,16 @@
     "note": "Own site says it is closed for the winter and reopens 10 February (year not stated, presumably 2027).",
     "source_url": "https://www.bridgeoforchy.co.uk/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "season",
+     "old": false,
+     "close": null,
+     "open": {
+      "day": 10,
+      "month": 2
+     }
+    }
    }
   },
   {
@@ -3887,7 +4070,11 @@
     "note": "Own accommodation page says 'The site is open all year'; tents only, no motorhomes; café has reduced low-season hours (8am-4pm, 29 Oct to 15 Dec).",
     "source_url": "https://www.glencoemountain.co.uk/accommodation",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "all_year",
+     "old": false
+    }
    }
   },
   {
@@ -4756,7 +4943,11 @@
     "note": "Hostelling Scotland lists it as 'Open all year'; closed 10:00-14:00 daily for cleaning.",
     "source_url": "https://www.hostellingscotland.org.uk/hostels/glen-nevis/",
     "source_checked": "2026-12-18",
-    "confidence": "high"
+    "confidence": "high",
+    "simple": {
+     "kind": "all_year",
+     "old": false
+    }
    }
   },
   {
