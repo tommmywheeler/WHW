@@ -3,56 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Kingshouse to Kinlochleven – West Highland Way 3D map (prototype)</title>
-  <meta name="description" content="Interactive 3D map of the West Highland Way from Kingshouse to Kinlochleven, built on Scottish LiDAR terrain, with a linked elevation profile and official walker information." />
-  <meta name="theme-color" content="#F3F3F1" />
+  <title>West Highland Way – 3D map (prototype)</title>
+  <meta name="description" content="Interactive 3D map of the West Highland Way from Milngavie to Fort William, with a linked elevation profile and official walker information." />
+  <meta name="theme-color" content="#F4F4F1" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
 </head>
 <body>
-  <a class="skip" href="#panel">Skip to route information</a>
+  <main id="map" role="region" aria-label="3D map of the West Highland Way. Use arrow keys to pan, plus and minus to zoom, and Shift with the arrow keys to rotate and tilt."></main>
 
-  <main id="map" role="region" aria-label="3D map of the West Highland Way from Kingshouse to Kinlochleven. Use arrow keys to pan, plus and minus to zoom, and Shift with the arrow keys to rotate and tilt."></main>
+  <header class="title">
+    <h1>West Highland Way</h1>
+    <p id="title-sub">Milngavie to Fort William</p>
+    <button class="info-btn" id="about-btn">Info</button>
+  </header>
 
-  <aside id="panel" class="panel" aria-label="Route information" data-state="peek">
-    <button class="sheet-handle" id="sheet-handle" aria-expanded="false" aria-controls="panel-body">
-      <span class="sheet-grip" aria-hidden="true"></span>
-      <span class="visually-hidden">Show route details</span>
-    </button>
+  <div class="controls" id="controls" role="toolbar" aria-label="Map controls" aria-orientation="vertical"></div>
 
-    <header class="stage">
-      <p class="stage-way">West Highland Way <span class="proto">Prototype</span></p>
-      <h1>Kingshouse to Kinlochleven</h1>
-      <dl class="stats" id="stats"></dl>
-    </header>
-
-    <div id="panel-body" class="panel-body">
-      <div id="view-overview">
-        <p class="notice" id="notice"></p>
-        <ol class="sections" id="sections" aria-label="Route sections"></ol>
-        <div class="chips" role="group" aria-label="Show on map" id="chips"></div>
-      </div>
-      <article id="view-place" class="place-card" hidden aria-live="polite"></article>
-    </div>
-
-    <footer class="panel-foot">
-      <button class="link-btn" id="about-btn">Walker info and sources</button>
-    </footer>
-  </aside>
+  <article id="card" class="card" hidden aria-live="polite"></article>
 
   <section id="profile" class="profile" aria-label="Elevation profile">
     <div class="profile-read" id="profile-read" aria-hidden="true"></div>
-    <div class="profile-plot" id="profile-plot" tabindex="0" role="slider"
-         aria-label="Position along the route" aria-valuemin="0" aria-valuemax="14.4" aria-valuenow="0" aria-valuetext=""></div>
     <div class="profile-pois" id="profile-pois"></div>
+    <div class="profile-plot" id="profile-plot" tabindex="0" role="slider"
+         aria-label="Position along the route" aria-valuemin="0" aria-valuemax="154" aria-valuenow="0" aria-valuetext=""></div>
   </section>
-
-  <div class="controls" id="controls" role="toolbar" aria-label="Map controls" aria-orientation="vertical"></div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <dialog id="about" aria-labelledby="about-h">
-    <form method="dialog" class="about-close"><button aria-label="Close">Close</button></form>
-    <h2 id="about-h">Walker info and sources</h2>
+    <form method="dialog" class="about-close"><button>Close</button></form>
+    <h2 id="about-h">West Highland Way</h2>
     <div id="about-body"></div>
   </dialog>
 

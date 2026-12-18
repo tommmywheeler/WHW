@@ -1,0 +1,93 @@
+[
+ {
+  "name": "Milngavie",
+  "lon": -4.3178027,
+  "lat": 55.9410791,
+  "route_km": 0.0,
+  "off_m": 37
+ },
+ {
+  "name": "Drymen",
+  "lon": -4.4520006,
+  "lat": 56.0655347,
+  "route_km": 19.0,
+  "off_m": 801
+ },
+ {
+  "name": "Balmaha",
+  "lon": -4.5395408,
+  "lat": 56.0842055,
+  "route_km": 30.6,
+  "off_m": 12
+ },
+ {
+  "name": "Rowardennan",
+  "lon": -4.6414007,
+  "lat": 56.1513679,
+  "route_km": 42.9,
+  "off_m": 23
+ },
+ {
+  "name": "Inversnaid",
+  "lon": -4.6833839,
+  "lat": 56.2437299,
+  "route_km": 54.5,
+  "off_m": 109
+ },
+ {
+  "name": "Inverarnan",
+  "lon": -4.7228748,
+  "lat": 56.3281753,
+  "route_km": 65.0,
+  "off_m": 385
+ },
+ {
+  "name": "Crianlarich",
+  "lon": -4.6158939,
+  "lat": 56.3926292,
+  "route_km": 74.8,
+  "off_m": 1076
+ },
+ {
+  "name": "Tyndrum",
+  "lon": -4.7112834,
+  "lat": 56.4364789,
+  "route_km": 84.4,
+  "off_m": 191
+ },
+ {
+  "name": "Bridge of Orchy",
+  "lon": -4.7668913,
+  "lat": 56.5176858,
+  "route_km": 95.0,
+  "off_m": 16
+ },
+ {
+  "name": "Inveroran",
+  "lon": -4.8082725,
+  "lat": 56.5328856,
+  "route_km": 99.0,
+  "off_m": 35
+ },
+ {
+  "name": "Kingshouse",
+  "lon": -4.8408934,
+  "lat": 56.6505856,
+  "route_km": 114.5,
+  "off_m": 56
+ },
+ {
+  "name": "Kinlochleven",
+  "lon": -4.9647756,
+  "lat": 56.7142979,
+  "route_km": 128.9,
+  "off_m": 102
+ },
+ {
+  "name": "Fort William",
+  "lon": -5.1109516,
+  "lat": 56.8178257,
+  "route_km": 153.4,
+  "off_m": 19
+ }
+]

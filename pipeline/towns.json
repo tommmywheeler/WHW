@@ -1,0 +1,148 @@
+[
+ {
+  "name": "Milngavie",
+  "lat": 55.9410791,
+  "lon": -4.3178027,
+  "place": "town",
+  "src": "osm node 18167379",
+  "r": 1200,
+  "lidar": [
+   "ns57_1m_dtm_phase1",
+   "ns57_1m_dtm_phase2",
+   "ns57ne_50cm_dtm_phase3",
+   "ns57nw_50cm_dtm_phase3",
+   "ns57se_50cm_dtm_phase3",
+   "ns57sw_50cm_dtm_phase3",
+   "ns57ne_50cm_dtm_phase5",
+   "ns57nw_50cm_dtm_phase5",
+   "ns57se_50cm_dtm_phase5",
+   "ns57sw_50cm_dtm_phase5"
+  ]
+ },
+ {
+  "name": "Drymen",
+  "lat": 56.0655347,
+  "lon": -4.4520006,
+  "place": "village",
+  "src": "osm node 30007288",
+  "r": 800,
+  "lidar": [
+   "ns48_1m_dtm_phase1",
+   "ns48_1m_dtm_phase2"
+  ]
+ },
+ {
+  "name": "Balmaha",
+  "lat": 56.0842055,
+  "lon": -4.5395408,
+  "place": "village",
+  "src": "osm node 27081079",
+  "r": 800,
+  "lidar": [
+   "ns49_1m_dtm_phase2"
+  ]
+ },
+ {
+  "name": "Rowardennan",
+  "lat": 56.1513679,
+  "lon": -4.6414007,
+  "place": "hamlet",
+  "src": "osm node 456015424",
+  "r": 800,
+  "lidar": []
+ },
+ {
+  "name": "Inversnaid",
+  "lat": 56.2437299,
+  "lon": -4.6833839,
+  "place": "hamlet",
+  "src": "osm node 969339239",
+  "r": 800,
+  "lidar": []
+ },
+ {
+  "name": "Inverarnan",
+  "lat": 56.3281753,
+  "lon": -4.7228748,
+  "place": "hamlet",
+  "src": "osm node 275049047",
+  "r": 800,
+  "lidar": []
+ },
+ {
+  "name": "Crianlarich",
+  "lat": 56.3926292,
+  "lon": -4.6158939,
+  "place": "village",
+  "src": "osm node 8922463655",
+  "r": 800,
+  "lidar": []
+ },
+ {
+  "name": "Tyndrum",
+  "lat": 56.4364789,
+  "lon": -4.7112834,
+  "place": "village",
+  "src": "osm node 740551469",
+  "r": 800,
+  "lidar": []
+ },
+ {
+  "name": "Bridge of Orchy",
+  "lat": 56.5176858,
+  "lon": -4.7668913,
+  "place": "village",
+  "src": "osm node 26576132",
+  "r": 800,
+  "lidar": [
+   "nn24_1m_dtm_phase1",
+   "nn34_1m_dtm_phase1"
+  ]
+ },
+ {
+  "name": "Inveroran",
+  "lat": 56.5328856,
+  "lon": -4.8082725,
+  "place": "locality",
+  "src": "osm node 577234739",
+  "r": 800,
+  "lidar": [
+   "nn24_1m_dtm_phase1"
+  ]
+ },
+ {
+  "name": "Kingshouse",
+  "lat": 56.6505856,
+  "lon": -4.8408934,
+  "place": "locality",
+  "src": "osm node 1098682564",
+  "r": 800,
+  "lidar": [
+   "nn25_1m_dtm_phase1"
+  ]
+ },
+ {
+  "name": "Kinlochleven",
+  "lat": 56.7142979,
+  "lon": -4.9647756,
+  "place": "village",
+  "src": "osm node 31769092",
+  "r": 1200,
+  "lidar": [
+   "nn16_1m_dtm_phase1"
+  ]
+ },
+ {
+  "name": "Fort William",
+  "lat": 56.8178257,
+  "lon": -5.1109516,
+  "place": "town",
+  "src": "osm node 17917137",
+  "r": 1200,
+  "lidar": [
+   "nn1175_25cm_dtm_hes_2017",
+   "nn07_1m_dtm_phase1",
+   "nn17_1m_dtm_phase1"
+  ]
+ }
+]

@@ -1,75 +1,71 @@
-// Black-and-white terrain: LiDAR hillshade + faint contours, water and the main road for
-// orientation, nothing else. The route (yellow) and walker places are the only colour/text.
+// Quiet monochrome terrain that only frames the route: soft hillshade, light contours,
+// pale water. No basemap labels; town names and places are drawn as HTML on top.
 
 export const C = {
-  ink: '#111111',
-  route: '#F3C623',
+  ground: '#F4F4F1',
+  ink: '#141414',
 };
 
-export const TERRAIN_BOUNDS = [-5.35, 56.52, -4.5, 56.88];
-
-export function buildStyle({ base }) {
+export function buildStyle({ base, bounds }) {
   const dem = {
     type: 'raster-dem',
     tiles: [`${base}terrain/{z}/{x}/{y}.webp`],
     tileSize: 512,
     encoding: 'mapbox',
     minzoom: 8,
-    maxzoom: 15,
-    bounds: TERRAIN_BOUNDS,
+    maxzoom: 12,
+    bounds,
   };
   return {
     version: 8,
-    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
     sources: {
       omt: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' },
       terrain: { ...dem },
       hillshade: { ...dem },
+      mask: { type: 'geojson', data: `${base}data/mask.geojson` },
     },
     sky: {
-      'sky-color': '#FFFFFF',
-      'horizon-color': '#F2F2F2',
-      'fog-color': '#F2F2F2',
-      'sky-horizon-blend': 0.7,
-      'horizon-fog-blend': 0.7,
-      'fog-ground-blend': 0.88,
+      'sky-color': C.ground,
+      'horizon-color': C.ground,
+      'fog-color': C.ground,
+      'sky-horizon-blend': 1,
+      'horizon-fog-blend': 0.9,
+      'fog-ground-blend': 0.75,
       'atmosphere-blend': 0,
     },
     layers: [
-      { id: 'bg', type: 'background', paint: { 'background-color': '#F3F3F1' } },
+      { id: 'bg', type: 'background', paint: { 'background-color': C.ground } },
       {
         id: 'hillshade', type: 'hillshade', source: 'hillshade',
         paint: {
-          'hillshade-exaggeration': 0.5,
-          'hillshade-shadow-color': '#4A4A4A',
+          'hillshade-exaggeration': 0.45,
+          'hillshade-shadow-color': '#6B6B66',
           'hillshade-highlight-color': '#FFFFFF',
-          'hillshade-accent-color': '#8C8C8C',
+          'hillshade-accent-color': '#9A9A94',
           'hillshade-illumination-anchor': 'map',
         },
       },
+      { id: 'water', type: 'fill', source: 'omt', 'source-layer': 'water', paint: { 'fill-color': '#DCE2E6' } },
       {
-        id: 'water', type: 'fill', source: 'omt', 'source-layer': 'water',
-        paint: { 'fill-color': '#D6D8D9' },
-      },
-      {
-        id: 'waterway', type: 'line', source: 'omt', 'source-layer': 'waterway',
+        id: 'river', type: 'line', source: 'omt', 'source-layer': 'waterway',
         filter: ['==', ['get', 'class'], 'river'],
-        paint: { 'line-color': '#C4C7C9', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.8, 15, 2.5] },
+        paint: { 'line-color': '#DCE2E6', 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.8, 15, 3] },
       },
-      // contours are inserted here at runtime
+      // contours inserted here at runtime
       {
-        id: 'building', type: 'fill', source: 'omt', 'source-layer': 'building', minzoom: 14,
-        paint: { 'fill-color': '#CFCFCF' },
-      },
-      {
-        id: 'roads', type: 'line', source: 'omt', 'source-layer': 'transportation',
-        filter: ['in', ['get', 'class'], ['literal', ['trunk', 'primary', 'secondary', 'tertiary', 'minor']]],
+        id: 'roads', type: 'line', source: 'omt', 'source-layer': 'transportation', minzoom: 10,
+        filter: ['in', ['get', 'class'], ['literal', ['trunk', 'primary', 'secondary']]],
         layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: {
-          'line-color': '#FFFFFF',
-          'line-opacity': 0.85,
-          'line-width': ['interpolate', ['linear'], ['zoom'], 10, ['match', ['get', 'class'], ['trunk', 'primary'], 1.4, 0.4], 16, ['match', ['get', 'class'], ['trunk', 'primary'], 6, 2.5]],
-        },
+        paint: { 'line-color': '#FFFFFF', 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1, 15, 4] },
+      },
+      {
+        id: 'building', type: 'fill', source: 'omt', 'source-layer': 'building', minzoom: 13.5,
+        paint: { 'fill-color': '#DADAD5' },
+      },
+      // soft fade outside the route corridor (three rings, increasingly opaque)
+      {
+        id: 'mask', type: 'fill', source: 'mask',
+        paint: { 'fill-color': C.ground, 'fill-opacity': ['get', 'opacity'], 'fill-antialias': false },
       },
     ],
   };

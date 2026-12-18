@@ -1,5 +1,5 @@
 // Elevation profile linked to the map. SVG, keyboard (role=slider) and pointer/touch.
-// Places (water, food, stay) sit as buttons along its top edge at their distance along the Way.
+// Places sit as small coloured dots along its top edge at their distance along the Way.
 const NS = 'http://www.w3.org/2000/svg';
 const el = (tag, attrs = {}, parent) => {
   const n = document.createElementNS(NS, tag);
@@ -12,8 +12,9 @@ export class Profile {
   constructor(host, readout, poiHost, route, { onScrub, onCommit, onPick }) {
     this.host = host; this.read = readout; this.poiHost = poiHost; this.r = route;
     this.onScrub = onScrub; this.onCommit = onCommit; this.onPick = onPick;
-    this.i = null; this.pinned = false; this.section = null; this.pois = [];
-    this.ymax = Math.ceil((route.max + 30) / 100) * 100;
+    this.i = null; this.pinned = false; this.pois = [];
+    this.step = route.dist[1] - route.dist[0];
+    this.ymax = Math.ceil((route.max + 50) / 200) * 200;
     this.svg = el('svg', { role: 'presentation' }, host);
     new ResizeObserver(() => { this.draw(); this.renderReadout(); this.drawPois(); }).observe(host);
     this.bind();
@@ -22,13 +23,13 @@ export class Profile {
 
   get W() { return this.host.clientWidth; }
   get H() { return this.host.clientHeight; }
-  m() { return { l: 34, r: 8, t: 4, b: 18 }; }
+  m() { return { l: 30, r: 6, t: 4, b: 18 }; }
   x(d) { const m = this.m(); return m.l + (d / this.r.length_m) * (this.W - m.l - m.r); }
   y(e) { const m = this.m(); return m.t + (1 - e / this.ymax) * (this.H - m.t - m.b); }
   idxAtX(px) {
     const m = this.m();
     const d = ((px - m.l) / (this.W - m.l - m.r)) * this.r.length_m;
-    return Math.max(0, Math.min(this.r.dist.length - 1, Math.round(d / 10)));
+    return Math.max(0, Math.min(this.r.dist.length - 1, Math.round(d / this.step)));
   }
 
   draw() {
@@ -38,92 +39,67 @@ export class Profile {
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     svg.replaceChildren();
     const m = this.m();
-    const defs = el('defs', {}, svg);
-    const hatch = el('pattern', { id: 'hatch', width: 5, height: 5, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
-    el('rect', { width: 5, height: 5, fill: '#E6E6E3' }, hatch);
-    el('line', { x1: 0, y1: 0, x2: 0, y2: 5, stroke: '#B5B5B0', 'stroke-width': 1.4 }, hatch);
-
-    for (const v of [0, 200, 400, 600].filter((v) => v <= this.ymax)) {
-      el('line', { x1: m.l, x2: W - m.r, y1: this.y(v), y2: this.y(v), stroke: '#EDEDEA', 'stroke-width': 1 }, svg);
-      const t = el('text', { x: m.l - 6, y: this.y(v) + 4, 'text-anchor': 'end' }, svg); t.textContent = v ? `${v}` : '0 m';
-    }
-    const stepKm = W < 420 ? 4 : 2;
-    for (let k = 0; k <= r.length_m / 1000; k += stepKm) {
-      const t = el('text', { x: this.x(k * 1000), y: H - 3, 'text-anchor': k === 0 ? 'start' : 'middle' }, svg);
-      t.textContent = k === 0 ? '0 km' : `${k}`;
-    }
-
-    if (this.section != null) {
-      const s = r.sections[this.section];
-      el('rect', { x: this.x(s.start_m), y: m.t, width: this.x(s.end_m) - this.x(s.start_m), height: this.y(0) - m.t, fill: '#FBF0C4' }, svg);
-    }
-
-    const pts = r.dist.map((d, i) => `${this.x(d).toFixed(1)},${this.y(r.ele[i]).toFixed(1)}`);
     const base = this.y(0);
-    const area = `M${this.x(0)},${base}L${pts.join('L')}L${this.x(r.length_m)},${base}Z`;
-    const clip = el('clipPath', { id: 'under' }, defs); el('path', { d: area }, clip);
-    el('path', { d: area, fill: '#E2E2DE' }, svg);
-    let i0 = null;
-    for (let i = 0; i <= r.src.length; i++) {
-      const lidar = i === r.src.length ? 1 : r.src[i];
-      if (!lidar && i0 == null) i0 = i;
-      if (lidar && i0 != null) {
-        el('rect', { x: this.x(r.dist[i0]), y: m.t, width: this.x(r.dist[i - 1]) - this.x(r.dist[i0]), height: base - m.t, fill: 'url(#hatch)', 'clip-path': 'url(#under)' }, svg);
-        i0 = null;
+    for (let v = 0; v <= this.ymax; v += this.ymax >= 600 ? 200 : 100) {
+      if (v) el('line', { x1: m.l, x2: W - m.r, y1: this.y(v), y2: this.y(v), stroke: '#F0F0EC', 'stroke-width': 1 }, svg);
+      const t = el('text', { x: m.l - 6, y: this.y(v) + 3.5, 'text-anchor': 'end' }, svg); t.textContent = v ? `${v}` : '0';
+    }
+    // x axis: stage towns when there is room, otherwise km
+    const wide = W > 760;
+    if (wide) {
+      const ends = [{ m: 0, name: r.sections[0].from }, ...r.sections.map((s) => ({ m: s.end_m, name: s.to }))];
+      ends.forEach((e, k) => {
+        const t = el('text', { x: this.x(e.m), y: H - 3, 'text-anchor': k === 0 ? 'start' : k === ends.length - 1 ? 'end' : 'middle', class: 'town' }, svg);
+        t.textContent = e.name;
+      });
+    } else {
+      for (let k = 0; k <= r.length_m / 1000; k += 25) {
+        const t = el('text', { x: this.x(k * 1000), y: H - 3, 'text-anchor': k === 0 ? 'start' : 'middle' }, svg);
+        t.textContent = k === 0 ? '0 km' : `${k}`;
       }
     }
-    el('path', { d: `M${pts.join('L')}`, fill: 'none', stroke: '#111', 'stroke-width': 2, 'stroke-linejoin': 'round' }, svg);
-    r.sections.forEach((s, k) => {
-      if (k > 0) el('line', { x1: this.x(s.start_m), x2: this.x(s.start_m), y1: m.t, y2: base, stroke: '#111', 'stroke-width': 1, 'stroke-dasharray': '2 3', opacity: 0.45 }, svg);
+    const pts = r.dist.map((d, i) => `${this.x(d).toFixed(1)},${this.y(r.ele[i]).toFixed(1)}`);
+    el('path', { d: `M${this.x(0)},${base}L${pts.join('L')}L${this.x(r.length_m)},${base}Z`, fill: '#EFEFEB' }, svg);
+    r.sections.slice(0, -1).forEach((s) => {
+      el('line', { x1: this.x(s.end_m), x2: this.x(s.end_m), y1: m.t, y2: base, stroke: '#DEDED9', 'stroke-width': 1 }, svg);
     });
+    el('path', { d: `M${pts.join('L')}`, fill: 'none', stroke: '#141414', 'stroke-width': 1.5, 'stroke-linejoin': 'round' }, svg);
 
     this.cur = el('g', { visibility: 'hidden' }, svg);
-    el('line', { y1: m.t, y2: base, stroke: '#111', 'stroke-width': 1.5 }, this.cur);
-    el('circle', { r: 5.5, fill: '#F3C623', stroke: '#111', 'stroke-width': 2.5 }, this.cur);
+    el('line', { y1: m.t, y2: base, stroke: '#FF5A1F', 'stroke-width': 1.5 }, this.cur);
+    el('circle', { r: 5, fill: '#FF5A1F' }, this.cur);
     this.placeCursor();
   }
 
-  // pois: [{ group, icon, label, items:[place], km }]
+  // pois: [{ group, label, km, items:[place] }]
   setPois(pois) { this.pois = pois; this.drawPois(); }
   drawPois() {
     const host = this.poiHost;
     host.replaceChildren();
     if (!this.W) return;
-    const order = ['water', 'food', 'stay'];
-    // cluster per group by pixel distance, then spread groups that share a spot
-    const marks = [];
-    for (const g of order) {
+    // one thin lane per category, so nothing overlaps on narrow screens
+    ['water', 'food', 'stay'].forEach((g, lane) => {
       const list = this.pois.filter((p) => p.group === g).sort((a, b) => a.km - b.km);
-      let cur = null;
+      const marks = [];
       for (const p of list) {
         const x = this.x(p.km * 1000);
-        if (cur && x - cur.x < 22) { cur.items.push(...p.items); continue; }
-        cur = { g, x, icon: p.icon, label: p.label, items: [...p.items] };
-        marks.push(cur);
+        const last = marks[marks.length - 1];
+        if (last && x - last.x < 12) { last.items.push(...p.items); continue; }
+        marks.push({ x, label: p.label, items: [...p.items] });
       }
-    }
-    const spots = [];
-    for (const mk of marks) {
-      const s = spots.find((s) => Math.abs(s.x - mk.x) < 26);
-      if (s) s.list.push(mk); else spots.push({ x: mk.x, list: [mk] });
-    }
-    const maxX = this.W - 14;
-    for (const s of spots) {
-      const n = s.list.length;
-      const right = Math.min(s.x, maxX - (n - 1) * 27);
-      const start = Math.max(14, n > 1 ? right - ((n - 1) * 27) / 2 : right);
-      s.list.forEach((mk, k) => {
+      for (const mk of marks) {
         const b = document.createElement('button');
-        b.type = 'button'; b.className = 'poi';
-        b.style.left = `${start + k * 27}px`;
+        b.type = 'button'; b.className = `poi g-${g}`;
+        b.style.left = `${mk.x}px`; b.style.top = `${lane * 13}px`;
+        const n = mk.items.length;
+        if (n > 1) b.style.transform = `translateX(-50%) scale(${Math.min(1.35, 1 + (n - 1) * 0.08)})`;
         const names = mk.items.map((p) => p.name).join(', ');
         b.setAttribute('aria-label', `${mk.label}: ${names}`);
         b.title = `${mk.label}: ${names}`;
-        b.innerHTML = mk.icon + (mk.items.length > 1 ? `<span class="n" aria-hidden="true">${mk.items.length}</span>` : '');
-        b.addEventListener('click', () => this.onPick(mk.items, mk.g));
+        b.addEventListener('click', () => this.onPick(mk.items, g));
         host.appendChild(b);
-      });
-    }
+      }
+    });
   }
 
   placeCursor() {
@@ -140,15 +116,15 @@ export class Profile {
   renderReadout() {
     const r = this.r;
     if (this.i == null) {
-      this.read.innerHTML = '<span>Drag along the profile to follow the route</span>';
+      this.read.innerHTML = `<span><b>${(r.length_m / 1000).toFixed(0)} km</b></span><span>${r.gain.toLocaleString('en-GB')} m climb</span><span style="margin-left:auto">Drag along the profile</span>`;
       this.host.setAttribute('aria-valuetext', 'No point selected. Use the arrow keys to move along the route.');
       return;
     }
     const d = r.dist[this.i], e = Math.round(r.ele[this.i]);
-    const k = this.sectionAt(this.i), s = r.sections[k];
+    const s = r.sections[Math.max(0, this.sectionAt(this.i))];
     this.read.innerHTML = `<b>${(d / 1000).toFixed(1)} km</b><b>${e} m</b><span>${s.from} to ${s.to}</span>`;
     this.host.setAttribute('aria-valuenow', (d / 1000).toFixed(1));
-    this.host.setAttribute('aria-valuetext', `${(d / 1000).toFixed(1)} kilometres from Kingshouse, ${e} metres high, ${s.from} to ${s.to}`);
+    this.host.setAttribute('aria-valuetext', `${(d / 1000).toFixed(1)} kilometres from Milngavie, ${e} metres high, between ${s.from} and ${s.to}`);
   }
 
   setIndex(i, { fromMap = false } = {}) {
@@ -159,7 +135,6 @@ export class Profile {
     if (!fromMap) this.onScrub(i);
   }
   pin(i) { this.pinned = true; this.setIndex(i); }
-  setSection(k) { this.section = k; this.draw(); }
 
   bind() {
     const h = this.host;
@@ -177,15 +152,14 @@ export class Profile {
     });
     h.addEventListener('pointerup', () => { if (down && !down.moved) this.onCommit(this.i); down = null; });
     h.addEventListener('pointercancel', () => { down = null; });
-    h.addEventListener('pointerleave', (e) => {
-      if (!down && !this.pinned && e.pointerType === 'mouse') this.setIndex(null);
-    });
+    h.addEventListener('pointerleave', (e) => { if (!down && !this.pinned && e.pointerType === 'mouse') this.setIndex(null); });
     h.addEventListener('keydown', (e) => {
       const n = this.r.dist.length - 1;
       const cur = this.i ?? 0;
-      const step = { ArrowRight: 10, ArrowUp: 10, ArrowLeft: -10, ArrowDown: -10, PageUp: 100, PageDown: -100 }[e.key];
+      const per100m = 100 / this.step;
+      const step = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5, PageUp: 50, PageDown: -50 }[e.key];
       let next = null;
-      if (step != null) next = Math.max(0, Math.min(n, cur + step * (e.shiftKey ? 10 : 1)));
+      if (step != null) next = Math.max(0, Math.min(n, Math.round(cur + step * per100m * (e.shiftKey ? 10 : 1))));
       else if (e.key === 'Home') next = 0;
       else if (e.key === 'End') next = n;
       else if (e.key === 'Enter' || e.key === ' ') { if (this.i != null) this.onCommit(this.i); e.preventDefault(); return; }

@@ -1,62 +1,50 @@
 # West Highland Way 3D map: prototype
 
-An interactive 3D map of the West Highland Way built on Scottish LiDAR terrain, designed so it could later sit inside [westhighlandway.org](https://www.westhighlandway.org/).
-
-This first build covers one section end to end: **Kingshouse to Kinlochleven** (14.4 km, highest point 550 m at the top of the Devil's Staircase).
+An interactive 3D map of the whole West Highland Way, Milngavie to Fort William (154 km), designed so it could later sit inside [westhighlandway.org](https://www.westhighlandway.org/).
 
 ## What it does
 
-- **3D terrain:** black-and-white LiDAR bare-earth DTM, with hillshading and contours drawn from the same data, built with [MapLibre GL JS](https://maplibre.org/). No basemap labels: the only text on the map is the route, its landmarks and walker places.
-- **Route:** a high-contrast line draped over the terrain, split into three sections (Kingshouse to Altnafeadh, the Devil's Staircase, the top to Kinlochleven), each with its distance, climb and descent.
-- **Elevation profile:** water points, food and places to stay sit along its top edge at their distance along the Way. It's linked both ways. Hovering, dragging or using the keyboard on the profile moves a marker along the route, and hovering or clicking the route moves the profile. Heights that come from Terrain 50 rather than LiDAR are hatched.
-- **Walker information:** filters for transport, water, food and shops, and places to stay. Each place has a detail card linking back to its source. Notices, water guidance, getting there, and wild camping guidance come from the official site.
-- **Controls:** zoom, 3D/flat, face north, your location, and reset view. Everything works by keyboard and touch, and on mobile the panel becomes a bottom sheet.
+- **Map:** quiet monochrome terrain that only frames the route. Everything outside a corridor around the Way fades out, and the camera stays on the route, so you can't wander off. On wide screens the map is turned so the Way runs left to right, lining up with the profile. On phones it runs bottom to top.
+- **Places:** official listings shown as coloured dots (blue water, orange food and shops, purple places to stay, grey transport). Zoom in and they become circles with icons. Select one for a small card with links to its source.
+- **Text:** only the towns the Way passes through, with stage towns taking priority where names would collide.
+- **Elevation profile:** linked both ways with the map, with stage towns along the axis and water, food and places to stay in thin lanes above it.
+- **Built with:** [MapLibre GL JS](https://maplibre.org/) and Inter.
 
 ## Data
 
-| What | Source | Licence | Resolution |
-| --- | --- | --- | --- |
-| Terrain (towns, route profile) | LiDAR for Scotland Phase 1 DTM, tiles NN15/16/25/26 (flown 2011–12), [Scottish Remote Sensing Portal](https://remotesensingdata.gov.scot/) | OGL v3. Crown copyright Scottish Government, SEPA and Scottish Water (2012) | 1 m source. Shown in Kinlochleven and Kingshouse (to 1.3 m/px); used for all route heights where it exists |
-| Terrain (hills, moor and context) | OS Terrain 50 (2026 release) | OGL v3. Contains OS data © Crown copyright and database right 2026 | 50 m |
-| Route line | OpenStreetMap relation [19772655](https://www.openstreetmap.org/relation/19772655) | ODbL | — |
-| Places, notices, guidance | westhighlandway.org listings API, notices, route pages (checked 18 Dec 2026) | Official site content, linked back | — |
-| A few extra places (bus stops, taps, a supermarket) | OpenStreetMap, shown with a dashed outline and marked as not on the official listings | ODbL | — |
-| Basemap | OpenFreeMap / OpenMapTiles | © OpenMapTiles, © OpenStreetMap contributors | — |
+| What | Source | Licence |
+| --- | --- | --- |
+| Terrain | OS Terrain 50 (50 m), one consistent source for the whole corridor | OGL v3. Contains OS data © Crown copyright and database right 2026 |
+| Route | OpenStreetMap superroute [16287](https://www.openstreetmap.org/relation/16287) and its eight stage relations | ODbL |
+| Town positions | OpenStreetMap place nodes | ODbL |
+| Places, notices | westhighlandway.org listings API and notices (checked 18 Dec 2026) | Official site content, linked back |
+| Basemap (water, roads, buildings) | OpenFreeMap / OpenMapTiles | © OpenMapTiles, © OpenStreetMap contributors |
 
-Notes:
-- Phase 1 LiDAR only covers the high ground in patches (29–46% above 300 m), which made the mountains look inconsistent. The map therefore shows Terrain 50 for all hills and moor, and LiDAR only in the towns, where coverage is complete; they're feathered together over 300 m. The elevation profile still uses LiDAR for the 86% of the route it covers. Where the two overlap, they agree to a median of 0.4 m.
-- Stage figures against the official page: start 245 m (official 244), highest 550 m (official 551), finish 11 m (official 5), length 14.4 km (official 14.5).
-- Nothing is invented. There are no official Top-up Taps on this section, and the map says so. Taps are shown only where a listing says it has one or OpenStreetMap maps one, and those are labelled as unverified. Opening hours, prices and timetables aren't copied: each place links to its own source.
+The route measures 153.6 km against the official 154 km. The climb comes out at about 3,016 m, and the highest point, 549 m, is at the Devil's Staircase. Nothing is invented: opening hours, prices and timetables aren't copied, and each place links to its own listing.
+
+Scottish LiDAR (1 m) was tried for the Kingshouse–Kinlochleven section. It only covers the hills in patches and is missing for five of the thirteen towns, so the map uses Terrain 50 throughout to stay visually consistent.
 
 ## Run it
 
 ```bash
 npm install
-npm run dev      # local dev server
+npm run dev
 npm run build    # static site in dist/
 ```
 
-The terrain tiles (`public/terrain`, about 51 MB of lossless WebP terrain-RGB) and data (`public/data`) are pre-built and committed, so the site is fully static.
+Terrain tiles (`public/terrain`, about 26 MB of lossless WebP terrain-RGB) and data (`public/data`) are pre-built and committed. Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml`, once Pages is set to use GitHub Actions in the repo settings.
 
 ## Rebuild the data
 
-The `pipeline/` scripts regenerate everything from the raw downloads. Set `WHW_DATA` to a working folder holding the LiDAR GeoTIFFs (`lidar/NN15.tif` …), the Terrain 50 ASCII grids (`t50/z/*.asc`), the OSM route (`k2k_route_raw.geojson`) and the raw API responses (`raw/`).
+Set `WHW_DATA` to a working folder holding the OS Terrain 50 ASCII grid download (`t50/terr50_gagg_gb.zip`) and the raw westhighlandway.org API responses (`raw/places1.json`, `raw/posts.json`). Copy `pipeline/towns.json` there too.
 
 ```bash
 cd pipeline
-python3 build_dem.py      # blend LiDAR + Terrain 50
-python3 build_tiles.py    # terrain-RGB tiles z8–14 -> ../public/terrain
-python3 build_corridor.py # full-detail z15 tiles for the towns
-python3 build_route.py    # profile + sections -> ../public/data/route.json
-python3 build_places.py   # places, notices, guidance -> ../public/data/places.json
+python3 fetch_route.py        # route from OpenStreetMap -> $WHW_DATA/whw_route_raw.geojson
+python3 build_full.py         # terrain tiles, route profile, stages, corridor mask
+python3 build_places_full.py  # official places and notices
 ```
 
-Requires Python with `numpy`, `opencv-python`, `rasterio`, `pyproj` and `beautifulsoup4`.
-
-## Next steps
-
-- Extend the terrain and route to the remaining sections, checking LiDAR coverage for each one (other phases and the National LiDAR Programme may cover areas Phase 1 misses).
-- Replace the snapshot of listings and notices with a live feed from the site's API once it's integrated.
-- Bring in public transport stops and timetables from Traveline or NaPTAN.
+Requires Python with `numpy`, `opencv-python`, `pyproj`, `shapely`, `networkx` and `beautifulsoup4`.
 
 Not for navigation.

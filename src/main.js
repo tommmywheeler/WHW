@@ -2,7 +2,7 @@ import './style.css';
 import * as maplibregl from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import mlcontour from 'maplibre-contour';
-import { buildStyle, C, TERRAIN_BOUNDS } from './mapstyle.js';
+import { buildStyle, C } from './mapstyle.js';
 import { ICON } from './icons.js';
 import { Profile } from './profile.js';
 
@@ -11,10 +11,10 @@ maplibregl.setWorkerUrl(workerUrl);
 const BASE = new URL(import.meta.env.BASE_URL, location.href).href;
 const $ = (s) => document.querySelector(s);
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const km = (m) => (m / 1000).toFixed(1);
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dur = (d) => (reduceMotion ? 0 : d);
 const isMobile = () => matchMedia('(max-width: 760px)').matches;
+const fmtDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 
 const GROUPS = {
   water: { label: 'Water', one: 'Water point' },
@@ -22,133 +22,172 @@ const GROUPS = {
   stay: { label: 'Places to stay', one: 'Place to stay' },
   transport: { label: 'Transport', one: 'Transport' },
 };
-const primaryGroup = (p) => (p.groups.includes('transport') ? 'transport'
-  : p.groups.length === 1 ? p.groups[0]
-  : p.groups.includes('stay') ? 'stay' : p.groups[0]);
+// a place shows as its most useful category: official taps first, since refills are what walkers hunt for
+const primaryGroup = (p) => (p.official_tap ? 'water' : p.groups.includes('transport') ? 'transport'
+  : p.groups.includes('stay') ? 'stay' : p.groups.includes('food') ? 'food' : 'water');
 
-const [route, data, lidarMask] = await Promise.all([
-  fetch(`${BASE}data/route.json`).then((r) => r.json()),
-  fetch(`${BASE}data/places.json`).then((r) => r.json()),
-  fetch(`${BASE}data/lidar_mask.geojson`).then((r) => r.json()),
-]);
+const [route, data, towns, meta] = await Promise.all(
+  ['data/route.json', 'data/places.json', 'data/towns.json', 'terrain/meta.json'].map((u) => fetch(`${BASE}${u}`).then((r) => r.json())),
+);
 const places = data.places;
 const N = route.line.length;
-const fmtDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 
 /* ---------------- Map ---------------- */
 const demSource = new mlcontour.DemSource({
-  url: `${BASE}terrain/{z}/{x}/{y}.webp`, encoding: 'mapbox', maxzoom: 15, minzoom: 8, sparse: true, worker: true,
+  url: `${BASE}terrain/{z}/{x}/{y}.webp`, encoding: 'mapbox', maxzoom: 12, minzoom: 8, sparse: true, worker: true,
 });
 demSource.setupMaplibre(maplibregl);
 
-let HOME = { center: [-4.905, 56.6795], zoom: 12.35, pitch: 60, bearing: -28 };
+const [vb0, vb1, vb2, vb3] = meta.view_bounds;
 const map = new maplibregl.Map({
   container: 'map',
-  style: buildStyle({ base: BASE }),
-  ...HOME,
-  maxPitch: 78,
-  minZoom: 10,
-  maxBounds: [[-5.22, 56.56], [-4.6, 56.83]],
+  style: buildStyle({ base: BASE, bounds: meta.tile_bounds }),
+  bounds: [[vb0, vb1], [vb2, vb3]],
+  maxZoom: 16,
+  maxPitch: 70,
   attributionControl: false,
   canvasContextAttributes: { antialias: true },
 });
 map.addControl(new maplibregl.AttributionControl({
   compact: true,
   customAttribution: [
-    'Terrain: LiDAR for Scotland Phase 1, Crown copyright Scottish Government, SEPA and Scottish Water (2012), OGL v3',
     'Contains OS data © Crown copyright and database right 2026 (OS Terrain 50)',
     '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>',
-    'Route and some places © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
-    'Listings: <a href="https://www.westhighlandway.org/" target="_blank" rel="noopener">westhighlandway.org</a>',
+    'Route © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
+    'Places: <a href="https://www.westhighlandway.org/" target="_blank" rel="noopener">westhighlandway.org</a>',
   ],
 }), 'bottom-right');
-// Tiles outside the terrain area are expected to be missing; log other errors quietly.
 map.on('error', (e) => console.warn('map:', e.sourceId || '', e.error?.message || e.error));
 const attrib = document.querySelector('.maplibregl-ctrl-attrib');
 const closeAttrib = () => { attrib?.classList.remove('maplibregl-compact-show'); attrib?.removeAttribute('open'); };
-closeAttrib();
-map.once('idle', closeAttrib);
+closeAttrib(); map.once('idle', closeAttrib);
 
-const sectionFeatures = route.sections.map((s, k) => ({
-  type: 'Feature', id: k, properties: { k },
-  geometry: { type: 'LineString', coordinates: route.line.slice(s.i0, s.i1 + 1) },
-}));
 const routeBounds = route.line.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(route.line[0], route.line[0]));
-
-function fitPadding() {
-  if (isMobile()) return { top: 60, bottom: 330, left: 30, right: 70 };
-  const pw = $('#panel').offsetWidth;
-  return { top: 60, bottom: 220, left: pw + 60, right: 90 };
+const padding = () => (isMobile()
+  ? { top: 70, bottom: 170, left: 24, right: 64 }
+  : { top: 60, bottom: 190, left: 60, right: 90 });
+let HOME = null;
+// On wide screens turn the map so the Way runs left to right (Milngavie to Fort William),
+// lining up with the profile underneath. On phones it runs bottom to top.
+function homeView() {
+  const a = route.line[0], b = route.line[N - 1];
+  const travel = (Math.atan2((b[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180), b[1] - a[1]) * 180) / Math.PI;
+  const bearing = isMobile() ? Math.round(travel) : Math.round(travel - 90);
+  // fit the route's own outline in the rotated frame (a lat/lon box over-fits once rotated)
+  // screen x/y of a mercator point under this bearing: rotate by -bearing (mercator y points down)
+  const th = (-bearing * Math.PI) / 180, cs = Math.cos(th), sn = Math.sin(th);
+  const pts = route.line.filter((_, i) => i % 10 === 0).map((c) => maplibregl.MercatorCoordinate.fromLngLat(c));
+  const rot = pts.map((p) => [p.x * cs - p.y * sn, p.x * sn + p.y * cs]);
+  const xs = rot.map((r) => r[0]), ys = rot.map((r) => r[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const pad = padding(), W = map.getContainer().clientWidth, H = map.getContainer().clientHeight;
+  const zoom = Math.log2(Math.min((W - pad.left - pad.right) / ((x1 - x0) * 512), (H - pad.top - pad.bottom) / ((y1 - y0) * 512)));
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const c = new maplibregl.MercatorCoordinate(cx * cs + cy * sn, -cx * sn + cy * cs).toLngLat();
+  // shift the centre so the route sits in the space above the profile
+  const shift = (pad.bottom - pad.top) / 2 / (512 * 2 ** zoom);
+  const c2 = new maplibregl.MercatorCoordinate(cx * cs + (cy + shift) * sn, -cx * sn + (cy + shift) * cs).toLngLat();
+  return { center: c2 || c, zoom: zoom - 0.1, bearing, pitch: 40 };
 }
 
 map.on('load', () => {
-  map.setTerrain({ source: 'terrain', exaggeration: 1 });
-  const cam = map.cameraForBounds(routeBounds, { padding: fitPadding(), bearing: -28, pitch: 60 });
-  HOME = { center: cam.center, zoom: cam.zoom, bearing: -28, pitch: 60 };
+  map.setTerrain({ source: 'terrain', exaggeration: 1.3 });
+  HOME = homeView();
   map.jumpTo(HOME);
+  map.setMinZoom(HOME.zoom - 0.6);
 
   map.addSource('contours', {
     type: 'vector',
     tiles: [demSource.contourProtocolUrl({
-      thresholds: { 11: [100, 500], 12: [50, 250], 13: [20, 100], 14: [10, 50], 15: [10, 50] },
+      thresholds: { 9: [200, 1000], 10: [100, 500], 11: [50, 250], 12: [50, 250], 13: [25, 100], 14: [10, 50], 15: [10, 50] },
       contourLayer: 'contours', elevationKey: 'ele', levelKey: 'level', extent: 4096, buffer: 1,
     })],
     maxzoom: 15,
   });
   map.addLayer({
-    id: 'contour-lines', type: 'line', source: 'contours', 'source-layer': 'contours',
-    paint: { 'line-color': '#000', 'line-opacity': ['match', ['get', 'level'], 1, 0.3, 0.14], 'line-width': ['match', ['get', 'level'], 1, 0.9, 0.5] },
-  }, 'building');
+    id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+    paint: { 'line-color': '#000', 'line-opacity': ['match', ['get', 'level'], 1, 0.12, 0.06], 'line-width': 0.7 },
+  }, 'roads');
 
-  map.addSource('lidar', { type: 'geojson', data: lidarMask });
-  map.addLayer({ id: 'lidar-fill', type: 'fill', source: 'lidar', layout: { visibility: 'none' }, paint: { 'fill-color': '#1D5FD1', 'fill-opacity': 0.12 } });
-  map.addLayer({ id: 'lidar-line', type: 'line', source: 'lidar', layout: { visibility: 'none' }, paint: { 'line-color': '#1D5FD1', 'line-width': 1.5, 'line-dasharray': [2, 1.5] } });
-
-  map.addSource('route', { type: 'geojson', data: { type: 'FeatureCollection', features: sectionFeatures } });
+  map.addSource('route', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: route.line } } });
   map.addLayer({
-    id: 'route-case', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' },
-    paint: {
-      'line-color': C.ink,
-      'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.35, 1],
-      'line-width': ['interpolate', ['linear'], ['zoom'], 10, 5.5, 12, 7, 14, 10, 16, 14],
-    },
+    id: 'route', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': C.ink, 'line-width': ['interpolate', ['linear'], ['zoom'], 9, 2, 12, 3, 15, 5.5] },
   });
-  map.addLayer({
-    id: 'route-line', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' },
-    paint: {
-      'line-color': C.route,
-      'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.4, 1],
-      'line-width': ['interpolate', ['linear'], ['zoom'], 10, 3, 12, 4.2, 14, 6, 16, 9],
-    },
-  });
-  map.addLayer({ id: 'route-hit', type: 'line', source: 'route', paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 26 } });
+  map.addLayer({ id: 'route-hit', type: 'line', source: 'route', paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 24 } });
 
-  map.addSource('landmarks', {
-    type: 'geojson',
-    data: { type: 'FeatureCollection', features: route.landmarks.map((l) => ({ type: 'Feature', properties: { name: l.name }, geometry: { type: 'Point', coordinates: route.line[l.i] } })) },
-  });
-  map.addLayer({ id: 'landmark-dot', type: 'circle', source: 'landmarks', paint: { 'circle-radius': 4.5, 'circle-color': '#fff', 'circle-stroke-color': C.ink, 'circle-stroke-width': 2 } });
-  map.addLayer({
-    id: 'landmark-label', type: 'symbol', source: 'landmarks',
-    layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Bold'], 'text-size': 12.5, 'text-anchor': 'left', 'text-offset': [0.8, 0], 'text-max-width': 10 },
-    paint: { 'text-color': C.ink, 'text-halo-color': '#fff', 'text-halo-width': 2 },
-  });
-
-  for (const [i, label] of [[0, 'Kingshouse'], [N - 1, 'Kinlochleven']]) {
-    const el = document.createElement('div');
-    el.className = 'end-mk'; el.textContent = label;
-    endLabels.push(el);
-    new maplibregl.Marker({ element: el, anchor: 'bottom', offset: [0, -10] }).setLngLat(route.line[i]).addTo(map);
-  }
   bindRouteHover();
-  renderMarkers();
+  addTowns();
+  addPlaces();
+  syncZoomClass();
 });
-const endLabels = [];
+
+/* Keep the camera on the Way: if the view drifts too far from the route, bring it back. */
+const sample = route.line.filter((_, i) => i % 8 === 0);
+function nearestOnRoute(ll) {
+  const cos = Math.cos((ll.lat * Math.PI) / 180);
+  let best = sample[0], bd = Infinity;
+  for (const p of sample) {
+    const dx = (p[0] - ll.lng) * cos, dy = p[1] - ll.lat, d = dx * dx + dy * dy;
+    if (d < bd) { bd = d; best = p; }
+  }
+  return { p: best, km: Math.sqrt(bd) * 111 };
+}
+map.on('moveend', (e) => {
+  if (e.leash) return;
+  const n = nearestOnRoute(map.getCenter());
+  const limit = Math.max(4, 30 / 2 ** (map.getZoom() - 10)); // looser when zoomed out
+  if (n.km > limit) map.easeTo({ center: n.p, duration: dur(500) }, { leash: true });
+});
+
+/* ---------------- Towns, places ---------------- */
+// Stage towns win over the rest when names would overlap.
+const STAGE = new Set(route.sections.flatMap((s) => [s.from, s.to]));
+const townEls = [];
+function addTowns() {
+  towns.forEach((t, k) => {
+    const el = document.createElement('div');
+    const end = k === 0 || k === towns.length - 1;
+    el.className = `town${end ? ' end' : ''}`;
+    el.textContent = t.name;
+    townEls.push({ el, rank: end ? 0 : STAGE.has(t.name) ? 1 : 2 });
+    new maplibregl.Marker({ element: el, anchor: 'left', offset: [8, 0] }).setLngLat([t.lon, t.lat]).addTo(map);
+  });
+  townEls.sort((a, b) => a.rank - b.rank);
+  declutter();
+}
+function declutter() {
+  const shown = [];
+  for (const t of townEls) {
+    t.el.style.visibility = '';
+    const r = t.el.getBoundingClientRect();
+    const hit = shown.some((s) => r.left < s.right + 6 && r.right > s.left - 6 && r.top < s.bottom + 2 && r.bottom > s.top - 2);
+    if (hit) t.el.style.visibility = 'hidden'; else shown.push(r);
+  }
+}
+map.on('moveend', declutter);
+
+const markers = new Map();
+let selected = null;
+function addPlaces() {
+  for (const p of places) {
+    const g = primaryGroup(p);
+    const el = document.createElement('button');
+    el.type = 'button';
+    el.className = `mk g-${g}`;
+    el.innerHTML = ICON[g];
+    el.setAttribute('aria-label', `${p.name}, ${GROUPS[g].one.toLowerCase()}`);
+    el.setAttribute('aria-pressed', 'false');
+    el.addEventListener('click', (ev) => { ev.stopPropagation(); openPlace(p.id, false); });
+    markers.set(p.id, new maplibregl.Marker({ element: el, opacityWhenCovered: '0.25' }).setLngLat([p.lon, p.lat]).addTo(map));
+  }
+}
+const syncZoomClass = () => map.getContainer().classList.toggle('near', map.getZoom() >= 12.5);
+map.on('zoom', syncZoomClass);
 
 /* ---------------- Profile <-> map ---------------- */
-const posEl = document.createElement('div');
-posEl.className = 'pos-mk';
-const posMarker = new maplibregl.Marker({ element: posEl }).setLngLat(route.line[0]);
+const posEl = document.createElement('div'); posEl.className = 'pos-mk';
+const posMarker = new maplibregl.Marker({ element: posEl });
 let posShown = false;
 function showPosition(i) {
   if (i == null) { posMarker.remove(); posShown = false; return; }
@@ -157,16 +196,17 @@ function showPosition(i) {
 }
 const profile = new Profile($('#profile-plot'), $('#profile-read'), $('#profile-pois'), route, {
   onScrub: showPosition,
-  onCommit: (i) => map.easeTo({ center: route.line[i], zoom: Math.max(map.getZoom(), 14), duration: dur(900) }),
-  onPick: (items, g) => (items.length === 1 ? openPlace(items[0].id, { fly: true }) : openList(items, g)),
+  onCommit: (i) => map.easeTo({ center: route.line[i], zoom: Math.max(map.getZoom(), 13), duration: dur(900) }),
+  onPick: (items, g) => (items.length === 1 ? openPlace(items[0].id, true) : openList(items, g)),
 });
+profile.setPois(places.filter((p) => p.off_route_m <= 1000).flatMap((p) =>
+  ['water', 'food', 'stay'].filter((g) => p.groups.includes(g)).map((g) => ({ group: g, label: GROUPS[g].label, km: p.route_km, items: [p] }))));
 
 function nearestIndex(ll) {
   const cos = Math.cos((ll.lat * Math.PI) / 180);
   let best = 0, bd = Infinity;
   for (let i = 0; i < N; i++) {
-    const dx = (route.line[i][0] - ll.lng) * cos, dy = route.line[i][1] - ll.lat;
-    const d = dx * dx + dy * dy;
+    const dx = (route.line[i][0] - ll.lng) * cos, dy = route.line[i][1] - ll.lat, d = dx * dx + dy * dy;
     if (d < bd) { bd = d; best = i; }
   }
   return best;
@@ -174,8 +214,7 @@ function nearestIndex(ll) {
 function bindRouteHover() {
   map.on('mousemove', 'route-hit', (e) => {
     map.getCanvas().style.cursor = 'pointer';
-    const i = nearestIndex(e.lngLat);
-    profile.setIndex(i, { fromMap: true }); showPosition(i);
+    const i = nearestIndex(e.lngLat); profile.setIndex(i, { fromMap: true }); showPosition(i);
   });
   map.on('mouseleave', 'route-hit', () => {
     map.getCanvas().style.cursor = '';
@@ -184,186 +223,67 @@ function bindRouteHover() {
   map.on('click', 'route-hit', (e) => { const i = nearestIndex(e.lngLat); profile.pin(i); showPosition(i); });
 }
 
-/* ---------------- Panel ---------------- */
-$('#stats').innerHTML = [['Distance', `${km(route.length_m)} km`], ['Climb', `${route.gain} m`], ['Descent', `${route.loss} m`]]
-  .map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join('');
-$('#notice').innerHTML = `<span>No closures or diversions. <a href="${data.notices.section.url}" target="_blank" rel="noopener">Notices</a></span>`;
-
-let selectedSection = null;
-$('#sections').innerHTML = route.sections.map((s, k) => `
-  <li><button aria-pressed="false" data-k="${k}" aria-label="Section ${k + 1}: ${esc(s.from)} to ${esc(s.to)}, ${s.km.toFixed(1)} kilometres, climb ${s.gain} metres, descent ${s.loss} metres">
-    <span class="sec-n" aria-hidden="true">${k + 1}</span>
-    <span class="sec-name">${esc(s.to === 'Kinlochleven' ? 'Down to Kinlochleven' : s.to === "Devil's Staircase top" ? "Devil's Staircase" : `${s.from} to ${s.to}`)}</span>
-    <span class="sec-km">${s.km.toFixed(1)} km<br>${s.gain > s.loss ? `+${s.gain}` : `−${s.loss}`} m</span>
-  </button></li>`).join('');
-$('#sections').addEventListener('click', (e) => {
-  const b = e.target.closest('button[data-k]');
-  if (b) selectSection(Number(b.dataset.k) === selectedSection ? null : Number(b.dataset.k));
-});
-function selectSection(k) {
-  selectedSection = k;
-  route.sections.forEach((_, j) => map.setFeatureState({ source: 'route', id: j }, { dim: k != null && j !== k }));
-  document.querySelectorAll('#sections button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.k) === k)));
-  profile.setSection(k);
-  if (k == null) return;
-  const coords = sectionFeatures[k].geometry.coordinates;
-  const b = coords.reduce((bb, c) => bb.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
-  map.fitBounds(b, { padding: fitPadding(), pitch: 55, bearing: map.getBearing(), duration: dur(1100), maxZoom: 15 });
-}
-
-/* ---------------- Filters, markers, profile icons ---------------- */
-const active = new Set(['water', 'food', 'stay', 'transport']);
-const visible = (p) => p.groups.some((g) => active.has(g));
-const markers = new Map();
-let selectedPlace = null;
-
-$('#chips').innerHTML = Object.entries(GROUPS).map(([g, m]) => `
-  <button class="chip" aria-pressed="true" data-g="${g}">${ICON[g]}${m.label}</button>`).join('');
-$('#chips').addEventListener('click', (e) => {
-  const b = e.target.closest('.chip');
-  if (!b) return;
-  const g = b.dataset.g;
-  active.has(g) ? active.delete(g) : active.add(g);
-  b.setAttribute('aria-pressed', String(active.has(g)));
-  updateMarkerVisibility();
-  updatePois();
-});
-
-function updatePois() {
-  const pois = [];
-  for (const p of places) {
-    if (p.off_route_m > 800) continue;
-    for (const g of ['water', 'food', 'stay']) {
-      if (p.groups.includes(g) && active.has(g)) pois.push({ group: g, icon: ICON[g], label: GROUPS[g].label, km: p.route_km, items: [p] });
-    }
-  }
-  profile.setPois(pois);
-}
-
-function renderMarkers() {
-  for (const p of places) {
-    const g = primaryGroup(p);
-    const el = document.createElement('button');
-    el.type = 'button';
-    el.className = `mk${p.source === 'osm' ? ' osm' : ''}`;
-    el.innerHTML = ICON[g];
-    el.setAttribute('aria-label', `${p.name}, ${GROUPS[g].one.toLowerCase()}${p.source === 'osm' ? ', not on the official listings' : ''}`);
-    el.setAttribute('aria-pressed', 'false');
-    el.addEventListener('click', (ev) => { ev.stopPropagation(); openPlace(p.id, { fly: false }); });
-    markers.set(p.id, new maplibregl.Marker({ element: el, opacityWhenCovered: '0.35' }).setLngLat([p.lon, p.lat]).addTo(map));
-  }
-  updateMarkerVisibility();
-}
-
-// Below this zoom, places that sit together are grouped into one badge
-const CLUSTER_Z = 13.2;
-const clusters = [];
-for (const p of places) {
-  const near = clusters.find((c) => Math.hypot((c.lon - p.lon) * 0.55, c.lat - p.lat) * 111 < 2.5);
-  if (near) near.items.push(p); else clusters.push({ lon: p.lon, lat: p.lat, items: [p] });
-}
-for (const c of clusters) {
-  if (c.items.length < 2) continue;
-  c.lon = c.items.reduce((a, p) => a + p.lon, 0) / c.items.length;
-  c.lat = c.items.reduce((a, p) => a + p.lat, 0) / c.items.length;
-  const el = document.createElement('button');
-  el.type = 'button'; el.className = 'cluster';
-  el.addEventListener('click', () => map.easeTo({ center: [c.lon, c.lat], zoom: 15.2, duration: dur(900) }));
-  c.el = el;
-  new maplibregl.Marker({ element: el, anchor: 'top', offset: [0, 8] }).setLngLat([c.lon, c.lat]).addTo(map);
-}
-function updateMarkerVisibility() {
-  const grouped = map.getZoom() < CLUSTER_Z;
-  for (const e of endLabels) e.hidden = !grouped;
-  for (const c of clusters) {
-    const vis = c.items.filter(visible);
-    const groupedHere = grouped && c.items.length > 1;
-    for (const p of c.items) {
-      const el = markers.get(p.id)?.getElement();
-      if (el) el.hidden = !visible(p) || (groupedHere && p.id !== selectedPlace);
-    }
-    if (c.el) {
-      c.el.hidden = !groupedHere || !vis.length;
-      c.el.textContent = `${vis.length} places`;
-      c.el.setAttribute('aria-label', `${vis.length} places here. Zoom in to see them.`);
-    }
-  }
-}
-map.on('zoomend', updateMarkerVisibility);
-
-/* ---------------- Place card and short lists ---------------- */
-const typeLine = (p) => (p.source === 'osm' ? GROUPS[primaryGroup(p)].one : p.categories.filter((c) => c !== 'Passport Points').join(', '));
-const whereText = (p) => {
-  const at = p.route_km >= route.length_m / 1000 - 0.3 ? 'Kinlochleven' : p.route_km < 0.3 ? 'Kingshouse' : `${p.route_km} km along the Way`;
-  const off = p.off_route_m <= 30 ? 'on the Way' : p.off_route_m >= 1000 ? `${(p.off_route_m / 1000).toFixed(1)} km off the Way` : `${p.off_route_m} m off the Way`;
-  return `${at}, ${off}`;
-};
-
-function showView(html) {
-  const card = $('#view-place');
-  card.innerHTML = `<button class="back" id="back">${ICON.back}Back</button>${html}`;
-  $('#view-overview').hidden = true;
+/* ---------------- Place card ---------------- */
+const card = $('#card');
+function showCard(html) {
+  card.innerHTML = `<button class="close" id="card-close" aria-label="Close">${ICON.close}</button>${html}`;
   card.hidden = false;
-  $('#panel-body').scrollTop = 0;
-  setSheet('open');
-  $('#back').addEventListener('click', closePlace);
+  $('#card-close').addEventListener('click', closeCard);
   card.querySelector('h2')?.focus({ preventScroll: true });
 }
-
-function openList(items, g) {
-  showView(`<h2 tabindex="-1">${GROUPS[g].label}</h2>
-    <ul class="pc-links">${items.map((p) => `<li><a href="#" data-id="${p.id}">${esc(p.name)}</a></li>`).join('')}</ul>`);
-  $('#view-place').querySelectorAll('a[data-id]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); openPlace(a.dataset.id, { fly: true }); }));
-  const b = items.reduce((bb, p) => bb.extend([p.lon, p.lat]), new maplibregl.LngLatBounds([items[0].lon, items[0].lat], [items[0].lon, items[0].lat]));
-  map.fitBounds(b, { padding: fitPadding(), maxZoom: 15.5, duration: dur(900) });
+function closeCard() {
+  const prev = selected;
+  if (prev) markers.get(prev)?.getElement().setAttribute('aria-pressed', 'false');
+  selected = null;
+  card.hidden = true;
+  if (prev) markers.get(prev)?.getElement().focus({ preventScroll: true });
 }
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden && !$('#about').open) closeCard(); });
 
-function openPlace(id, { fly }) {
+function placeWhere(p) {
+  const off = p.off_route_m <= 30 ? 'on the Way' : p.off_route_m >= 1000 ? `${(p.off_route_m / 1000).toFixed(1)} km off the Way` : `${p.off_route_m} m off the Way`;
+  return `${p.route_km} km from Milngavie, ${off}`;
+}
+function openPlace(id, fly) {
   const p = places.find((x) => x.id === id);
   if (!p) return;
-  if (selectedPlace) markers.get(selectedPlace)?.getElement().setAttribute('aria-pressed', 'false');
-  selectedPlace = id;
+  if (selected) markers.get(selected)?.getElement().setAttribute('aria-pressed', 'false');
+  selected = id;
   markers.get(id)?.getElement().setAttribute('aria-pressed', 'true');
   const links = [];
   if (p.website) links.push(`<li><a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a></li>`);
   if (p.phone) links.push(`<li><a href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a></li>`);
-  if (p.groups.includes('transport')) links.push('<li><a href="https://www.travelinescotland.com/" target="_blank" rel="noopener">Times on Traveline Scotland</a></li>');
-  if (p.source === 'official') links.push(`<li><a href="${p.source_url}" target="_blank" rel="noopener">Official listing</a></li>`);
-  const tap = p.features?.['Top-up tap (listed)'] ? '<p class="pc-where">Lists a top-up tap for walkers.</p>' : '';
-  showView(`
-    <h2 tabindex="-1">${esc(p.name)}</h2>
-    <p class="pc-type">${esc(typeLine(p))}</p>
-    <p class="pc-where">${whereText(p)}</p>
-    ${tap}
-    <ul class="pc-links">${links.join('')}</ul>
-    ${p.source === 'osm' ? `<p class="pc-osm">Not on the official listings. Mapped in <a href="${p.source_url}" target="_blank" rel="noopener">OpenStreetMap</a>, so check before relying on it.</p>` : ''}`);
-  const i = Math.min(N - 1, Math.round((p.route_km * 1000) / 10));
+  if (p.groups.includes('transport')) links.push(`<li><a href="${data.links.traveline}" target="_blank" rel="noopener">Times</a></li>`);
+  links.push(`<li><a href="${p.source_url}" target="_blank" rel="noopener">Official listing</a></li>`);
+  const tap = p.official_tap ? 'Scottish Water top-up tap.' : p.tap ? 'Lists a top-up tap for walkers.' : '';
+  showCard(`<h2 tabindex="-1">${esc(p.name)}</h2>
+    <p class="type">${esc(p.type)}</p>
+    <p class="where">${placeWhere(p)}</p>
+    ${tap ? `<p class="note">${tap}</p>` : ''}
+    <ul>${links.join('')}</ul>`);
+  const i = Math.min(N - 1, Math.round((p.route_km * 1000) / (route.dist[1] - route.dist[0])));
   profile.pin(i); showPosition(i);
-  if (fly) map.easeTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), 15), duration: dur(900), padding: fitPadding() });
-  updateMarkerVisibility();
+  if (fly) map.easeTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), 14), duration: dur(900) });
 }
-function closePlace() {
-  const prev = selectedPlace;
-  if (prev) markers.get(prev)?.getElement().setAttribute('aria-pressed', 'false');
-  selectedPlace = null;
-  $('#view-place').hidden = true;
-  $('#view-overview').hidden = false;
-  (prev && markers.get(prev)?.getElement()) ? markers.get(prev).getElement().focus() : $('#chips .chip')?.focus();
-  updateMarkerVisibility();
+function openList(items, g) {
+  showCard(`<h2 tabindex="-1">${GROUPS[g].label}</h2>
+    <p class="where">Around ${items[0].route_km} km from Milngavie</p>
+    <ul class="list">${items.map((p) => `<li><a href="#" data-id="${p.id}">${esc(p.name)}</a></li>`).join('')}</ul>`);
+  card.querySelectorAll('a[data-id]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); openPlace(a.dataset.id, true); }));
+  const b = items.reduce((bb, p) => bb.extend([p.lon, p.lat]), new maplibregl.LngLatBounds([items[0].lon, items[0].lat], [items[0].lon, items[0].lat]));
+  map.fitBounds(b, { padding: padding(), maxZoom: 15, duration: dur(900) });
 }
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('#view-place').hidden && !$('#about').open) closePlace(); });
 
 /* ---------------- Controls ---------------- */
 const ctl = (id, label, icon, extra = '') => `<button class="ctl" id="${id}" aria-label="${label}" title="${label}" ${extra}>${icon}</button>`;
-$('#controls').innerHTML = `
-  <div class="ctl-group">${ctl('c-in', 'Zoom in', ICON.plus)}${ctl('c-out', 'Zoom out', ICON.minus)}</div>
-  <div class="ctl-group">${ctl('c-3d', '3D view', '<span class="ctl-text">3D</span>', 'aria-pressed="true"')}${ctl('c-north', 'Face north', `<span class="compass">${ICON.compass}</span>`)}</div>
-  <div class="ctl-group">${ctl('c-me', 'Show my location', ICON.locate)}${ctl('c-reset', 'Reset view', ICON.reset)}</div>`;
+$('#controls').innerHTML = `${ctl('c-in', 'Zoom in', ICON.plus)}${ctl('c-out', 'Zoom out', ICON.minus)}<span class="ctl-gap"></span>
+  ${ctl('c-3d', '3D view', '<span class="ctl-text">3D</span>', 'aria-pressed="true"')}${ctl('c-north', 'Face north', `<span class="compass">${ICON.compass}</span>`)}<span class="ctl-gap"></span>
+  ${ctl('c-me', 'Show my location', ICON.locate)}${ctl('c-reset', 'Show the whole route', ICON.reset)}`;
 $('#c-in').onclick = () => map.zoomIn({ duration: dur(300) });
 $('#c-out').onclick = () => map.zoomOut({ duration: dur(300) });
-$('#c-3d').onclick = () => map.easeTo({ pitch: map.getPitch() > 5 ? 0 : 60, duration: dur(600) });
+$('#c-3d').onclick = () => map.easeTo({ pitch: map.getPitch() > 5 ? 0 : 50, duration: dur(600) });
 $('#c-north').onclick = () => map.easeTo({ bearing: 0, duration: dur(600) });
-$('#c-reset').onclick = () => { selectSection(null); map.easeTo({ ...HOME, duration: dur(1000) }); };
+$('#c-reset').onclick = () => { closeCard(); if (HOME) map.easeTo({ ...HOME, duration: dur(1000) }); };
 const syncControls = () => {
   $('#c-north .compass').style.transform = `rotate(${-map.getBearing()}deg)`;
   $('#c-3d').setAttribute('aria-pressed', String(map.getPitch() > 5));
@@ -374,12 +294,11 @@ let meMarker = null;
 $('#c-me').onclick = () => {
   if (!navigator.geolocation) return toast('Your browser can’t share your location.');
   navigator.geolocation.getCurrentPosition((pos) => {
-    const ll = [pos.coords.longitude, pos.coords.latitude];
+    const ll = { lng: pos.coords.longitude, lat: pos.coords.latitude };
+    if (nearestOnRoute(ll).km > 5) return toast('You’re not near the West Highland Way right now.');
     if (!meMarker) { const el = document.createElement('div'); el.className = 'me-mk'; meMarker = new maplibregl.Marker({ element: el }); }
     meMarker.setLngLat(ll).addTo(map);
-    const [w, s, e, n] = TERRAIN_BOUNDS;
-    if (ll[0] > w && ll[0] < e && ll[1] > s && ll[1] < n) map.easeTo({ center: ll, zoom: 15, duration: dur(900) });
-    else toast('You’re outside this section of the map.');
+    map.easeTo({ center: ll, zoom: 14, duration: dur(900) });
   }, () => toast('Allow location access in your browser to see where you are.'), { enableHighAccuracy: true, timeout: 10000 });
 };
 let toastT;
@@ -388,58 +307,33 @@ function toast(msg) {
   clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 4000);
 }
 
-/* ---------------- Mobile sheet ---------------- */
-function setSheet(state) {
-  if (!isMobile()) return;
-  $('#panel').dataset.state = state;
-  $('#sheet-handle').setAttribute('aria-expanded', String(state === 'open'));
-  $('#sheet-handle .visually-hidden').textContent = state === 'open' ? 'Hide route details' : 'Show route details';
-}
-$('#sheet-handle').onclick = () => setSheet($('#panel').dataset.state === 'open' ? 'peek' : 'open');
+/* ---------------- Info ---------------- */
 {
-  let y0 = null;
-  const panel = $('#panel');
-  panel.addEventListener('touchstart', (e) => { if (!e.target.closest('.panel-body')) y0 = e.touches[0].clientY; }, { passive: true });
-  panel.addEventListener('touchend', (e) => {
-    if (y0 == null) return;
-    const dy = e.changedTouches[0].clientY - y0; y0 = null;
-    if (dy < -30) setSheet('open'); else if (dy > 30) setSheet('peek');
-  });
-}
-
-/* ---------------- Walker info and sources ---------------- */
-{
-  const gd = data.guidance, n = data.notices;
+  const L = data.links;
+  const totalOfficial = route.sections.reduce((a, s) => a + Number(s.official_km || 0), 0);
   $('#about-body').innerHTML = `
-    <h3>Notices</h3>
-    <p>${esc(n.section.status)} Checked ${fmtDate(n.checked)}.</p>
-    <ul>${n.items.map((x) => `<li><a href="${x.url}" target="_blank" rel="noopener">${esc(x.title)}</a>, ${fmtDate(x.date)}</li>`).join('')}</ul>
-    <p><a href="${n.all_url}" target="_blank" rel="noopener">All notices</a></p>
-    <h3>${esc(gd.water.title)}</h3>
-    <p>${esc(gd.water.summary)} <a href="${gd.water.url}" target="_blank" rel="noopener">Official Top-up Taps</a></p>
-    <h3>${esc(gd.transport.title)}</h3>
-    <ul>${gd.transport.points.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
-    <p><a href="${gd.transport.url}" target="_blank" rel="noopener">Getting to and from the route</a>. Check times on <a href="${gd.transport.planner}" target="_blank" rel="noopener">Traveline Scotland</a>.</p>
-    <h3>${esc(gd.camping.title)}</h3>
-    <p>${esc(gd.camping.summary)} <a href="${gd.camping.url}" target="_blank" rel="noopener">Official guidance</a></p>
-    <h3>Map data</h3>
+    <p>Milngavie to Fort William, ${(route.length_m / 1000).toFixed(0)} km with about ${route.gain.toLocaleString('en-GB')} m of climbing. Prototype, not for navigation.</p>
+    <div class="legend">
+      <span><i class="g-water"></i>Water</span><span><i class="g-food"></i>Food and shops</span>
+      <span><i class="g-stay"></i>Places to stay</span><span><i class="g-transport"></i>Transport</span>
+    </div>
+    <h3>Latest notices</h3>
+    <ul>${data.notices.map((n) => `<li><a href="${n.url}" target="_blank" rel="noopener">${esc(n.title)}</a>, ${fmtDate(n.date)}</li>`).join('')}</ul>
+    <p><a href="${L.notices}" target="_blank" rel="noopener">All notices</a></p>
+    <h3>Planning</h3>
     <ul>
-      <li>Hills and moor: OS Terrain 50 (50 m grid) throughout, so the mountains read as one consistent surface. Contains OS data © Crown copyright and database right 2026, OGL v3.</li>
-      <li>Towns: LiDAR for Scotland Phase 1 DTM (1 m, flown 2011–12) in Kinlochleven and Kingshouse, where it covers everything. Crown copyright Scottish Government, SEPA and Scottish Water (2012), OGL v3.</li>
-      <li>Profile heights use the LiDAR wherever it exists along the Way (${route.lidar_pct}% of this section). The hatched stretch uses OS Terrain 50.</li>
-      <li>Route: <a href="https://www.openstreetmap.org/relation/${route.osm_relation}" target="_blank" rel="noopener">OpenStreetMap</a>, ODbL. ${km(route.length_m)} km against the official 14.5 km.</li>
-      <li>Places and notices: <a href="https://www.westhighlandway.org/location/" target="_blank" rel="noopener">westhighlandway.org</a>, checked ${fmtDate(data.checked)}. Markers with a dashed outline come from OpenStreetMap instead.</li>
-      <li>Basemap: OpenFreeMap © OpenMapTiles © OpenStreetMap contributors.</li>
+      <li><a href="${L.transport}" target="_blank" rel="noopener">Getting to and from the route</a> and <a href="${L.traveline}" target="_blank" rel="noopener">Traveline Scotland</a></li>
+      <li><a href="${L.taps}" target="_blank" rel="noopener">Top-up taps</a>. Treat stream water before drinking.</li>
+      <li><a href="${L.camping}" target="_blank" rel="noopener">Wild camping guidance</a></li>
     </ul>
-    <label class="toggle"><input type="checkbox" id="lidar-toggle"> Show where LiDAR is used on the map</label>
-    <p style="margin-top:14px;color:#8A8A8A">Prototype. Not for navigation.</p>`;
+    <h3>Data</h3>
+    <ul>
+      <li>Terrain: OS Terrain 50. Contains OS data © Crown copyright and database right 2026, Open Government Licence.</li>
+      <li>Route: <a href="https://www.openstreetmap.org/relation/${route.osm_relation}" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL), ${(route.length_m / 1000).toFixed(1)} km against the official ${totalOfficial.toFixed(0)} km.</li>
+      <li>Places and notices: <a href="${L.listings}" target="_blank" rel="noopener">westhighlandway.org</a>, checked ${fmtDate(data.checked)}. Hours and prices change, so each place links to its source.</li>
+      <li>Basemap: OpenFreeMap © OpenMapTiles © OpenStreetMap contributors.</li>
+    </ul>`;
 }
 $('#about-btn').onclick = () => $('#about').showModal();
-$('#lidar-toggle').addEventListener('change', (e) => {
-  const v = e.target.checked ? 'visible' : 'none';
-  map.setLayoutProperty('lidar-fill', 'visibility', v);
-  map.setLayoutProperty('lidar-line', 'visibility', v);
-});
 
-updatePois();
 window.__map = map; // for testing

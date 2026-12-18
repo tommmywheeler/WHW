@@ -2,6 +2,1008 @@
  "checked": "2026-12-18",
  "places": [
   {
+   "id": "whw-30673",
+   "name": "The Honeybee Bakery",
+   "lon": -4.315702,
+   "lat": 55.941862,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Food & drink",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07879997954",
+   "website": "https://www.thehoneybeebakery.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/the-honeybee-bakery/",
+   "route_km": 0.0,
+   "off_route_m": 140
+  },
+  {
+   "id": "whw-33274",
+   "name": "Pack Trekker",
+   "lon": -4.318357,
+   "lat": 55.922806,
+   "groups": [
+    "transport",
+    "water"
+   ],
+   "type": "Transport",
+   "tap": true,
+   "official_tap": false,
+   "phone": "03301334040",
+   "website": "https://www.packtrekker.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/pack-trekker/",
+   "route_km": 0.0,
+   "off_route_m": 2060
+  },
+  {
+   "id": "whw-32094",
+   "name": "AMS Baggage Transfers",
+   "lon": -4.314088,
+   "lat": 55.941247,
+   "groups": [
+    "transport"
+   ],
+   "type": "Transport",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 1360 312840",
+   "website": "https://www.amsscotland.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/ams-baggage-transfers/",
+   "route_km": 0.0,
+   "off_route_m": 230
+  },
+  {
+   "id": "whw-30661",
+   "name": "Travel-lite",
+   "lon": -4.318158,
+   "lat": 55.941653,
+   "groups": [
+    "transport"
+   ],
+   "type": "Transport",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+44 141 9567890",
+   "website": "https://www.travel-lite-uk.com",
+   "source_url": "https://www.westhighlandway.org/places/travel-lite-2/",
+   "route_km": 0.0,
+   "off_route_m": 30
+  },
+  {
+   "id": "whw-28351",
+   "name": "Gavin’s Mill",
+   "lon": -4.316982,
+   "lat": 55.93951,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink, Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "0141 955 0437",
+   "website": "http://www.gavinsmill.org",
+   "source_url": "https://www.westhighlandway.org/places/gavins-mill/",
+   "route_km": 0.0,
+   "off_route_m": 220
+  },
+  {
+   "id": "whw-34129",
+   "name": "Londis Milngavie",
+   "lon": -4.318094,
+   "lat": 55.941335,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Food & drink",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01419562674",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/londis-milngavie/",
+   "route_km": 0.0,
+   "off_route_m": 20
+  },
+  {
+   "id": "whw-28360",
+   "name": "Scottish Water Top up tap",
+   "lon": -4.318465,
+   "lat": 55.940978,
+   "groups": [
+    "water"
+   ],
+   "type": "Top-up Taps",
+   "tap": false,
+   "official_tap": true,
+   "phone": "0800 0778 778",
+   "website": "https://www.yourwateryourlife.co.uk/tap-marker/douglas-street-milngavie/",
+   "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap-2/",
+   "route_km": 0.0,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-33223",
+   "name": "Baxters Newsagents",
+   "lon": -4.318237,
+   "lat": 55.940457,
+   "groups": [
+    "food"
+   ],
+   "type": "Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01419565194",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/baxters-newsagents/",
+   "route_km": 0.0,
+   "off_route_m": 110
+  },
+  {
+   "id": "whw-33564",
+   "name": "M & D Green Milngavie Pharmacy",
+   "lon": -4.318259,
+   "lat": 55.941211,
+   "groups": [
+    "food"
+   ],
+   "type": "Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "0141 956 5235",
+   "website": "https://www.md-green.com/",
+   "source_url": "https://www.westhighlandway.org/places/m-d-green-milngavie-pharmacy/",
+   "route_km": 0.0,
+   "off_route_m": 30
+  },
+  {
+   "id": "whw-34362",
+   "name": "Jack’O Beers and Deli",
+   "lon": -4.316653,
+   "lat": 55.94197,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07466734002",
+   "website": "https://jackobeers.com/",
+   "source_url": "https://www.westhighlandway.org/places/jacko-beers/",
+   "route_km": 0.0,
+   "off_route_m": 100
+  },
+  {
+   "id": "whw-31978",
+   "name": "West End Outdoors",
+   "lon": -4.318137,
+   "lat": 55.922948,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Shops & provisions",
+   "tap": true,
+   "official_tap": false,
+   "phone": "0330 133 4040",
+   "website": "https://www.westendoutdoors.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/west-end-outdoors/",
+   "route_km": 0.0,
+   "off_route_m": 2040
+  },
+  {
+   "id": "whw-32086",
+   "name": "Creature Comforts",
+   "lon": -4.317332,
+   "lat": 55.941869,
+   "groups": [
+    "food"
+   ],
+   "type": "Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01419561999",
+   "website": "https://creaturecomfortsglasgow.com/",
+   "source_url": "https://www.westhighlandway.org/places/creature-comforts/",
+   "route_km": 0.1,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-32193",
+   "name": "Graeme Pharmacy",
+   "lon": -4.316018,
+   "lat": 55.942176,
+   "groups": [
+    "food"
+   ],
+   "type": "Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01419561710",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/graeme-pharmacy/",
+   "route_km": 0.1,
+   "off_route_m": 140
+  },
+  {
+   "id": "whw-33359",
+   "name": "Garvie & Co",
+   "lon": -4.317032,
+   "lat": 55.941953,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink",
+   "tap": false,
+   "official_tap": false,
+   "phone": "0141 956 4111",
+   "website": "http:/www.garvieandco.com",
+   "source_url": "https://www.westhighlandway.org/places/garvie-co/",
+   "route_km": 0.1,
+   "off_route_m": 70
+  },
+  {
+   "id": "whw-34613",
+   "name": "West Highland Way Cafe",
+   "lon": -4.316987,
+   "lat": 55.943304,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Food & drink",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07957944663",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/west-highland-way-cafe/",
+   "route_km": 0.2,
+   "off_route_m": 130
+  },
+  {
+   "id": "whw-31738",
+   "name": "West Highland Way Hotels & Campsites",
+   "lon": -4.334558,
+   "lat": 55.988888,
+   "groups": [
+    "stay",
+    "transport",
+    "water"
+   ],
+   "type": "B&B/Guest house, Campsite, Hotels, Transport",
+   "tap": true,
+   "official_tap": false,
+   "phone": "00447488261730",
+   "website": "https://westhighlandway.info/",
+   "source_url": "https://www.westhighlandway.org/places/west-highland-way-hotel-campsite/",
+   "route_km": 6.2,
+   "off_route_m": 720
+  },
+  {
+   "id": "whw-32212",
+   "name": "Edenmill Rooms",
+   "lon": -4.382009,
+   "lat": 55.983434,
+   "groups": [
+    "food",
+    "stay",
+    "transport",
+    "water"
+   ],
+   "type": "B&B/Guest house, Bike Hire, Bunkhouse/hostel, Food & drink, Hotels, Self catering, Transport",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01360771707",
+   "website": "https://www.edenmill.co.uk/accommodation/",
+   "source_url": "https://www.westhighlandway.org/places/edenmill-rooms/",
+   "route_km": 6.7,
+   "off_route_m": 1870
+  },
+  {
+   "id": "whw-33553",
+   "name": "Adventure Bairns",
+   "lon": -4.375734,
+   "lat": 55.991229,
+   "groups": [
+    "transport"
+   ],
+   "type": "Bike Hire, Transport",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07929400449",
+   "website": "https://www.adventurebairns.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/adventure-bairns/",
+   "route_km": 7.9,
+   "off_route_m": 1250
+  },
+  {
+   "id": "whw-34481",
+   "name": "The Beech Tree Inn",
+   "lon": -4.371872,
+   "lat": 56.018727,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Food & drink",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01360 550297",
+   "website": "https://thebeechtreeinn.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/the-inn-shop-ltd-t-a-the-beech-tree-inn/",
+   "route_km": 11.1,
+   "off_route_m": 100
+  },
+  {
+   "id": "whw-30813",
+   "name": "Turnip The Beet",
+   "lon": -4.379485,
+   "lat": 56.028804,
+   "groups": [
+    "water",
+    "food"
+   ],
+   "type": "Food & drink, Shops & provisions, Top-up Taps",
+   "tap": true,
+   "official_tap": true,
+   "phone": "07572095132",
+   "website": "https://www.turnipthebeet.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/turnip-the-beet-2/",
+   "route_km": 12.3,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-31242",
+   "name": "Alfie & Co Coffee Roasters & Experience Centre",
+   "lon": -4.388072,
+   "lat": 56.033478,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Food & drink",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01414272663",
+   "website": "http://www.alfiecoffee.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/alfie-co-country-coffee-house-gift-shop/",
+   "route_km": 13.1,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-28334",
+   "name": "Drymen Camping",
+   "lon": -4.43206,
+   "lat": 56.053638,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "type": "Campsite, Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "(+44) 07494144064",
+   "website": "http://www.drymencamping.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/drymen-camping/",
+   "route_km": 17.5,
+   "off_route_m": 20
+  },
+  {
+   "id": "whw-28332",
+   "name": "Altquhur Byre",
+   "lon": -4.433491,
+   "lat": 56.054164,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "type": "B&B/Guest house, Food & drink, Inn, Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07980889790",
+   "website": "http://www.altquhurbyre.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/altquhur-byre/",
+   "route_km": 17.6,
+   "off_route_m": 50
+  },
+  {
+   "id": "whw-34330",
+   "name": "Foxglove Cottages Loch Lomond",
+   "lon": -4.436073,
+   "lat": 56.064118,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "type": "Self catering",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01360 660824",
+   "website": "https://www.foxglovecottages.com/",
+   "source_url": "https://www.westhighlandway.org/places/foxglove-cottages-loch-lomond/",
+   "route_km": 18.7,
+   "off_route_m": 100
+  },
+  {
+   "id": "whw-34438",
+   "name": "Barn Owl Cabins",
+   "lon": -4.434099,
+   "lat": 56.064358,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07831450971",
+   "website": "https://www.barnowlcabins.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/barn-owl-cabins/",
+   "route_km": 18.7,
+   "off_route_m": 220
+  },
+  {
+   "id": "whw-34314",
+   "name": "The Clachan Inn",
+   "lon": -4.45289,
+   "lat": 56.065921,
+   "groups": [
+    "food",
+    "stay",
+    "water"
+   ],
+   "type": "B&B/Guest house, Food & drink, Hotels, Inn",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01360 660824",
+   "website": "https://www.clachaninndrymen.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/the-clachan-inn/",
+   "route_km": 19.0,
+   "off_route_m": 870
+  },
+  {
+   "id": "whw-31036",
+   "name": "Drymen Bakery",
+   "lon": -4.452174,
+   "lat": 56.065659,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01360660070",
+   "website": "https://www.drymenbakery.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/drymen-bakery/",
+   "route_km": 19.0,
+   "off_route_m": 820
+  },
+  {
+   "id": "whw-28313",
+   "name": "Bolziccos Bed & Breakfast",
+   "lon": -4.451658,
+   "lat": 56.067369,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07837718011",
+   "website": "http://www.bolziccos.com",
+   "source_url": "https://www.westhighlandway.org/places/bolziccos-bed-breakfast/",
+   "route_km": 19.3,
+   "off_route_m": 760
+  },
+  {
+   "id": "whw-28348",
+   "name": "Shandon Farmhouse",
+   "lon": -4.451475,
+   "lat": 56.068432,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07900 525 291",
+   "website": "https://www.shandonfarmhousebedandbreakfast.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/shandon-farmhouse/",
+   "route_km": 19.3,
+   "off_route_m": 750
+  },
+  {
+   "id": "whw-32462",
+   "name": "Glenalva B&B",
+   "lon": -4.439678,
+   "lat": 56.068538,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "type": "B&B/Guest house",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07759321313",
+   "website": "http://www.glenalva-drymen.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/glenalva-bb/",
+   "route_km": 19.4,
+   "off_route_m": 30
+  },
+  {
+   "id": "whw-34759",
+   "name": "The Mar Huts",
+   "lon": -4.502047,
+   "lat": 56.08091,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house, Bunkhouse/hostel, Campsite, Hotels, Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01360316308",
+   "website": "http://themarhuts.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/the-mar-huts/",
+   "route_km": 24.7,
+   "off_route_m": 1490
+  },
+  {
+   "id": "whw-28295",
+   "name": "Arrochoile Bed&Breakfast",
+   "lon": -4.53045,
+   "lat": 56.083321,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "+441360870231",
+   "website": "http://www.whw-bb-lochlomond.com/",
+   "source_url": "https://www.westhighlandway.org/places/arrochoile-bb/",
+   "route_km": 30.1,
+   "off_route_m": 510
+  },
+  {
+   "id": "whw-30549",
+   "name": "The Oak Tree Inn",
+   "lon": -4.539906,
+   "lat": 56.08408,
+   "groups": [
+    "food",
+    "stay",
+    "water"
+   ],
+   "type": "Food & drink, Hotels, Inn, Shops & provisions",
+   "tap": true,
+   "official_tap": false,
+   "phone": "+441360870357",
+   "website": "https://www.theoaktreeinn.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/the-oak-tree-inn/",
+   "route_km": 30.6,
+   "off_route_m": 40
+  },
+  {
+   "id": "whw-28359",
+   "name": "Scottish Water Top up tap",
+   "lon": -4.536232,
+   "lat": 56.083655,
+   "groups": [
+    "water"
+   ],
+   "type": "Top-up Taps",
+   "tap": false,
+   "official_tap": true,
+   "phone": "0800 0778 778",
+   "website": "https://www.yourwateryourlife.co.uk/tap-marker/tom-weir-gardens-balmaha/",
+   "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap/",
+   "route_km": 30.6,
+   "off_route_m": 200
+  },
+  {
+   "id": "whw-31114",
+   "name": "Balmaha Bunkhouse",
+   "lon": -4.541553,
+   "lat": 56.084996,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel, Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01360 870 006",
+   "website": "https://balmahabunkhouse.com/",
+   "source_url": "https://www.westhighlandway.org/places/balmaha-bunkhouse/",
+   "route_km": 30.8,
+   "off_route_m": 50
+  },
+  {
+   "id": "whw-31692",
+   "name": "Loch Lomond Waterfront Lodges",
+   "lon": -4.548911,
+   "lat": 56.08493,
+   "groups": [
+    "stay"
+   ],
+   "type": "Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01360870144",
+   "website": "https://www.loch-lomond-waterfront.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/loch-lomond-waterfront-lodges/",
+   "route_km": 31.4,
+   "off_route_m": 110
+  },
+  {
+   "id": "whw-31143",
+   "name": "Cashel Campsite",
+   "lon": -4.582351,
+   "lat": 56.112177,
+   "groups": [
+    "food",
+    "stay",
+    "water"
+   ],
+   "type": "Campsite, Food & drink, Shops & provisions",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01360870234",
+   "website": "http://www.cashel-campsite.com",
+   "source_url": "https://www.westhighlandway.org/places/cashel-campsite/",
+   "route_km": 35.8,
+   "off_route_m": 90
+  },
+  {
+   "id": "whw-34469",
+   "name": "Hot Tottie",
+   "lon": -4.642362,
+   "lat": 56.150145,
+   "groups": [
+    "water"
+   ],
+   "type": "Attractions",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07863864356",
+   "website": "http://www.hot-tottie.com",
+   "source_url": "https://www.westhighlandway.org/places/hot-tottie/",
+   "route_km": 42.8,
+   "off_route_m": 40
+  },
+  {
+   "id": "whw-29731",
+   "name": "Rowardennan rooms in the lodge",
+   "lon": -4.64175,
+   "lat": 56.15722,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house, Inn, Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07976350563",
+   "website": "https://booking-directly.com/widgets/g0SZY4znjjBYgqFNderQIuYkcjm9EGL2x8SNWmEegYUdBTTNpqGbkVbq34hD9/properties/unit-selection",
+   "source_url": "https://www.westhighlandway.org/places/direct-light/",
+   "route_km": 43.6,
+   "off_route_m": 10
+  },
+  {
+   "id": "whw-31448",
+   "name": "Rowardennan Lodge Youth Hostel",
+   "lon": -4.643332,
+   "lat": 56.157822,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01360 870 259",
+   "website": "https://www.hostellingscotland.org.uk/hostels/rowardennan/",
+   "source_url": "https://www.westhighlandway.org/places/rowardennan-lodge-youth-hostel/",
+   "route_km": 43.6,
+   "off_route_m": 120
+  },
+  {
+   "id": "whw-28330",
+   "name": "Ben Lomond Bunkhouse",
+   "lon": -4.640675,
+   "lat": 56.158794,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel, Self catering",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07837784120",
+   "website": "https://www.nts.org.uk/holiday-accommodation/bunkhouses/ben-lomond-bunkhouse",
+   "source_url": "https://www.westhighlandway.org/places/ben-lomond-bunkhouse/",
+   "route_km": 43.8,
+   "off_route_m": 70
+  },
+  {
+   "id": "whw-34587",
+   "name": "Cailness Cottage Cafe",
+   "lon": -4.674613,
+   "lat": 56.219755,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07388191658",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/cailness-cottage-cafe/",
+   "route_km": 51.7,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-30376",
+   "name": "Inversnaid Bunkhouse",
+   "lon": -4.671253,
+   "lat": 56.246764,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel, Campsite, Food & drink",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01877386249",
+   "website": "https://inversnaid.com/",
+   "source_url": "https://www.westhighlandway.org/places/inversnaid-bunkhouse/",
+   "route_km": 54.7,
+   "off_route_m": 920
+  },
+  {
+   "id": "whw-30705",
+   "name": "Beinglas Campsite",
+   "lon": -4.717039,
+   "lat": 56.330652,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "type": "Campsite, Food & drink, Hotels, Self catering, Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07957 626577",
+   "website": "https://beinglascampsite.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/beinglas-campsite/",
+   "route_km": 65.2,
+   "off_route_m": 60
+  },
+  {
+   "id": "whw-32104",
+   "name": "Inverardran House",
+   "lon": -4.605945,
+   "lat": 56.389298,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01838300240",
+   "website": "https://www.inverardran.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/inverardran-house/",
+   "route_km": 74.6,
+   "off_route_m": 1650
+  },
+  {
+   "id": "whw-31432",
+   "name": "Crianlarich Youth Hostel",
+   "lon": -4.616796,
+   "lat": 56.391491,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01838 300 260",
+   "website": "https://www.hostellingscotland.org.uk/hostels/crianlarich/",
+   "source_url": "https://www.westhighlandway.org/places/crianlarich-youth-hostel/",
+   "route_km": 74.6,
+   "off_route_m": 1000
+  },
+  {
+   "id": "whw-30689",
+   "name": "Crianlarich Stores",
+   "lon": -4.617754,
+   "lat": 56.391923,
+   "groups": [
+    "water",
+    "food"
+   ],
+   "type": "Food & drink, Shops & provisions, Top-up Taps",
+   "tap": true,
+   "official_tap": true,
+   "phone": "01838300245",
+   "website": "https://www.crianlarichstore.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/crianlarich-stores/",
+   "route_km": 74.6,
+   "off_route_m": 960
+  },
+  {
+   "id": "whw-33928",
+   "name": "Carna Cottage & The Posh Bothy",
+   "lon": -4.625066,
+   "lat": 56.394258,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "type": "B&B/Guest house",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07895017917",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/carna-cottage-the-posh-bothy/",
+   "route_km": 74.8,
+   "off_route_m": 610
+  },
+  {
+   "id": "whw-30512",
+   "name": "Lodge House Bunkhouse Crianlarich",
+   "lon": -4.634927,
+   "lat": 56.398019,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "type": "B&B/Guest house",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07436037000",
+   "website": "http://www.lodgehouse.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/lodge-house/",
+   "route_km": 75.2,
+   "off_route_m": 650
+  },
+  {
+   "id": "whw-31125",
+   "name": "Tyndrum Holiday Park",
+   "lon": -4.711762,
+   "lat": 56.43607,
+   "groups": [
+    "water",
+    "food",
+    "stay"
+   ],
+   "type": "Campsite, Self catering, Shops & provisions, Top-up Taps",
+   "tap": true,
+   "official_tap": true,
+   "phone": "01838 400 349",
+   "website": "https://highlandholidays.com/parks/tyndrum/?gclid=CjwKCAjwyqWkBhBMEiwAp2yUFqXihb2RS_qg02rh-cmKwWX9p2FUpb8AlZjHBMeCJ3Veq3OTLD82uxoCP6MQAvD_BwE",
+   "source_url": "https://www.westhighlandway.org/places/tyndrum-holiday-park/",
+   "route_km": 84.3,
+   "off_route_m": 160
+  },
+  {
+   "id": "whw-28335",
+   "name": "The Real Food Cafe",
+   "lon": -4.710917,
+   "lat": 56.435856,
+   "groups": [
+    "water",
+    "food"
+   ],
+   "type": "Food & drink, Top-up Taps",
+   "tap": true,
+   "official_tap": true,
+   "phone": "+44 (0)1838 400235",
+   "website": "https://www.therealfoodcafe.com/",
+   "source_url": "https://www.westhighlandway.org/places/the-real-food-cafe/",
+   "route_km": 84.3,
+   "off_route_m": 210
+  },
+  {
+   "id": "whw-28329",
+   "name": "The Green Welly Stop",
+   "lon": -4.7111,
+   "lat": 56.436289,
+   "groups": [
+    "food",
+    "water"
+   ],
+   "type": "Food & drink, Shops & provisions",
+   "tap": true,
+   "official_tap": false,
+   "phone": "01838400271",
+   "website": "http://www.thegreenwellystop.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/the-green-welly-stop/",
+   "route_km": 84.3,
+   "off_route_m": 210
+  },
+  {
+   "id": "whw-33375",
+   "name": "Ben Doran Hotel Tyndrum",
+   "lon": -4.71277,
+   "lat": 56.435831,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotels",
+   "tap": false,
+   "official_tap": false,
+   "phone": "0044 1838 400 373",
+   "website": "https://www.muthuhotelsmgm.com/muthu-ben-doran-hotel.html",
+   "source_url": "https://www.westhighlandway.org/places/ben-doran-hotel-tyndrum/",
+   "route_km": 84.3,
+   "off_route_m": 100
+  },
+  {
+   "id": "whw-34729",
+   "name": "Auch Estate",
+   "lon": -4.717276,
+   "lat": 56.483895,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "",
+   "website": "https://www.auchestate.com",
+   "source_url": "https://www.westhighlandway.org/places/auch-estate/",
+   "route_km": 90.0,
+   "off_route_m": 70
+  },
+  {
+   "id": "whw-33764",
+   "name": "60 Mile Inn",
+   "lon": -4.765406,
+   "lat": 56.517813,
+   "groups": [
+    "stay"
+   ],
+   "type": "Inn",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07555 493666",
+   "website": "http://www.60mileinn.com",
+   "source_url": "https://www.westhighlandway.org/places/60-mile-inn/",
+   "route_km": 94.9,
+   "off_route_m": 40
+  },
+  {
+   "id": "whw-28637",
+   "name": "The West Highland Way Sleeper",
+   "lon": -4.76668,
+   "lat": 56.517787,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "type": "Bunkhouse/hostel",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07778 746 600",
+   "website": "https://www.westhighlandwaysleeper.com/",
+   "source_url": "https://www.westhighlandway.org/places/the-west-highland-way-sleeper/",
+   "route_km": 95.0,
+   "off_route_m": 0
+  },
+  {
+   "id": "whw-30591",
+   "name": "Greenstone Lodge",
+   "lon": -4.768738,
+   "lat": 56.518001,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07783940189",
+   "website": "https://www.greenstonelodge.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/greenstone-lodge/",
+   "route_km": 95.1,
+   "off_route_m": 30
+  },
+  {
    "id": "whw-31634",
    "name": "Glencoe Mountain Resort",
    "lon": -4.827869,
@@ -10,28 +1012,14 @@
     "food",
     "stay"
    ],
-   "categories": [
-    "Attractions",
-    "Bike Hire",
-    "Campsite",
-    "Food & drink",
-    "Passport Points"
-   ],
-   "summary": "Glencoe Mountain Resort is situated on Meall a’Bhuiridh mountain (Hill of the roaring stag) in the Glencoe valley – just off the A82. Keep an eye out for the signs and flags at the bottom of the driveway. The resort is…",
-   "address": "1 White Corries, Kingshouse, PH49 4HZ",
+   "type": "Attractions, Bike Hire, Campsite, Food & drink",
+   "tap": false,
+   "official_tap": false,
    "phone": "01855 851 226",
    "website": "http://www.glencoemountain.co.uk",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/glencoe-mountain-resort/",
-   "features": {
-    "Top-up tap (listed)": false,
-    "Toilet / shower": true,
-    "Dogs welcome": false,
-    "Passport stamp": true,
-    "Baggage transfer point": true
-   },
-   "route_km": 0.0,
-   "off_route_m": 2210
+   "route_km": 112.2,
+   "off_route_m": 350
   },
   {
    "id": "whw-28321",
@@ -42,67 +1030,14 @@
     "food",
     "stay"
    ],
-   "categories": [
-    "Bunkhouse/hostel",
-    "Food & drink",
-    "Hotels",
-    "Passport Points"
-   ],
-   "summary": "Who says adventurers have to rough it? The Kingshouse hotel is far from standard accommodation – stylish and cosy, with views that never tire. Looking for a base? There’s a drying room, bag storage and a bike shed.…",
-   "address": "Kingshouse Hotel, Ballachulish, PH49 4HY",
+   "type": "Bunkhouse/hostel, Food & drink, Hotels",
+   "tap": false,
+   "official_tap": false,
    "phone": "01855 851259",
    "website": "https://www.kingshousehotel.co.uk/",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/kingshouse-hotel-and-bunkhouse/",
-   "features": {
-    "Top-up tap (listed)": false,
-    "Toilet / shower": false,
-    "Dogs welcome": false,
-    "Passport stamp": false,
-    "Baggage transfer point": false
-   },
-   "route_km": 0.0,
-   "off_route_m": 10
-  },
-  {
-   "id": "osm-11131394515",
-   "name": "Water tap, Kingshouse Hotel",
-   "lon": -4.838908,
-   "lat": 56.650441,
-   "groups": [
-    "water"
-   ],
-   "categories": [],
-   "summary": "Mapped in OpenStreetMap as a drinking-water tap run by the Kingshouse Hotel. Not on the official Top-up Taps list, so check before relying on it.",
-   "address": "",
-   "phone": "",
-   "website": "",
-   "atco": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/11131394515",
-   "features": {},
-   "route_km": 0.0,
-   "off_route_m": 140
-  },
-  {
-   "id": "osm-562715641",
-   "name": "Bus stop: Heather Lea",
-   "lon": -4.959154,
-   "lat": 56.715712,
-   "groups": [
-    "transport"
-   ],
-   "categories": [],
-   "summary": "Bus stop mapped in OpenStreetMap. Check routes and times on Traveline Scotland.",
-   "address": "",
-   "phone": "",
-   "website": "",
-   "atco": "6700712894",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/562715641",
-   "features": {},
-   "route_km": 14.1,
-   "off_route_m": 60
+   "route_km": 114.5,
+   "off_route_m": 30
   },
   {
    "id": "whw-28314",
@@ -113,25 +1048,13 @@
     "stay",
     "water"
    ],
-   "categories": [
-    "Bunkhouse/hostel",
-    "Passport Points",
-    "Self catering"
-   ],
-   "summary": "Blackwater Hostel – Visit Scotland 4 star Hostel – WALKERS WELCOME, CYCLISTS WELCOME Blackwater Hostel is ideal for those walking the West Highland Way as it is the first accommodation you come to as you walk down into…",
-   "address": "Lab Road, Kinlochleven, PH50 4SG",
+   "type": "Bunkhouse/hostel, Self catering",
+   "tap": true,
+   "official_tap": false,
    "phone": "01855 831253",
    "website": "http://www.blackwaterhostel.co.uk/",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/blackwater-hostel/",
-   "features": {
-    "Top-up tap (listed)": true,
-    "Toilet / shower": true,
-    "Dogs welcome": true,
-    "Passport stamp": true,
-    "Baggage transfer point": true
-   },
-   "route_km": 14.2,
+   "route_km": 128.7,
    "off_route_m": 80
   },
   {
@@ -143,47 +1066,14 @@
     "stay",
     "water"
    ],
-   "categories": [
-    "Bunkhouse/hostel",
-    "Campsite",
-    "Passport Points",
-    "Self catering"
-   ],
-   "summary": "from £50pn 4 bed micro lodge – from £65pn 4 bed mega lodge – from £75pn The Glamping Pods & Campsite are situated adjacent to the Blackwater Hostel and are ideally positioned with many pods overlooking the River Leven.…",
-   "address": "Blackwater Hostel, Kinlochleven PH50 4SG, PH50 4SG",
+   "type": "Bunkhouse/hostel, Campsite, Self catering",
+   "tap": true,
+   "official_tap": false,
    "phone": "01855831253",
    "website": "https://www.blackwaterhostel.co.uk/glamping/",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/glamping-pods-campsite/",
-   "features": {
-    "Top-up tap (listed)": true,
-    "Toilet / shower": true,
-    "Dogs welcome": true,
-    "Passport stamp": true,
-    "Baggage transfer point": true
-   },
-   "route_km": 14.2,
+   "route_km": 128.7,
    "off_route_m": 80
-  },
-  {
-   "id": "osm-905998547",
-   "name": "Co-op Food",
-   "lon": -4.964249,
-   "lat": 56.71304,
-   "groups": [
-    "food"
-   ],
-   "categories": [],
-   "summary": "Supermarket mapped in OpenStreetMap. Not on the official listings. Check opening hours before relying on it.",
-   "address": "",
-   "phone": "",
-   "website": "",
-   "atco": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/905998547",
-   "features": {},
-   "route_km": 14.3,
-   "off_route_m": 190
   },
   {
    "id": "whw-31756",
@@ -193,44 +1083,14 @@
    "groups": [
     "food"
    ],
-   "categories": [
-    "Food & drink"
-   ],
-   "summary": "Family run micro brewery located in Kinlochleven. Although we are not yet open for visitors, our hand crafted beers are available at many locations along the route.",
-   "address": "Lab Road, Kinlochleven, PH50 4SG",
+   "type": "Food & drink",
+   "tap": false,
+   "official_tap": false,
    "phone": "01855 424224",
    "website": "http://www.riverlevenales.co.uk",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/river-leven-ales-ltd/",
-   "features": {
-    "Top-up tap (listed)": false,
-    "Toilet / shower": false,
-    "Dogs welcome": false,
-    "Passport stamp": false,
-    "Baggage transfer point": false
-   },
-   "route_km": 14.3,
-   "off_route_m": 80
-  },
-  {
-   "id": "osm-12830442399",
-   "name": "Top Up Tap (Scottish Water)",
-   "lon": -4.962652,
-   "lat": 56.713673,
-   "groups": [
-    "water"
-   ],
-   "categories": [],
-   "summary": "Mapped in OpenStreetMap as a Scottish Water top-up tap. It is not on the official Top-up Taps list, so check before relying on it.",
-   "address": "",
-   "phone": "",
-   "website": "",
-   "atco": "",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/12830442399",
-   "features": {},
-   "route_km": 14.3,
-   "off_route_m": 100
+   "route_km": 128.8,
+   "off_route_m": 90
   },
   {
    "id": "whw-28322",
@@ -241,126 +1101,14 @@
     "stay",
     "water"
    ],
-   "categories": [
-    "Bunkhouse/hostel",
-    "Passport Points",
-    "Self catering"
-   ],
-   "summary": "private rooms with shared facilities The West Highland Lodge is situated in an elevated position with fantastic views to the Mamore mountains, overlooking the village of Kinlochleven and the River Leven. Ideal for those…",
-   "address": "Kinlochleven, PH50 4RT",
+   "type": "Bunkhouse/hostel, Self catering",
+   "tap": true,
+   "official_tap": false,
    "phone": "01855831253",
    "website": "https://www.blackwaterhostel.co.uk/west-highland-lodge/",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/west-highland-lodge-hostel/",
-   "features": {
-    "Top-up tap (listed)": true,
-    "Toilet / shower": true,
-    "Dogs welcome": true,
-    "Passport stamp": false,
-    "Baggage transfer point": true
-   },
-   "route_km": 14.3,
-   "off_route_m": 170
-  },
-  {
-   "id": "osm-562715642",
-   "name": "Bus stop: Lochaber Road",
-   "lon": -4.96381,
-   "lat": 56.715335,
-   "groups": [
-    "transport"
-   ],
-   "categories": [],
-   "summary": "Bus stop mapped in OpenStreetMap. Check routes and times on Traveline Scotland.",
-   "address": "",
-   "phone": "",
-   "website": "",
-   "atco": "6700712895",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/562715642",
-   "features": {},
-   "route_km": 14.4,
-   "off_route_m": 70
-  },
-  {
-   "id": "osm-562711904",
-   "name": "Bus stop: Post Office",
-   "lon": -4.967551,
-   "lat": 56.713036,
-   "groups": [
-    "transport"
-   ],
-   "categories": [],
-   "summary": "Bus stop mapped in OpenStreetMap. Check routes and times on Traveline Scotland.",
-   "address": "",
-   "phone": "",
-   "website": "",
-   "atco": "670010034",
-   "source": "osm",
-   "source_url": "https://www.openstreetmap.org/node/562711904",
-   "features": {},
-   "route_km": 14.4,
-   "off_route_m": 320
-  },
-  {
-   "id": "whw-28311",
-   "name": "MacDonald Hotel and Cabins",
-   "lon": -4.971774,
-   "lat": 56.716461,
-   "groups": [
-    "food",
-    "stay"
-   ],
-   "categories": [
-    "Bunkhouse/hostel",
-    "Food & drink",
-    "Hotels",
-    "Inn",
-    "Passport Points"
-   ],
-   "summary": "Hotel from £115 per room per night (single occupancy rates also available) Cabins from £17.50 pppn Camping from £10 pppn EVERYTHING’S RIGHT HERE – ACCOMMODATION, MEALS, BAR, VIEWS AND MORE 11 en suite hotel rooms with…",
-   "address": "Fort William Road, Kinlochleven, PH50 4QL",
-   "phone": "01855 831902",
-   "website": "http://www.macdonaldhotel.co.uk",
-   "source": "official",
-   "source_url": "https://www.westhighlandway.org/places/macdonald-hotel-and-cabins/",
-   "features": {
-    "Top-up tap (listed)": false,
-    "Toilet / shower": false,
-    "Dogs welcome": false,
-    "Passport stamp": true,
-    "Baggage transfer point": false
-   },
-   "route_km": 14.4,
-   "off_route_m": 550
-  },
-  {
-   "id": "whw-34222",
-   "name": "Na Gruagaichean",
-   "lon": -4.96876,
-   "lat": 56.712903,
-   "groups": [
-    "stay",
-    "water"
-   ],
-   "categories": [
-    "Self catering"
-   ],
-   "summary": "Na Gruagaichean is a cosy and comfortable space to enjoy some time off your feet after a days walking. The property used to be the Salvation Army Hall for the village, and has been sympathetically restored to provide a…",
-   "address": "Na Gruagaichean, Garbhein Crescent, Kinlochleven, PH50 4SE",
-   "phone": "07736443250",
-   "website": "",
-   "source": "official",
-   "source_url": "https://www.westhighlandway.org/places/na-gruagaichean/",
-   "features": {
-    "Top-up tap (listed)": true,
-    "Toilet / shower": true,
-    "Dogs welcome": true,
-    "Passport stamp": false,
-    "Baggage transfer point": true
-   },
-   "route_km": 14.4,
-   "off_route_m": 390
+   "route_km": 128.9,
+   "off_route_m": 180
   },
   {
    "id": "whw-32418",
@@ -370,24 +1118,13 @@
    "groups": [
     "stay"
    ],
-   "categories": [
-    "Inn",
-    "Passport Points"
-   ],
-   "summary": "Bar with food, drinks and bedrooms",
-   "address": "PH50 4Qh, Kinlochleven, PH50 4QH",
+   "type": "Inn",
+   "tap": false,
+   "official_tap": false,
    "phone": "",
    "website": "https://www.melvillehotels.co.uk/",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/tailrace-inn/",
-   "features": {
-    "Top-up tap (listed)": false,
-    "Toilet / shower": true,
-    "Dogs welcome": true,
-    "Passport stamp": true,
-    "Baggage transfer point": false
-   },
-   "route_km": 14.4,
+   "route_km": 128.9,
    "off_route_m": 60
   },
   {
@@ -399,81 +1136,277 @@
     "stay",
     "water"
    ],
-   "categories": [
-    "Passport Points",
-    "Self catering"
-   ],
-   "summary": "Nevis Pod, Coe Pod, Etive Pod and Riverside Pod are our 4 self-catering Glamping Pods. Each Pod is detached, private and secluded, yet spacious with a touch of comfort for two adults. Surrounded by nature, within the…",
-   "address": "The Garage, Leven Rd, Kinlochleven, PH50 4RP",
+   "type": "Self catering",
+   "tap": true,
+   "official_tap": false,
    "phone": "07964738446",
    "website": "http://www.westhighlandwayholidays.co.uk",
-   "source": "official",
    "source_url": "https://www.westhighlandway.org/places/west-highland-way-holidays/",
-   "features": {
-    "Top-up tap (listed)": true,
-    "Toilet / shower": true,
-    "Dogs welcome": false,
-    "Passport stamp": true,
-    "Baggage transfer point": true
-   },
-   "route_km": 14.4,
+   "route_km": 128.9,
    "off_route_m": 270
+  },
+  {
+   "id": "whw-34222",
+   "name": "Na Gruagaichean",
+   "lon": -4.96876,
+   "lat": 56.712903,
+   "groups": [
+    "stay",
+    "water"
+   ],
+   "type": "Self catering",
+   "tap": true,
+   "official_tap": false,
+   "phone": "07736443250",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/na-gruagaichean/",
+   "route_km": 128.9,
+   "off_route_m": 390
+  },
+  {
+   "id": "whw-28311",
+   "name": "MacDonald Hotel and Cabins",
+   "lon": -4.971774,
+   "lat": 56.716461,
+   "groups": [
+    "food",
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel, Food & drink, Hotels, Inn",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01855 831902",
+   "website": "http://www.macdonaldhotel.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/macdonald-hotel-and-cabins/",
+   "route_km": 129.5,
+   "off_route_m": 90
+  },
+  {
+   "id": "whw-31444",
+   "name": "Glen Nevis Youth Hostel",
+   "lon": -5.06754,
+   "lat": 56.7997,
+   "groups": [
+    "stay"
+   ],
+   "type": "Bunkhouse/hostel",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397 702 336",
+   "website": "https://www.hostellingscotland.org.uk/hostels/glen-nevis/",
+   "source_url": "https://www.westhighlandway.org/places/glen-nevis-youth-hostel/",
+   "route_km": 148.5,
+   "off_route_m": 660
+  },
+  {
+   "id": "whw-32610",
+   "name": "Guisachan Guesthouse",
+   "lon": -5.101508,
+   "lat": 56.819884,
+   "groups": [
+    "stay"
+   ],
+   "type": "B&B/Guest house",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397703797",
+   "website": "https://guisachanguesthouse.co.uk/whw-accommodation",
+   "source_url": "https://www.westhighlandway.org/places/guisachan-guesthouse/",
+   "route_km": 152.7,
+   "off_route_m": 70
+  },
+  {
+   "id": "whw-33651",
+   "name": "Scottish Citylink Coaches",
+   "lon": -5.104611,
+   "lat": 56.821032,
+   "groups": [
+    "transport"
+   ],
+   "type": "Transport",
+   "tap": false,
+   "official_tap": false,
+   "phone": "0141 352 4444",
+   "website": "https://www.citylink.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/scottish-citylink-coaches/",
+   "route_km": 152.8,
+   "off_route_m": 130
+  },
+  {
+   "id": "whw-34863",
+   "name": "Braveheart Taxis",
+   "lon": -5.103171,
+   "lat": 56.817271,
+   "groups": [
+    "transport"
+   ],
+   "type": "Transport",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07783009000",
+   "website": "http://braveheart-taxis.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/braveheart-taxis/",
+   "route_km": 152.9,
+   "off_route_m": 300
+  },
+  {
+   "id": "whw-34652",
+   "name": "Eric H Wallace Fishing Tackle and Gift Shop",
+   "lon": -5.110681,
+   "lat": 56.818011,
+   "groups": [
+    "food"
+   ],
+   "type": "Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397702832",
+   "website": "https://erichwallace.co.uk/",
+   "source_url": "https://www.westhighlandway.org/places/eric-h-wallace-fishing-tackle-and-gift-shop/",
+   "route_km": 153.3,
+   "off_route_m": 30
+  },
+  {
+   "id": "whw-28265",
+   "name": "Ossian’s Hotel",
+   "lon": -5.113049,
+   "lat": 56.816888,
+   "groups": [
+    "stay"
+   ],
+   "type": "Hotels",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397 700857",
+   "website": "http://www.ossians.com",
+   "source_url": "https://www.westhighlandway.org/places/ossians/",
+   "route_km": 153.5,
+   "off_route_m": 20
+  },
+  {
+   "id": "whw-32118",
+   "name": "The Granite House",
+   "lon": -5.112637,
+   "lat": 56.817018,
+   "groups": [
+    "food"
+   ],
+   "type": "Attractions, Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397703651",
+   "website": "http://www.granitehousefortwilliam.co.uk",
+   "source_url": "https://www.westhighlandway.org/places/the-granite-house-2/",
+   "route_km": 153.5,
+   "off_route_m": 10
+  },
+  {
+   "id": "whw-32197",
+   "name": "Chalmers",
+   "lon": -5.113924,
+   "lat": 56.816618,
+   "groups": [
+    "food"
+   ],
+   "type": "Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397719540",
+   "website": "http://www.scottishexperience.com",
+   "source_url": "https://www.westhighlandway.org/places/chalmers/",
+   "route_km": 153.6,
+   "off_route_m": 20
+  },
+  {
+   "id": "whw-28629",
+   "name": "Black Isle Bar, Fort William",
+   "lon": -5.113802,
+   "lat": 56.816193,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink, Shops & provisions",
+   "tap": false,
+   "official_tap": false,
+   "phone": "01397 700 876",
+   "website": "https://www.blackislebrewery.com/bars/fort-william-bar/",
+   "source_url": "https://www.westhighlandway.org/places/black-isle-bar-fort-william/",
+   "route_km": 153.6,
+   "off_route_m": 30
+  },
+  {
+   "id": "whw-34543",
+   "name": "Blas Na Mara Seafood Shack",
+   "lon": -5.114369,
+   "lat": 56.816437,
+   "groups": [
+    "food"
+   ],
+   "type": "Food & drink",
+   "tap": false,
+   "official_tap": false,
+   "phone": "07984114106",
+   "website": "",
+   "source_url": "https://www.westhighlandway.org/places/blas-na-mara-seafood-shack/",
+   "route_km": 153.6,
+   "off_route_m": 20
+  },
+  {
+   "id": "whw-28361",
+   "name": "Scottish Water Top up tap",
+   "lon": -5.113869,
+   "lat": 56.8162,
+   "groups": [
+    "water"
+   ],
+   "type": "Top-up Taps",
+   "tap": false,
+   "official_tap": true,
+   "phone": "0800 0778 778",
+   "website": "https://www.yourwateryourlife.co.uk/tap-marker/gordon-square-fort-william/",
+   "source_url": "https://www.westhighlandway.org/places/scottish-water-top-up-tap-3/",
+   "route_km": 153.6,
+   "off_route_m": 30
   }
  ],
- "notices": {
-  "checked": "2026-12-18",
-  "section": {
-   "status": "No closures or diversions are listed for this section.",
-   "detail": "The official Kingshouse to Kinlochleven page shows ‘Be aware: No updates at the moment’.",
-   "url": "https://www.westhighlandway.org/the-route/kingshouse-to-kinlochleven/"
+ "notices": [
+  {
+   "date": "2026-11-03",
+   "title": "Storm Boelo – Post Storm Checks",
+   "url": "https://www.westhighlandway.org/storm-boelo-post-storm-checks/"
   },
-  "items": [
-   {
-    "date": "2026-11-03",
-    "title": "Storm Boelo – post-storm checks",
-    "scope": "Whole route",
-    "summary": "Trees are down in various places and rangers are still assessing the damage. Report storm damage to the West Highland Way team.",
-    "url": "https://www.westhighlandway.org/storm-boelo-post-storm-checks/"
-   },
-   {
-    "date": "2026-05-20",
-    "title": "Water consumption – guidance",
-    "scope": "Whole route",
-    "summary": "Use known drinking-water sources first. Treat stream water before drinking, because filtering alone may not make it safe.",
-    "url": "https://www.westhighlandway.org/water-consumption-guidance/"
-   },
-   {
-    "date": "2026-05-11",
-    "title": "Wild fire risk",
-    "scope": "Whole route",
-    "summary": "Use a camping stove. Never light open fires, BBQs or fire bowls during dry periods.",
-    "url": "https://www.westhighlandway.org/wild-fire-risk/"
-   }
-  ],
-  "all_url": "https://www.westhighlandway.org/notices/"
- },
- "guidance": {
-  "camping": {
-   "title": "Wild camping",
-   "summary": "The official guidance points to the Scottish Outdoor Access Code: keep groups small, camp well away from buildings and roads, leave no trace, and use a stove rather than an open fire.",
-   "url": "https://www.westhighlandway.org/wild-camping/",
-   "source": "westhighlandway.org (6 Sep 2024)"
+  {
+   "date": "2026-07-09",
+   "title": "Ewich Forest (North Crianlarich) – Road Construction",
+   "url": "https://www.westhighlandway.org/ewich-forest-north-crianlarich-road-construction/"
   },
-  "water": {
-   "title": "Drinking water on this section",
-   "summary": "There are no Scottish Water Top-up Taps on the official list between Kingshouse and Kinlochleven. The nearest official taps are at Tyndrum and at the finish in Fort William. Several Kinlochleven listings say they offer a top-up tap.",
-   "url": "https://www.westhighlandway.org/places/category/top-up-taps/"
+  {
+   "date": "2026-07-09",
+   "title": "Ptarmigan Lodge to Rowchoish Bothy – Now Open",
+   "url": "https://www.westhighlandway.org/ptarmigan-lodge-to-rowchoish-bothy-now-open/"
   },
-  "transport": {
-   "title": "Getting to and from the Way",
-   "points": [
-    "Milngavie, at the start of the Way, has regular trains and buses from Glasgow.",
-    "Trains run from Fort William back to Glasgow.",
-    "The Citylink coach from Glasgow to Fort William stops along the route, including at Glen Coe.",
-    "Ember runs an electric bus from Fort William to Edinburgh."
-   ],
-   "url": "https://www.westhighlandway.org/getting-started/getting-to-from-the-route/",
-   "planner": "https://www.travelinescotland.com/"
+  {
+   "date": "2026-06-03",
+   "title": "Alternative High Route into Fort William",
+   "url": "https://www.westhighlandway.org/alternative-high-route-into-fort-william/"
+  },
+  {
+   "date": "2026-05-20",
+   "title": "Water Consumption – Guidance",
+   "url": "https://www.westhighlandway.org/water-consumption-guidance/"
+  },
+  {
+   "date": "2026-05-11",
+   "title": "Wild Fire Risk",
+   "url": "https://www.westhighlandway.org/wild-fire-risk/"
   }
+ ],
+ "links": {
+  "notices": "https://www.westhighlandway.org/notices/",
+  "taps": "https://www.westhighlandway.org/places/category/top-up-taps/",
+  "transport": "https://www.westhighlandway.org/getting-started/getting-to-from-the-route/",
+  "camping": "https://www.westhighlandway.org/wild-camping/",
+  "listings": "https://www.westhighlandway.org/location/",
+  "traveline": "https://www.travelinescotland.com/"
  }
 }
