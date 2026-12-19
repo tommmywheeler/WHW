@@ -129,7 +129,7 @@ rings = []
 # Non-overlapping bands: the corridor stays clear, the surroundings are a faded,
 # low-detail backdrop, and the far edge of the terrain fades out completely.
 # corridor clear; everything else a uniformly faded backdrop all the way to the horizon
-BANDS = [(4000, 5500, 0.17), (5500, 7000, 0.33), (7000, None, 0.5)]
+BANDS = [(4000, 5500, 0.1), (5500, 7000, 0.2), (7000, None, 0.3)]
 for r0, r1, op in BANDS:
     inner = line_bng.buffer(r0, resolution=16).simplify(150)
     outer = line_bng.buffer(r1, resolution=16).simplify(150) if r1 else None
